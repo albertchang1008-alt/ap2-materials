@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrow-neg" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-pos" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#f8fafc"/>
+
+  <!-- Outer Cell Membrane -->
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="700" height="500" rx="24" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
+  </g>
+
+  <!-- Large Nucleus with double membrane & nuclear pores -->
+  <g transform="translate(340, 120)">
+    <ellipse cx="190" cy="220" rx="170" ry="160" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="4" stroke-dasharray="18 8"/>
+  </g>
+
+  <!-- 1: Lipophilic Hormone crossing membrane freely -->
+  <g transform="translate(70, 100)">
+    <!-- Lipid hormone molecules outside -->
+    <polygon points="40,20 60,35 60,65 40,80 20,65 20,35" fill="#facc15" stroke="#ca8a04" stroke-width="2.5" filter="url(#shadow)"/>
+    <!-- Diffusion path penetrating membrane -->
+    <path d="M 65 50 L 140 50" stroke="#eab308" stroke-width="3.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+    <polygon points="160,35 180,50 180,80 160,95 140,80 140,50" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+    
+    <g class="badge" data-num="1">
+      <circle cx="40" cy="15" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
+      <text x="40" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+    </g>
+  </g>
+
+  <!-- 2: Intracellular Receptor & Hormone-Receptor Complex -->
+  <g transform="translate(210, 220)">
+    <!-- Receptor protein -->
+    <path d="M 30 20 C 10 20, 10 60, 30 60 L 60 60 C 80 60, 80 20, 60 20 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2.5"/>
+    <!-- Bound hormone -->
+    <polygon points="45,5 60,18 60,38 45,48 30,38 30,18" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+    <!-- Translocation into nucleus arrow -->
+    <path d="M 85 45 C 130 45, 170 80, 200 110" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+    
+    <g class="badge" data-num="2">
+      <circle cx="25" cy="15" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
+      <text x="25" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+    </g>
+  </g>
+
+  <!-- 3: DNA Binding & Transcription into mRNA inside Nucleus -->
+  <g transform="translate(430, 240)">
+    <!-- DNA Double Helix -->
+    <path d="M 0 50 Q 40 20, 80 50 T 160 50 T 240 50" fill="none" stroke="#6d28d9" stroke-width="3.5"/>
+    <path d="M 0 50 Q 40 80, 80 50 T 160 50 T 240 50" fill="none" stroke="#6d28d9" stroke-width="3.5"/>
+    <!-- Base pair rungs -->
+    <line x1="20" y1="40" x2="20" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="45" y1="40" x2="45" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="70" y1="40" x2="70" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="95" y1="40" x2="95" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="120" y1="40" x2="120" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="145" y1="40" x2="145" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="170" y1="40" x2="170" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="195" y1="40" x2="195" y2="60" stroke="#a78bfa" stroke-width="2"/><line x1="220" y1="40" x2="220" y2="60" stroke="#a78bfa" stroke-width="2"/>
+    <!-- Hormone-Receptor Complex bound to HRE on DNA -->
+    <ellipse cx="60" cy="35" rx="24" ry="16" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+    <!-- Transcription into mRNA strand -->
+    <path d="M 100 70 Q 140 100, 180 75" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 180 80 L 195 120" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow)"/>
+    
+    <g class="badge" data-num="3">
+      <circle cx="140" cy="20" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
+      <text x="140" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+    </g>
+  </g>
+
+  <!-- 4: Translation to New Protein in Cytoplasm -->
+  <g transform="translate(150, 400)">
+    <rect x="0" y="0" width="320" height="120" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- mRNA exiting nuclear pore -->
+    <path d="M 260 -40 C 230 -10, 180 15, 140 40" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Ribosome complex -->
+    <ellipse cx="120" cy="55" rx="35" ry="24" fill="#f472b6" stroke="#db2777" stroke-width="2.5"/>
+    <ellipse cx="120" cy="35" rx="25" ry="16" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+    <!-- Newly synthesized protein folded -->
+    <path d="M 160 55 C 190 30, 210 80, 240 60 S 270 50, 280 75" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round"/>
+    
+    <g class="badge" data-num="4">
+      <circle cx="250" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
+      <text x="250" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+    </g>
+  </g>
+</svg>

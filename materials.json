@@ -42,5 +42,25 @@
     "figures": [
       "CC BY-NC-SA 4.0"
     ]
+  },
+  {
+    "slug": "hormone-basics",
+    "title": "激素總論：分類、接受器與回饋",
+    "nodeTotal": 18,
+    "questionTotal": 29,
+    "materialVersion": "hormone-basics-ag1",
+    "figures": [
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "hypothalamus-pituitary",
+    "title": "下視丘與腦下垂體",
+    "nodeTotal": 18,
+    "questionTotal": 29,
+    "materialVersion": "hypothalamus-pituitary-ag1",
+    "figures": [
+      "教案包教學用"
+    ]
   }
 ]
