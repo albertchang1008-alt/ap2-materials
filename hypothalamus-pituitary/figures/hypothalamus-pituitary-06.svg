@@ -19,7 +19,7 @@
 
   <!-- Column 1: Normal Body & Epiphyseal Plate (1) -->
   <g transform="translate(50, 40)">
-    <rect x="0" y="0" width="210" height="520" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="520" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
     <!-- Normal Height Human Silhouette -->
     <!-- Head -->
     <circle cx="105" cy="180" r="20" fill="#94a3b8"/>
@@ -27,7 +27,7 @@
     <path d="M 105 200 L 105 320 M 70 230 L 140 230 M 105 320 L 80 430 M 105 320 L 130 430" stroke="#94a3b8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
     <!-- Epiphyseal growth plate normal -->
     <g transform="translate(55, 60)">
-      <rect x="0" y="0" width="100" height="50" rx="8" fill="#f1f5f9" stroke="#0284c7" stroke-width="2"/>
+      <rect x="0" y="0" width="100" height="50" rx="8" fill="#f1f5f9" stroke="#0284c7" stroke-width="3.5"/>
       <line x1="20" y1="25" x2="80" y2="25" stroke="#0284c7" stroke-width="3"/>
     </g>
     
@@ -39,7 +39,7 @@
 
   <!-- Column 2: Childhood Excess (2) - Gigantism (Epiphyseal plate open, longitudinal massive growth) -->
   <g transform="translate(295, 40)">
-    <rect x="0" y="0" width="210" height="520" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.5"/>
+    <rect x="0" y="0" width="210" height="520" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="4"/>
     <!-- Extremely Tall Human Silhouette -->
     <!-- Head -->
     <circle cx="105" cy="110" r="22" fill="#2563eb"/>
@@ -47,7 +47,7 @@
     <path d="M 105 132 L 105 290 M 65 170 L 145 170 M 105 290 L 75 470 M 105 290 L 135 470" stroke="#2563eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
     <!-- Epiphyseal growth plate open & proliferating actively -->
     <g transform="translate(55, 60)">
-      <rect x="0" y="0" width="100" height="25" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="0" y="0" width="100" height="25" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="3.5"/>
       <!-- Active open wide growth plate line -->
       <line x1="15" y1="12" x2="85" y2="12" stroke="#16a34a" stroke-width="4" stroke-dasharray="4 2"/>
     </g>
@@ -60,7 +60,7 @@
 
   <!-- Column 3: Adult Excess (3) - Acromegaly (Epiphyseal plate closed, bone thickening, jaw, hands) -->
   <g transform="translate(540, 40)">
-    <rect x="0" y="0" width="210" height="520" rx="16" fill="#fef2f2" stroke="#ef4444" stroke-width="2.5"/>
+    <rect x="0" y="0" width="210" height="520" rx="16" fill="#fef2f2" stroke="#ef4444" stroke-width="4"/>
     <!-- Normal Height but Broadened, Heavy Silhouette -->
     <!-- Head with enlarged protruding mandible & brow ridge -->
     <path d="M 90 170 C 85 155, 115 155, 120 170 C 130 180, 135 200, 120 205 L 125 215 L 105 215 C 90 215, 80 190, 90 170 Z" fill="#dc2626"/>
@@ -68,7 +68,7 @@
     <path d="M 105 215 L 105 320 M 55 240 L 155 240 M 105 320 L 75 430 M 105 320 L 135 430" stroke="#dc2626" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
     <!-- Closed / Fused Epiphyseal Plate -->
     <g transform="translate(55, 60)">
-      <rect x="0" y="0" width="100" height="35" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+      <rect x="0" y="0" width="100" height="35" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="3.5"/>
       <!-- Solid fused line -->
       <line x1="15" y1="17" x2="85" y2="17" stroke="#7f1d1d" stroke-width="4"/>
     </g>

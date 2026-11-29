@@ -368,7 +368,7 @@ window.MaterialShellContent = {
           "btnText": "甲狀腺素的例子",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "甲狀腺素在化學分類上屬胺類，卻具有脂溶性。不能因為脂溶性就叫它類固醇，也不能把所有胺類都當成同一種溶解性。",
+          "caption": "甲狀腺素在化學分類上屬胺類，卻具有脂溶性。不能因為脂溶性就叫它類固醇，也不能把所有胺類都當成同一種溶解性。胺類水脂溶性皆有：兒茶酚胺水溶性、甲狀腺素脂溶性。",
           "highlightNums": [
             "1",
             "4"
