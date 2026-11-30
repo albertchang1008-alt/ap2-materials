@@ -24,18 +24,8 @@
     "license": "CC BY-NC-SA 4.0",
     "modified": "裁切顯示範圍、遮除原印刷標籤與引線，沿用已校正的端點加上作答編號"
   },
-  "figures/intestines-02.svg": {
-    "source": "自製教學向量圖（依據消化管壁四層構造教材）",
-    "license": "CC BY-NC-SA 4.0",
-    "modified": false
-  },
   "figures/intestines-04.svg": {
     "source": "自製教學向量圖（依據小腸運動教材）",
-    "license": "CC BY-NC-SA 4.0",
-    "modified": false
-  },
-  "figures/intestines-06.svg": {
-    "source": "自製教學向量圖（依據迴盲瓣與排便反射教材）",
     "license": "CC BY-NC-SA 4.0",
     "modified": false
   },

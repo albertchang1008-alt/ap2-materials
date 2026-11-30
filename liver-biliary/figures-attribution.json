@@ -49,11 +49,6 @@
     "license": "CC BY-NC-SA 4.0",
     "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號引線與灰色彎箭頭（待教師校正確認）。"
   },
-  "stages/data/assets/OpenStax-23.26-masked.jpg": {
-    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
-    "license": "CC BY-NC-SA 4.0",
-    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號括號、灰色彎箭頭與⊥殘留線（已獲教師 2026-11-25 確認）。"
-  },
   "stages/data/assets/OpenStax-23.27-masked.jpg": {
     "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.27. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "license": "CC BY-NC-SA 4.0",
