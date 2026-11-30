@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="inh-red" viewBox="0 0 10 12" refX="5" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <line x1="5" y1="0" x2="5" y2="12" stroke="#dc2626" stroke-width="3"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; }
+    .organ { fill: #fde68a; stroke: #b45309; stroke-width: 2.5; }
+    .organ-pink { fill: #fecdd3; stroke: #be123c; stroke-width: 2.5; }
+    .organ-peach { fill: #fed7aa; stroke: #c2410c; stroke-width: 2.5; }
+    .organ-green { fill: #bbf7d0; stroke: #15803d; stroke-width: 2.5; }
+    .organ-blue { fill: #bae6fd; stroke: #0369a1; stroke-width: 2.5; }
+    .organ-purple { fill: #e9d5ff; stroke: #7e22ce; stroke-width: 2.5; }
+    .vessel-red { fill: none; stroke: #dc2626; stroke-width: 6; stroke-linecap: round; }
+    .vessel-blue { fill: none; stroke: #2563eb; stroke-width: 7; stroke-linecap: round; }
+    .duct-green { fill: none; stroke: #16a34a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .flow { fill: none; stroke: #334155; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr); }
+    .flow-blue { fill: none; stroke: #0284c7; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-blue); }
+    .flow-green { fill: none; stroke: #15803d; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-green); }
+    .flow-dash { fill: none; stroke: #0284c7; stroke-width: 2.5; stroke-dasharray: 7 5; marker-end: url(#arr-blue); }
+    .inhibit { fill: none; stroke: #dc2626; stroke-width: 3; stroke-dasharray: 6 5; marker-end: url(#inh-red); }
+    .cell { fill: #fef9c3; stroke: #ca8a04; stroke-width: 2; }
+    .lipid { fill: #fde047; stroke: #ca8a04; stroke-width: 2; }
+    .badge circle { fill: #0284c7; stroke: #ffffff; stroke-width: 2.5; }
+    .badge text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="bg" width="800" height="600"/>
+
+  <rect class="panel" x="30" y="30" width="740" height="540" rx="18"/>
+  <!-- Concentric 4 layers of intestinal wall -->
+  <circle cx="400" cy="300" r="235" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+  <circle cx="400" cy="300" r="195" fill="#fecdd3" stroke="#be123c" stroke-width="3"/>
+  <circle cx="400" cy="300" r="145" fill="#fef08a" stroke="#ca8a04" stroke-width="3"/>
+  <circle cx="400" cy="300" r="95" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/>
+  <circle cx="400" cy="300" r="46" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Villi ridges inside mucosa -->
+  <path d="M 354 300 Q 368 270 385 262 Q 400 255 415 262 Q 432 270 446 300 Q 432 330 415 338 Q 400 345 385 338 Q 368 330 354 300 Z" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <line x1="590" y1="150" x2="640" y2="115" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="555" y1="220" x2="640" y2="205" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="520" y1="300" x2="640" y2="300" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="475" y1="365" x2="640" y2="395" stroke="#0f172a" stroke-width="2.5"/>
+  <g class="badge" data-num="1"><circle cx="660" cy="105" r="17"/><text x="660" y="105">1</text></g>
+  <g class="badge" data-num="2"><circle cx="660" cy="200" r="17"/><text x="660" y="200">2</text></g>
+  <g class="badge" data-num="3"><circle cx="660" cy="300" r="17"/><text x="660" y="300">3</text></g>
+  <g class="badge" data-num="4"><circle cx="660" cy="400" r="17"/><text x="660" y="400">4</text></g>
+</svg>

@@ -1,0 +1,60 @@
+@media (max-width: 600px) {
+  #app:has(.work > .prompt) header,
+  #app:has(.work > .prompt) main {
+    padding-inline: 12px;
+  }
+
+  #app:has(.work > .prompt) header .version-tag,
+  .layout:has(.work > .prompt) .figure-note:not(.zoom-active),
+  .layout:has(.work > .prompt) .work > h2 + p:not([class]),
+  .layout:has(.work > .prompt) [data-operation-hint] {
+    display: none;
+  }
+
+  .layout:has(.work > .prompt) .figure-tools,
+  .layout:has(.work > .prompt) .figure-actions {
+    gap: 4px;
+  }
+
+  .layout:has(.work > .prompt) .figure-tools button {
+    padding-inline: 6px;
+  }
+
+  .layout:has(.work > .prompt) .figure-frame.focus-mode {
+    height: min(31dvh, 260px);
+  }
+
+  .layout:has(.work > .prompt) .statement-pad {
+    gap: 4px;
+    margin-block: 4px;
+  }
+
+  .layout:has(.work > .prompt) .statement-pad button {
+    min-height: 44px;
+    padding: 4px 8px;
+  }
+
+  .layout:has(.work > .prompt) .actions button {
+    min-height: 44px;
+    padding-block: 4px;
+  }
+
+  /* The options already show their selected state. Keep its text for assistive technology. */
+  .layout:has(.work > .prompt):not(:has([data-path-badge])) .selection {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .layout:has(.work > .prompt) .figure-frame {
+    margin-inline: -12px;
+    width: calc(100% + 24px);
+  }
+}

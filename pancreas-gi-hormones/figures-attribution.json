@@ -1,0 +1,47 @@
+{
+  "figures/pancreas-gi-hormones-03.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "按 2026-11-25 教師核可修正：分開胃酸的活化箭頭並加胃蛋白酶編號。"
+  },
+  "figures/pancreas-gi-hormones-04.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "按 2026-11-25 教師核可修正：中和箭頭改指酸性食糜。"
+  },
+  "figures/pancreas-gi-hormones-05.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": false
+  },
+  "figures/pancreas-gi-hormones-06.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "按 2026-11-25 教師核可修正：移除 GIP 指向 G 細胞的抑制箭頭。"
+  },
+  "figures/pancreas-gi-hormones-01.webp": {
+    "source": "教師以 ChatGPT 作圖助理繪製",
+    "license": "教案包教學用",
+    "modified": false
+  },
+  "figures/pancreas-gi-hormones-01.svg": {
+    "source": "Antigravity 消化教案包 D7｜胰臟定位作答圖的原編號層",
+    "license": "教案包教學用",
+    "modified": false
+  },
+  "stages/data/assets/OpenStax-23.26.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留教師校正端點，互動畫面以原圖裁切並疊加遮罩與中文標示。"
+  },
+  "stages/data/assets/OpenStax-23.26-masked.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號括號、灰色彎箭頭與⊥殘留線（待教師校正確認）。"
+  },
+  "stages/data/assets/OpenStax-23.26-masked-v2.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號括號、灰色彎箭頭與⊥殘留線（待教師校正確認）。；v2（2026-11-26，Claude）：再遮除全部印刷引線，白色遮罩處以周圍顏色補（教師 2026-11-26 校正確認）"
+  }
+}

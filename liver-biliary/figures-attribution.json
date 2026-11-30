@@ -1,0 +1,82 @@
+{
+  "figures/liver-biliary-06.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": false
+  },
+  "figures/liver-biliary-04.svg": {
+    "source": "Antigravity 消化教案包｜原創教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": false
+  },
+  "stages/data/assets/OpenStax-23.24.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.24. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留教師校正端點，互動畫面以原圖裁切並疊加遮罩與中文標示。"
+  },
+  "stages/data/assets/Gray1087-liver-no-english.png": {
+    "source": "Henry Gray, Anatomy of the Human Body (1918), fig. 1087, H. V. Carter. https://commons.wikimedia.org/wiki/File:Gray1087-liver.png",
+    "license": "公有領域",
+    "modified": "移除英文印字，保留校正端點。"
+  },
+  "stages/data/assets/OpenStax-23.25.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.25. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留教師校正端點，互動畫面以原圖裁切並疊加遮罩與中文標示。"
+  },
+  "stages/data/assets/OpenStax-23.27.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.27. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留教師校正端點，互動畫面以原圖裁切並疊加遮罩與中文標示。"
+  },
+  "stages/data/assets/OpenStax-23.26.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留教師校正端點，互動畫面以原圖裁切並疊加遮罩與中文標示。"
+  },
+  "stages/data/assets/OpenStax-23.24-masked.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.24. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字與未編號引線（待教師校正確認）。"
+  },
+  "stages/data/assets/Gray1087-liver-no-english-masked.png": {
+    "source": "Henry Gray, Anatomy of the Human Body (1918), fig. 1087, H. V. Carter. https://commons.wikimedia.org/wiki/File:Gray1087-liver.png",
+    "license": "公有領域",
+    "modified": "保留原圖與教師端點；遮罩新檔移除未編號殘留細線（待教師校正確認）。"
+  },
+  "stages/data/assets/OpenStax-23.25-masked.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.25. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號引線與灰色彎箭頭（待教師校正確認）。"
+  },
+  "stages/data/assets/OpenStax-23.26-masked.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號括號、灰色彎箭頭與⊥殘留線（已獲教師 2026-11-25 確認）。"
+  },
+  "stages/data/assets/OpenStax-23.27-masked.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.27. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字與未編號殘留細線（待教師校正確認）。"
+  },
+  "stages/data/assets/OpenStax-23.24-masked-v2.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.24. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字與未編號引線（待教師校正確認）。；v2（2026-11-26，Claude）：再遮除全部印刷引線，白色遮罩處以周圍顏色補（教師 2026-11-26 校正確認）"
+  },
+  "stages/data/assets/OpenStax-23.25-masked-v2.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.25. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號引線與灰色彎箭頭（待教師校正確認）。；v2（2026-11-26，Claude）：再遮除全部印刷引線，白色遮罩處以周圍顏色補（教師 2026-11-26 校正確認）"
+  },
+  "stages/data/assets/OpenStax-23.26-masked-v2.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.26. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字、未編號括號、灰色彎箭頭與⊥殘留線（已獲教師 2026-11-25 確認）。；v2（2026-11-26，Claude）：再遮除全部印刷引線，白色遮罩處以周圍顏色補（教師 2026-11-26 校正確認）"
+  },
+  "stages/data/assets/OpenStax-23.27-masked-v2.jpg": {
+    "source": "OpenStax, Anatomy and Physiology 2e, fig. 23.27. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與教師端點；遮罩新檔移除英文標字與未編號殘留細線（待教師校正確認）。；v2（2026-11-26，Claude）：再遮除全部印刷引線，白色遮罩處以周圍顏色補（教師 2026-11-26 校正確認）"
+  }
+}

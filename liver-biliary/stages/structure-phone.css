@@ -1,0 +1,103 @@
+@media (max-width: 600px) {
+  #app:has(.work > .prompt) header,
+  #app:has(.work > .prompt) main {
+    padding-inline: 12px;
+  }
+
+  #app:has(.work > .prompt) header .version-tag,
+  .layout:has(.work > .prompt) .figure-note:not(.zoom-active),
+  .layout:has(.work > .prompt) .work > h2 + p:not([class]),
+  .layout:has(.work > .prompt) [data-operation-hint] {
+    display: none;
+  }
+
+  .layout:has(.work > .prompt) .figure-tools,
+  .layout:has(.work > .prompt) .figure-actions {
+    gap: 4px;
+  }
+
+  .layout:has(.work > .prompt) .figure-tools button {
+    padding-inline: 6px;
+  }
+
+  .layout:has(.work > .prompt) .figure-frame.focus-mode {
+    height: min(31dvh, 260px);
+  }
+
+  .layout:has(.work > .prompt) .statement-pad {
+    gap: 4px;
+    margin-block: 4px;
+  }
+
+  .layout:has(.work > .prompt) .statement-pad button {
+    min-height: 44px;
+    padding: 4px 8px;
+  }
+
+  .layout:has(.work > .prompt) .actions button {
+    min-height: 44px;
+    padding-block: 4px;
+  }
+
+  /* The options already show their selected state. Keep its text for assistive technology. */
+  .layout:has(.work > .prompt):not(:has([data-path-badge])) .selection {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .layout:has(.work > .prompt) .figure-frame {
+    margin-inline: -12px;
+    width: calc(100% + 24px);
+  }
+}
+
+@media (max-width: 600px) {
+  .d6-legacy .layout:has(.statement-pad) .figure-frame.focus-mode {
+    height: clamp(150px, calc(31dvh - 360px * (var(--font-scale) - 1)), 260px);
+  }
+}
+
+@media (max-width: 600px) {
+  .d6-lobule .layout:has(.answer-names > button:nth-child(4)) .figure-frame.focus-mode {
+    height: 148px;
+  }
+}
+
+/* Keep the route numbers and names full size within their original label rows. */
+@media (max-width: 600px) {
+  .d6-lobule .figure-frame [data-path-badge] rect {
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: scaleY(.58);
+  }
+}
+
+.returned-guide-index {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.returned-guide-index button {
+  min-height: 44px;
+  padding: 4px;
+  overflow-wrap: anywhere;
+}
+[data-indexed-guide-current] circle { fill: #163d34; }
+[data-indexed-guide-current] text { fill: #fff; }
+
+.returned-option-review > summary {
+  display: list-item;
+  min-height: 44px;
+  padding-block: 8px;
+  font-size: calc(18px * var(--font-scale, 1));
+  line-height: 1.6;
+  cursor: pointer;
+}

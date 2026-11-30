@@ -20,6 +20,7 @@ for (const file of ['index.html', 'materials.json', 'course-learning.js', 'sdk-v
 const sharedRuntime = [
   'shell/shell.js', 'shell/shell.css',
   'figure/engine.js', 'figure/events.js', 'figure/figure.js', 'figure/level.js', 'figure/style.css',
+  'figure/digestive-native-labels.js',
 ];
 for (const file of sharedRuntime) {
   const target = path.join(output, 'core', file);
