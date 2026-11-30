@@ -42,5 +42,49 @@
     "figures": [
       "CC BY-NC-SA 4.0"
     ]
+  },
+  {
+    "slug": "intestines",
+    "title": "小腸與大腸：構造與運動",
+    "nodeTotal": 33,
+    "questionTotal": 35,
+    "materialVersion": "intestines-ag1",
+    "figures": [
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "slug": "liver-biliary",
+    "title": "肝臟與膽汁路徑",
+    "nodeTotal": 37,
+    "questionTotal": 44,
+    "materialVersion": "liver-biliary-ag1",
+    "figures": [
+      "教案包教學用",
+      "CC BY-NC-SA 4.0",
+      "公有領域"
+    ]
+  },
+  {
+    "slug": "pancreas-gi-hormones",
+    "title": "胰臟與胃腸激素",
+    "nodeTotal": 19,
+    "questionTotal": 33,
+    "materialVersion": "pancreas-gi-hormones-ag1",
+    "figures": [
+      "教案包教學用",
+      "教師以 ChatGPT 作圖助理繪製",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "slug": "nutrient-absorption",
+    "title": "營養素的消化與吸收",
+    "nodeTotal": 18,
+    "questionTotal": 29,
+    "materialVersion": "nutrient-absorption-ag1",
+    "figures": [
+      "教案包教學用"
+    ]
   }
 ]

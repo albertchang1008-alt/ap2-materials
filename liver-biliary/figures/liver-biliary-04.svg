@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="inh-red" viewBox="0 0 10 12" refX="5" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <line x1="5" y1="0" x2="5" y2="12" stroke="#dc2626" stroke-width="3"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; }
+    .organ { fill: #fde68a; stroke: #b45309; stroke-width: 2.5; }
+    .organ-pink { fill: #fecdd3; stroke: #be123c; stroke-width: 2.5; }
+    .organ-peach { fill: #fed7aa; stroke: #c2410c; stroke-width: 2.5; }
+    .organ-green { fill: #bbf7d0; stroke: #15803d; stroke-width: 2.5; }
+    .organ-blue { fill: #bae6fd; stroke: #0369a1; stroke-width: 2.5; }
+    .organ-purple { fill: #e9d5ff; stroke: #7e22ce; stroke-width: 2.5; }
+    .vessel-red { fill: none; stroke: #dc2626; stroke-width: 6; stroke-linecap: round; }
+    .vessel-blue { fill: none; stroke: #2563eb; stroke-width: 7; stroke-linecap: round; }
+    .duct-green { fill: none; stroke: #16a34a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .flow { fill: none; stroke: #334155; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr); }
+    .flow-blue { fill: none; stroke: #0284c7; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-blue); }
+    .flow-green { fill: none; stroke: #15803d; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-green); }
+    .flow-dash { fill: none; stroke: #0284c7; stroke-width: 2.5; stroke-dasharray: 7 5; marker-end: url(#arr-blue); }
+    .inhibit { fill: none; stroke: #dc2626; stroke-width: 3; stroke-dasharray: 6 5; marker-end: url(#inh-red); }
+    .cell { fill: #fef9c3; stroke: #ca8a04; stroke-width: 2; }
+    .lipid { fill: #fde047; stroke: #ca8a04; stroke-width: 2; }
+    .badge circle { fill: #0284c7; stroke: #ffffff; stroke-width: 2.5; }
+    .badge text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 44px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="bg" width="800" height="600"/>
+
+  <rect class="panel" x="30" y="30" width="740" height="540" rx="18"/>
+  <!-- 10 Gallbladder (left) -->
+  <path d="M 170 250 C 120 250, 105 330, 160 350 C 200 365, 235 320, 240 270 Z" class="organ-green"/>
+  <!-- 1 Bile canaliculi & 2 Bile ducts -->
+  <path class="duct-green" d="M 220 95 L 285 135 M 255 75 L 285 135 M 460 95 L 405 135"/>
+  <!-- 3 Right/Left hepatic ducts -->
+  <path class="duct-green" d="M 285 135 L 345 190 L 405 135"/>
+  <!-- 4 Common hepatic duct -->
+  <path class="duct-green" d="M 345 190 L 345 270"/>
+  <!-- 5 Cystic duct -->
+  <path class="duct-green" d="M 235 270 L 345 270"/>
+  <!-- 6 Common bile duct -->
+  <path class="duct-green" d="M 345 270 L 345 430 L 470 430"/>
+  <!-- 7 Pancreatic duct -->
+  <path d="M 650 385 L 470 430" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+  <!-- 8 Hepatopancreatic ampulla & 9 Duodenum -->
+  <path d="M 480 340 L 580 340 L 580 530 L 480 530 Z" class="organ-pink"/>
+  <circle cx="478" cy="430" r="16" fill="#fde047" stroke="#b45309" stroke-width="2.5"/>
+  <g class="badge" data-num="1"><circle cx="200" cy="88" r="21"/><text x="200" y="88">1</text></g>
+  <g class="badge" data-num="2"><circle cx="475" cy="92" r="21"/><text x="475" y="92">2</text></g>
+  <g class="badge" data-num="3"><circle cx="345" cy="145" r="21"/><text x="345" y="145">3</text></g>
+  <g class="badge" data-num="4"><circle cx="385" cy="230" r="21"/><text x="385" y="230">4</text></g>
+  <g class="badge" data-num="5"><circle cx="290" cy="242" r="21"/><text x="290" y="242">5</text></g>
+  <g class="badge" data-num="6"><circle cx="310" cy="355" r="21"/><text x="310" y="355">6</text></g>
+  <g class="badge" data-num="7"><circle cx="620" cy="375" r="21"/><text x="620" y="375">7</text></g>
+  <g class="badge" data-num="8"><circle cx="445" cy="455" r="21"/><text x="445" y="455">8</text></g>
+  <g class="badge" data-num="9"><circle cx="545" cy="480" r="21"/><text x="545" y="480">9</text></g>
+  <g class="badge" data-num="10"><circle cx="155" cy="310" r="21"/><text x="155" y="310">10</text></g>
+</svg>

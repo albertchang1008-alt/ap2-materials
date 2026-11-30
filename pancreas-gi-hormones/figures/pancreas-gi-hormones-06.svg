@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="inh-red" viewBox="0 0 10 12" refX="5" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <line x1="5" y1="0" x2="5" y2="12" stroke="#dc2626" stroke-width="3"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #f8fafc; }
+    .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; }
+    .organ { fill: #fde68a; stroke: #b45309; stroke-width: 2.5; }
+    .organ-pink { fill: #fecdd3; stroke: #be123c; stroke-width: 2.5; }
+    .organ-peach { fill: #fed7aa; stroke: #c2410c; stroke-width: 2.5; }
+    .organ-green { fill: #bbf7d0; stroke: #15803d; stroke-width: 2.5; }
+    .organ-blue { fill: #bae6fd; stroke: #0369a1; stroke-width: 2.5; }
+    .organ-purple { fill: #e9d5ff; stroke: #7e22ce; stroke-width: 2.5; }
+    .vessel-red { fill: none; stroke: #dc2626; stroke-width: 6; stroke-linecap: round; }
+    .vessel-blue { fill: none; stroke: #2563eb; stroke-width: 7; stroke-linecap: round; }
+    .duct-green { fill: none; stroke: #16a34a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .flow { fill: none; stroke: #334155; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr); }
+    .flow-blue { fill: none; stroke: #0284c7; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-blue); }
+    .flow-green { fill: none; stroke: #15803d; stroke-width: 3; stroke-linecap: round; marker-end: url(#arr-green); }
+    .flow-dash { fill: none; stroke: #0284c7; stroke-width: 2.5; stroke-dasharray: 7 5; marker-end: url(#arr-blue); }
+    .inhibit { fill: none; stroke: #dc2626; stroke-width: 3; stroke-dasharray: 6 5; marker-end: url(#inh-red); }
+    .cell { fill: #fef9c3; stroke: #ca8a04; stroke-width: 2; }
+    .lipid { fill: #fde047; stroke: #ca8a04; stroke-width: 2; }
+    .badge circle { fill: #0284c7; stroke: #ffffff; stroke-width: 2.5; }
+    .badge text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 44px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="bg" width="800" height="600"/>
+
+  <rect class="panel" x="30" y="30" width="740" height="540" rx="18"/>
+  <!-- 1 G cell -> 2 Gastrin -->
+  <rect x="75" y="90" width="150" height="90" rx="16" class="organ-peach"/>
+  <rect x="290" y="90" width="160" height="90" rx="16" class="organ-pink"/>
+  <!-- 3 GIP (duodenum) -->
+  <rect x="75" y="255" width="180" height="95" rx="16" class="organ-blue"/>
+  <!-- 4 Somatostatin (pancreatic/GI brake) -->
+  <rect x="75" y="420" width="180" height="95" rx="16" class="organ-purple"/>
+  <!-- 5 Insulin (upper) & Glucagon (lower) -->
+  <rect x="520" y="255" width="205" height="190" rx="22" class="organ"/>
+  <line x1="520" y1="350" x2="725" y2="350" stroke="#b45309" stroke-width="1.5"/>
+  <g fill="#0f172a" font-family="sans-serif" font-size="30" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="622" y="303">胰島素</text>
+    <text x="622" y="398">升糖素</text>
+  </g>
+  <path class="flow" d="M 225 135 L 282 135"/>
+  <path class="flow-blue" d="M 255 302 L 512 302"/>
+  <path class="inhibit" d="M 255 442 L 512 326"/>
+  <path class="inhibit" d="M 255 458 L 512 398"/>
+  <path class="inhibit" d="M 255 435 L 355 188"/>
+  <g class="badge" data-num="1"><circle cx="150" cy="135" r="21"/><text x="150" y="135">1</text></g>
+  <g class="badge" data-num="2"><circle cx="370" cy="135" r="21"/><text x="370" y="135">2</text></g>
+  <g class="badge" data-num="3"><circle cx="165" cy="302" r="21"/><text x="165" y="302">3</text></g>
+  <g class="badge" data-num="4"><circle cx="165" cy="468" r="21"/><text x="165" y="468">4</text></g>
+  <g class="badge" data-num="5"><circle cx="715" cy="252" r="21"/><text x="715" y="252">5</text></g>
+</svg>
