@@ -31,8 +31,6 @@ addEventListener('load', () => {
   body.className = 'modal-body';
   const diagram = document.createElement('div');
   diagram.className = 'assessment-zoom-diagram';
-  diagram.tabIndex = 0;
-  diagram.setAttribute('aria-label', '作答用圖，可捲動查看');
   const close = document.createElement('button');
   close.type = 'button';
   close.className = 'btn btn-primary btn-block';
@@ -53,10 +51,8 @@ addEventListener('load', () => {
       if (!original.naturalWidth) return;
       const enlarged = original.cloneNode(true);
       enlarged.removeAttribute('data-assessment-figure');
-      enlarged.style.width = `max(720px, ${original.naturalWidth || 800}px)`;
       diagram.replaceChildren(enlarged);
       dialog.showModal();
-      diagram.scrollTo(0, 0);
     };
     region.append(open);
   }
