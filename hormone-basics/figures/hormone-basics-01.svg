@@ -104,8 +104,8 @@
     <circle cx="35" cy="145" r="6" fill="#ef4444" stroke="#ffffff" stroke-width="1.5"/>
     
     <g class="badge" data-num="3">
-      <circle cx="630" cy="250" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="630" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+      <circle cx="130" cy="100" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
+      <text x="130" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
     </g>
   </g>
 </svg>
