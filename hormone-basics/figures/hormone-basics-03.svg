@@ -34,10 +34,6 @@
     <!-- Binding arrow -->
     <path d="M 30 55 L 30 95" stroke="#ef4444" stroke-width="3" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="80" cy="20" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="80" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- 2: Membrane Receptor & G Protein (7-transmembrane) -->
@@ -50,10 +46,6 @@
     <ellipse cx="105" cy="125" rx="22" ry="16" fill="#22c55e" stroke="#16a34a" stroke-width="2"/>
     <ellipse cx="135" cy="135" rx="16" ry="14" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="15" cy="5" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="15" y="11" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- Adenylyl Cyclase (Effector) -->
@@ -73,10 +65,6 @@
     <!-- Conversion arrow into AC and down to cAMP -->
     <path d="M 50 0 L 60 -35" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="115" cy="25" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="115" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
   </g>
 
   <!-- 4: cAMP (Second Messenger) -->
@@ -88,10 +76,6 @@
     <!-- Pathway from AC to cAMP -->
     <path d="M -15 -45 C 10 -20, 30 -10, 40 5" fill="none" stroke="#0284c7" stroke-width="3" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="4">
-      <circle cx="100" cy="45" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="100" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
   </g>
 
   <!-- 5: Protein Kinase A (PKA) Activation & Phosphorylation -->
@@ -107,9 +91,5 @@
     <!-- Activation arrow from cAMP to PKA -->
     <path d="M 220 -35 C 180 0, 160 10, 150 25" fill="none" stroke="#ca8a04" stroke-width="3" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="5">
-      <circle cx="30" cy="25" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="30" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
-    </g>
   </g>
 </svg>

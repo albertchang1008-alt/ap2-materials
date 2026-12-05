@@ -185,30 +185,66 @@ dialog.modal-sheet.assessment-zoom {
 /* R8 A1（Claude 2026-11-26）：狀態進度提示不讓「鈕。」孤字換行 */
 #app-view .state-tray ~ .text-sm.text-muted { text-wrap: balance; }
 
-/* E1/E2 SVG 使用 width="100%" height="100%"，需給定明確寬度以免 collapse 成 0x0 */
+/* E1/E2 SVG 使用 width="100%" height="100%"，需給定明確寬度與 4:3 容器以免留白影響疊加對齊 */
 #app-view .diagram-region.node-figure {
   width: 100%;
 }
 #app-view .diagram-region.node-figure .diagram-viewport {
-  width: 100%;
+  width: min(100%, calc((27vh - (var(--font-scale, 1) - 1) * 20vh) * 4 / 3));
+  height: auto;
+  aspect-ratio: 4 / 3;
   max-height: calc(27vh - (var(--font-scale, 1) - 1) * 20vh);
+  margin-inline: auto;
 }
 #app-view .diagram-region.node-figure .diagram-viewport img {
   width: 100%;
   height: 100%;
-  max-height: calc(27vh - (var(--font-scale, 1) - 1) * 20vh);
+  max-height: none;
+  object-fit: contain;
+}
+.assessment-image-layers {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin-inline: auto;
+}
+.assessment-image-layers > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.figure-overlay-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: block;
+}
+.assessment-zoom-diagram .assessment-image-layers {
+  width: min(100%, calc(70dvh * 4 / 3));
+  max-height: 70vh;
+  max-height: 70dvh;
 }
 
 /* R3: 作答與考核附圖加寬至容器寬，且特大字級不縮小 */
 @media (max-width: 600px), (min-width: 1000px) and (max-height: 860px) {
   #app-view:not(:has(#btn-start-quiz)) .diagram-region.node-figure .diagram-viewport {
-    width: 100%;
+    width: min(100%, 300px);
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 225px;
+  }
+  #app-view:not(:has(#btn-start-quiz)) .assessment-image-layers {
+    width: min(100%, 300px);
     max-height: 225px;
   }
   #app-view:not(:has(#btn-start-quiz)) .diagram-region.node-figure .diagram-viewport img,
+  #app-view .assessment-image-layers > img,
   #app-view [data-assessment-figure] {
     width: 100%;
-    height: auto;
+    height: 100%;
     max-width: 100%;
     max-height: 225px;
     aspect-ratio: 4 / 3;

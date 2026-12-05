@@ -32,10 +32,6 @@
     <circle cx="-25" cy="45" r="14" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
     <path d="M -10 45 L 20 45" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="55" cy="-5" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="55" y="1" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- 3: DAG (Diacylglycerol - Stays in Membrane) -->
@@ -47,10 +43,6 @@
     <!-- Flow from PLC to DAG -->
     <path d="M -90 40 C -40 40, -20 40, -5 40" stroke="#4338ca" stroke-width="2.5" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="125" cy="10" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="125" y="16" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
   </g>
 
   <!-- 4: Protein Kinase C (PKC) Activated by DAG + Ca2+ -->
@@ -62,10 +54,6 @@
     <path d="M 95 80 L 150 80" stroke="#be185d" stroke-width="3.5" marker-end="url(#arrow)"/>
     <circle cx="175" cy="80" r="16" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
     
-    <g class="badge" data-num="4">
-      <circle cx="55" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="55" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
   </g>
 
   <!-- 2: IP3 (Inositol Trisphosphate) diffuses into cytoplasm to ER Ca2+ channel -->
@@ -78,10 +66,6 @@
     <!-- Path from PLC down to IP3 -->
     <path d="M 85 -100 C 60 -50, 50 -10, 50 10" stroke="#4338ca" stroke-width="3" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="95" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="95" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- Endoplasmic Reticulum (ER) with Ca2+ store -->

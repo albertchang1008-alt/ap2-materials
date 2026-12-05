@@ -24,10 +24,6 @@
     <circle cx="75" cy="50" r="26" fill="#f87171" fill-opacity="0.3"/>
     <path d="M 65 35 L 85 50 L 65 65 Z" fill="#dc2626"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="-26" cy="50" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="-26" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- Forward Flow Arrow 1 -->
@@ -52,10 +48,6 @@
     <circle cx="80" cy="50" r="26" fill="#86efac" fill-opacity="0.4"/>
     <path d="M 65 50 L 75 60 L 95 40" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="186" cy="50" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="186" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- 3: Negative Feedback Loop (Top Red Arc) -->
@@ -66,10 +58,6 @@
     <circle cx="390" cy="115" r="22" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
     <line x1="378" y1="115" x2="402" y2="115" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="390" cy="70" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="390" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
   </g>
 
   <!-- 4: Positive Feedback Loop (Bottom Green Arc) -->
@@ -81,9 +69,5 @@
     <line x1="378" y1="470" x2="402" y2="470" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
     <line x1="390" y1="458" x2="390" y2="482" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
     
-    <g class="badge" data-num="4">
-      <circle cx="390" cy="520" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="390" y="526" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
   </g>
 </svg>

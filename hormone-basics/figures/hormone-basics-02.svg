@@ -31,10 +31,6 @@
     <circle cx="520" cy="70" r="12" fill="#ffffff" fill-opacity="0.6"/>
     
     
-    <g class="badge" data-num="4">
-      <circle cx="350" cy="60" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="350" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
   </g>
 
   <!-- Card 1: Amine Hormones (胺類) -->
@@ -49,10 +45,6 @@
     <path d="M 180 55 L 250 35" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrow)"/>
     <path d="M 180 75 L 250 95" stroke="#eab308" stroke-width="2" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="40" cy="40" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="40" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- Card 2: Peptide & Protein Hormones (胜肽與蛋白質類) -->
@@ -71,10 +63,6 @@
     <!-- Folded tertiary structure hint -->
     <path d="M 105 130 C 130 110, 170 150, 200 120 C 230 100, 240 140, 260 130" fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="40" cy="40" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="40" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- Card 3: Steroid Hormones (類固醇類) -->
@@ -95,9 +83,5 @@
     <ellipse cx="145" cy="270" rx="80" ry="30" fill="#fffbeb" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
     <path d="M 145 240 L 145 228" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="40" cy="40" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="40" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
   </g>
 </svg>

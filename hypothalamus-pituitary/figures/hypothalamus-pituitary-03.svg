@@ -36,20 +36,12 @@
     <circle cx="195" cy="120" r="32" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
     <circle cx="195" cy="120" r="12" fill="#64748b"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="40" cy="25" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="40" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- 2: Chromophils Overview Box (嗜染細胞大群) -->
   <g transform="translate(410, 80)">
     <rect x="0" y="0" width="310" height="450" rx="16" fill="#ffffff" stroke="#c084fc" stroke-width="3" stroke-dasharray="8 6"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="270" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="270" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
 
     <!-- 3: Acidophils (嗜酸性細胞 - Eosin stained vivid pink/red, GH & PRL) -->
     <g transform="translate(25, 40)">
@@ -65,10 +57,6 @@
       <circle cx="165" cy="95" r="34" fill="#fb7185" stroke="#e11d48" stroke-width="2.5"/>
       <circle cx="165" cy="95" r="12" fill="#881337"/>
       
-    <g class="badge" data-num="3">
-      <circle cx="35" cy="20" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="35" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
     </g>
 
     <!-- 4: Basophils (嗜鹼性細胞 - Basic dye deep blue/purple, TSH, ACTH, FSH, LH) -->
@@ -85,10 +73,6 @@
       <circle cx="170" cy="95" r="34" fill="#6366f1" stroke="#4338ca" stroke-width="2.5"/>
       <circle cx="170" cy="95" r="12" fill="#312e81"/>
       
-    <g class="badge" data-num="4">
-      <circle cx="35" cy="20" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="35" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
     </g>
   </g>
 

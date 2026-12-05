@@ -23,10 +23,6 @@
     <!-- 2: PIF / Dopamine inhibitory descending tone -->
     <path d="M 140 55 L 140 95" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow-neg)"/>
     
-    <g class="badge" data-num="2">
-      <circle cx="200" cy="25" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="200" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- Left: Anterior Pituitary secreting (1) PRL -->
@@ -37,10 +33,6 @@
     <!-- PRL secretion -->
     <path d="M 120 60 L 220 60" stroke="#db2777" stroke-width="3" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="1">
-      <circle cx="200" cy="20" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="200" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- Bottom Left: Mammary Alveolus (Milk Production by PRL [1] vs Ejection by Oxytocin [3]) -->
@@ -64,18 +56,10 @@
     <!-- Flow for Oxytocin (3) -->
     <path d="M 60 100 C 60 190, -30 250, -80 340" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="60" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="60" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
     
     <!-- Flow for ADH (4) -->
     <path d="M 200 100 L 200 190" stroke="#0284c7" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
     
-    <g class="badge" data-num="4">
-      <circle cx="210" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="210" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-    </g>
   </g>
 
   <!-- Bottom Right: Kidney Collecting Duct for ADH (4) Water Reabsorption -->

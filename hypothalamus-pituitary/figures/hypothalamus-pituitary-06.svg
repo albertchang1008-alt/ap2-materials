@@ -31,10 +31,6 @@
       <line x1="20" y1="25" x2="80" y2="25" stroke="#0284c7" stroke-width="3"/>
     </g>
     
-    <g class="badge" data-num="1">
-      <circle cx="105" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="105" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-    </g>
   </g>
 
   <!-- Column 2: Childhood Excess (2) - Gigantism (Epiphyseal plate open, longitudinal massive growth) -->
@@ -52,10 +48,6 @@
       <line x1="15" y1="12" x2="85" y2="12" stroke="#16a34a" stroke-width="4" stroke-dasharray="4 2"/>
     </g>
     
-    <g class="badge" data-num="2">
-      <circle cx="105" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="105" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
-    </g>
   </g>
 
   <!-- Column 3: Adult Excess (3) - Acromegaly (Epiphyseal plate closed, bone thickening, jaw, hands) -->
@@ -76,9 +68,5 @@
     <circle cx="45" cy="240" r="10" fill="#991b1b"/>
     <circle cx="165" cy="240" r="10" fill="#991b1b"/>
     
-    <g class="badge" data-num="3">
-      <circle cx="105" cy="30" r="18" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" filter="url(#shadow)"/>
-      <text x="105" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-    </g>
   </g>
 </svg>
