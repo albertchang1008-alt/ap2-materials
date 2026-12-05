@@ -750,3 +750,47 @@
 .btn-target.active:disabled { color: white; }
 img[data-assessment-figure] { display: block; width: 100%; height: auto; }
 .btn:disabled, .btn-state:disabled, .btn-state.gate-locked, .btn.gate-locked { opacity: 1; }
+
+/* Compact legend option (opt-in via legendDisplay: "compact") */
+#app-view .legends-container.legends-container--compact {
+  display: block;
+}
+#app-view .legend-list.legend-list--compact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  align-items: stretch;
+  width: 100%;
+}
+#app-view .legend-list.legend-list--compact .legend-row {
+  min-width: 0;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: 6px;
+  padding: 6px 8px;
+  line-height: 1.6;
+}
+#app-view .legend-list.legend-list--compact .legend-row.highlight {
+  grid-column: 1 / -1;
+  gap: 10px;
+  padding: 6px 10px;
+}
+#app-view .legend-list.legend-list--compact .legend-num {
+  flex-shrink: 0;
+  line-height: 1.6;
+}
+#app-view .legend-list.legend-list--compact .legend-text {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+#app-view .legend-list.legend-list--compact .legend-name {
+  font-weight: 600;
+  flex-shrink: 1;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.6;
+}
