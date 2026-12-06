@@ -152,7 +152,7 @@ window.MaterialShellContent = {
           "btnText": "蝶鞍與前方",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體住在腦底蝶骨上的小凹窩，叫做「蝶鞍」。它的正前方緊鄰視覺神經交會的「視交叉」，視交叉是旁邊的鄰居，不是垂體的一部分。",
+          "caption": "腦下垂體住在腦底蝶骨上的小凹窩，叫做「蝶鞍」。它的正前方緊鄰兩條視神經交會的「視交叉」，視交叉是旁邊的鄰居，不是垂體的一部分。",
           "highlightNums": [
             "3",
             "4",
@@ -427,7 +427,7 @@ window.MaterialShellContent = {
           "btnText": "分工與標的",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體分前葉、中間部與後葉：前葉分泌生長激素（GH）、泌乳激素（PRL）、TSH、ACTH（作用含腎上腺皮質）、FSH 及 LH。後葉只儲存與放出下視丘做好的激素。",
+          "caption": "腦下垂體分前葉、中間部與後葉。前葉分泌生長激素（GH）、泌乳激素（PRL）、甲狀腺刺激素（TSH）、促腎上腺皮質素（ACTH，作用對象包含腎上腺皮質）、濾泡刺激素（FSH）及黃體生成素（LH）。後葉只儲存與放出下視丘做好的激素。",
           "highlightNums": [
             "4",
             "6"
@@ -547,7 +547,7 @@ window.MaterialShellContent = {
           "btnText": "先分大類",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "前葉細胞依對染料的反應分兩類：容易染色的叫嗜染細胞（課本稱嗜色細胞），不容易染色的叫難染細胞（又稱厭色細胞）；嗜染細胞再分嗜酸性與嗜鹼性。圖中粉紅、藍紫與淡灰點分別對應這三種。",
+          "caption": "前葉細胞依對染料的反應分兩類：容易染色的叫嗜染細胞（又稱嗜色細胞），不容易染色的叫難染細胞（又稱厭色細胞）。嗜染細胞再分嗜酸性與嗜鹼性。圖中粉紅、藍紫與淡灰點分別對應這三種。",
           "highlightNums": [
             "1",
             "2"
@@ -623,7 +623,7 @@ window.MaterialShellContent = {
           "btnText": "ACTH的列法",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡較特別：它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不是只歸在單一類。",
+          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡比較特別。它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不是只歸在單一類。",
           "highlightNums": [
             "1",
             "4"
@@ -996,7 +996,7 @@ window.MaterialShellContent = {
           "btnText": "ADH接到體液教材",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "失血時，抗利尿激素（ADH）能讓小動脈收縮。它也會讓腎臟集尿管對水的通透性變大（更容易把水留住），詳細的保水機制在「腎小管再吸收與分泌」單元。",
+          "caption": "失血時，抗利尿激素（ADH）能讓小動脈收縮。它也會讓腎臟集尿管對水的通透性變大（更容易把水留住），詳細的保水機制在「腎小管再吸收、分泌與排泄」單元。",
           "highlightNums": [
             "4"
           ],
@@ -1169,7 +1169,7 @@ window.MaterialShellContent = {
           "btnText": "成人期過多",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果 GH 太多，手、腳和下巴的骨頭會變厚變大，這叫做「肢端肥大症」。",
+          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果 GH 太多，手、腳、臉頰和顎部的骨頭會變厚，這叫做「肢端肥大症」。",
           "highlightNums": [
             "3"
           ],
