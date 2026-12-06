@@ -291,7 +291,7 @@ window.MaterialShellContent = {
           "btnText": "化學分類",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "激素依化學結構分三類：胺類、胜肽與蛋白質類，以及類固醇類；前列腺素屬二十碳不飽和脂肪酸系列，作局部激素。化學結構跟「溶在水或脂肪裡」是兩種不同分法。",
+          "caption": "激素依化學結構分三類：胺類、胜肽與蛋白質類，以及類固醇類；前列腺素屬二十碳不飽和脂肪酸系列，作局部激素。化學結構跟「溶在水或脂肪裡」是兩種不同分法。圖中藍框是水溶性、黃框是脂溶性，編號 4 是兩者的分界。",
           "highlightNums": [
             "1",
             "2",
@@ -315,8 +315,8 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "溶解性分類",
-              "func": "比較水溶性與脂溶性"
+              "name": "水溶／脂溶分界",
+              "func": "藍框水溶性、黃框脂溶性"
             }
           ],
           "legendMode": "none",
@@ -354,8 +354,8 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "溶解性分類",
-              "func": "比較水溶性與脂溶性"
+              "name": "水溶／脂溶分界",
+              "func": "藍框水溶性、黃框脂溶性"
             }
           ],
           "legendMode": "none",
@@ -392,8 +392,8 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "溶解性分類",
-              "func": "比較水溶性與脂溶性"
+              "name": "水溶／脂溶分界",
+              "func": "藍框水溶性、黃框脂溶性"
             }
           ],
           "legendMode": "none",
