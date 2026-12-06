@@ -3,6 +3,7 @@ window.MaterialShellContent = {
   "slug": "hypothalamus-pituitary",
   "activityId": "endo-hypothalamus-pituitary-v1",
   "materialVersion": "hypothalamus-pituitary-ag1",
+  "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
     "start": "開始",
@@ -103,7 +104,7 @@ window.MaterialShellContent = {
           "btnText": "由莖部向上",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘經垂體莖與腦下垂體相連，垂體莖向上穿過鞍隔。由連接關係辨認位置，並把下視丘與腦下垂體分開辨認。",
+          "caption": "腦下垂體上方連著一段細柄叫「垂體莖」，向上穿過鞍隔連到下視丘。垂體莖就是連接這兩個部位的橋樑，從它就能把上下兩處分開認出。",
           "highlightNums": [
             "1",
             "2"
@@ -151,7 +152,7 @@ window.MaterialShellContent = {
           "btnText": "蝶鞍與前方",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體位於蝶骨的蝶鞍內，前方鄰視交叉。辨認圖時把所在處與前方鄰近構造分開，避免把視交叉當作垂體的一部分。",
+          "caption": "腦下垂體住在腦底蝶骨上的小凹窩，叫做「蝶鞍」。它的正前方緊鄰視覺神經交會的「視交叉」，視交叉是旁邊的鄰居，不是垂體的一部分。",
           "highlightNums": [
             "3",
             "4",
@@ -201,7 +202,7 @@ window.MaterialShellContent = {
           "btnText": "位置接到通路",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘透過門脈血流影響前葉，也透過神經纖維聯絡後葉。同一條莖部附近有不同聯絡方式，接下來要分辨訊息走哪裡。（圖中左側粉色為前葉、右側黃色為後葉，虛線示意下視丘的兩條聯絡路徑。）",
+          "caption": "下視丘用兩條路管腦下垂體：對前葉走門脈血流送調節訊號，對後葉則直接沿神經纖維送激素。圖中左側粉色是前葉、右側黃色是後葉，虛線代表這兩條聯絡路徑。",
           "highlightNums": [
             "1",
             "2",
@@ -327,7 +328,7 @@ window.MaterialShellContent = {
           "btnText": "前葉門脈",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "初級微血管叢接收下視丘的釋放或抑制因子，經垂體門靜脈到前葉次級微血管叢，再作用於前葉腺性細胞。（圖中紅色血管網與線條示意門脈血流。）",
+          "caption": "下視丘把釋放或抑制因子（控制前葉多放或少放激素的訊號）送進初級微血管叢，經垂體門靜脈流到前葉次級微血管叢，再作用於前葉細胞。圖中紅色血管網示意門脈血流。",
           "highlightNums": [
             "1",
             "2",
@@ -377,7 +378,7 @@ window.MaterialShellContent = {
           "btnText": "後葉神經通路",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘視上核及室旁核合成ADH與催產素，沿軸突送到後葉儲存。後葉負責釋放，合成部位仍是下視丘。（圖中黃色神經細胞與虛線示意軸突路徑。）",
+          "caption": "抗利尿激素（ADH）與催產素其實在下視丘（視上核與室旁核）做好，再沿神經細胞的長枝「軸突」送到後葉存起來，後葉只負責儲存與放出。圖中黃色神經細胞與虛線示意軸突路徑。",
           "highlightNums": [
             "1",
             "5",
@@ -426,7 +427,7 @@ window.MaterialShellContent = {
           "btnText": "分工與標的",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體分前葉、中間部與後葉。前葉分泌GH、PRL、TSH、ACTH、FSH及LH；ACTH作用標的包含腎上腺皮質。後葉儲存與釋放下視丘合成的激素。",
+          "caption": "腦下垂體分前葉、中間部與後葉：前葉分泌生長激素（GH）、泌乳激素（PRL）、TSH、ACTH（作用含腎上腺皮質）、FSH 及 LH。後葉只儲存與放出下視丘做好的激素。",
           "highlightNums": [
             "4",
             "6"
@@ -546,7 +547,7 @@ window.MaterialShellContent = {
           "btnText": "先分大類",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體前葉依染色反應可分難染細胞（又稱厭色細胞）與嗜染細胞；嗜染細胞再分嗜酸性與嗜鹼性。這是辨認激素來源的分類線索。（圖中前葉框內粉紅點、藍紫點與淡灰點分別對應嗜酸性、嗜鹼性與難染細胞。）",
+          "caption": "前葉細胞依對染料的反應分兩類：容易染色的叫嗜染細胞（課本稱嗜色細胞），不容易染色的叫難染細胞（又稱厭色細胞）；嗜染細胞再分嗜酸性與嗜鹼性。圖中粉紅、藍紫與淡灰點分別對應這三種。",
           "highlightNums": [
             "1",
             "2"
@@ -584,7 +585,7 @@ window.MaterialShellContent = {
           "btnText": "嗜酸與嗜鹼",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "嗜酸性細胞分泌GH與PRL；嗜鹼性細胞可分泌TSH、FSH、LH與ACTH。要把細胞染色分類與它分泌的激素一組一組對照。",
+          "caption": "容易染上酸性染料的「嗜酸性細胞」，負責分泌生長激素（GH）與泌乳激素（PRL）。染上鹼性染料的「嗜鹼性細胞」，則分泌 TSH、FSH、LH 與 ACTH。",
           "highlightNums": [
             "3",
             "4"
@@ -622,7 +623,7 @@ window.MaterialShellContent = {
           "btnText": "ACTH的列法",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "ACTH在細胞染色分類中同時列於難染細胞（又稱厭色細胞）與嗜鹼性細胞。把各類細胞與激素一起對照，不把ACTH只歸到嗜酸性細胞。",
+          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡較特別：它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不是只歸在單一類。",
           "highlightNums": [
             "1",
             "4"
@@ -732,7 +733,7 @@ window.MaterialShellContent = {
           "btnText": "生長作用",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "GH由前葉促生長細胞分泌，可促進骨骼與骨骼肌生長；部分作用經肝等器官的生長介質素IGF達成，不能只記住激素名稱。（圖中右下白框內為肝臟，釋出紫色點IGF；藍色實線為GH直接作用，紫色虛線為IGF間接路徑。）",
+          "caption": "生長激素（GH）由前葉分泌，能促進骨骼和骨骼肌生長，其中一部分要靠肝臟等器官分泌的生長介質素（IGF）接手幫忙。圖中右下白框是肝臟，釋出紫色點 IGF；藍實線是 GH 直接作用，紫虛線是 IGF 間接路徑。",
           "highlightNums": [
             "1",
             "2",
@@ -771,7 +772,7 @@ window.MaterialShellContent = {
           "btnText": "代謝方向",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "GH促進蛋白合成與脂肪異化，並減少細胞攝糖而有抗胰島素作用。生長作用不代表所有營養物的變化方向都相同。",
+          "caption": "GH 對不同營養物的方向不一樣：它會促進製造蛋白質、加速分解脂肪（脂肪異化）來供能，同時減少細胞吸收血糖，因此帶有抗胰島素作用。",
           "highlightNums": [
             "1",
             "2"
@@ -809,7 +810,7 @@ window.MaterialShellContent = {
           "btnText": "分泌調節",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "GHRF促進GH分泌，GHIF（體制素，又稱體抑素 somatostatin）則抑制。低血糖、壓力與熟睡可刺激GH分泌；先辨調節方向，再把條件接到分泌反應。（圖中上方綠色箭頭代表促進、紅色箭頭代表抑制。）",
+          "caption": "下視丘用兩種訊號管生長激素（GH）：GHRF 叫腦下垂體多放一點，GHIF（又叫體制素）叫它少放一點。肚子餓血糖低、有壓力、睡得很熟的時候，GH 會分泌得比較多。圖上綠色箭頭是「促進」，紅色箭頭是「抑制」。",
           "highlightNums": [
             "1",
             "4"
@@ -919,7 +920,7 @@ window.MaterialShellContent = {
           "btnText": "製乳與抑制",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "PRL由前葉分泌，促乳汁製造。平時主要受下視丘PIF抑制，PIF為多巴胺；吸吮時抑制減少，可促PRL釋放。",
+          "caption": "前葉分泌的泌乳激素（PRL）負責讓乳腺做出乳汁。平時下視丘會放出多巴胺（扮演 PIF，泌乳激素抑制因子）踩住煞車；嬰兒吸吮時煞車一鬆，PRL 就會放出更多。",
           "highlightNums": [
             "1",
             "2"
@@ -957,7 +958,7 @@ window.MaterialShellContent = {
           "btnText": "製乳不是射乳",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "PRL的造乳與催產素參與的射乳是不同分工。懷孕時PRL可增加，但高動情激素與黃體激素會抑制其泌乳作用。",
+          "caption": "泌乳激素（PRL）管的是「做乳汁」，後葉放出的催產素才負責把乳汁推出去的「射乳」，兩者分工不同。懷孕時 PRL 雖會增加，但高濃度的動情激素與黃體激素會先壓住它泌乳。",
           "highlightNums": [
             "1",
             "3"
@@ -995,7 +996,7 @@ window.MaterialShellContent = {
           "btnText": "ADH接到體液教材",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "失血時ADH可收縮小動脈；ADH增加集尿管對水的通透性，保水機制請接到體液教材「腎小管再吸收與分泌」複習。",
+          "caption": "失血時，抗利尿激素（ADH）能讓小動脈收縮。它也會讓腎臟集尿管對水的通透性變大（更容易把水留住），詳細的保水機制在「腎小管再吸收與分泌」單元。",
           "highlightNums": [
             "4"
           ],
@@ -1104,7 +1105,7 @@ window.MaterialShellContent = {
           "btnText": "先認生長作用",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "GH正常可促進骨骼與骨骼肌生長。比較同一激素在不同成長階段分泌過多的表現時，先把正常作用與功能異常分開。",
+          "caption": "正常的生長激素（GH）會促進骨骼和骨骼肌生長。如果分泌太多，兒童和成人因為骨骼發育階段不同，表現也會不一樣。",
           "highlightNums": [
             "1"
           ],
@@ -1136,7 +1137,7 @@ window.MaterialShellContent = {
           "btnText": "兒童期過多",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "兒童GH過多可致巨人症。辨認此對照先看成長階段，不把兒童的名稱直接套到成人分泌過多的情形。",
+          "caption": "兒童的骨骺板還沒閉合，長骨還能繼續變長。如果這時生長激素（GH）太多，長骨就會長得特別長，出現「巨人症」。",
           "highlightNums": [
             "2"
           ],
@@ -1168,7 +1169,7 @@ window.MaterialShellContent = {
           "btnText": "成人期過多",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "成人GH過多可致肢端肥大症。與兒童GH過多的對照一起記，重點在同一激素與不同成長階段的表現。",
+          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果 GH 太多，手、腳和下巴的骨頭會變厚變大，這叫做「肢端肥大症」。",
           "highlightNums": [
             "3"
           ],

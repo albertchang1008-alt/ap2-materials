@@ -3,6 +3,7 @@ window.MaterialShellContent = {
   "slug": "hormone-basics",
   "activityId": "endo-hormone-basics-v1",
   "materialVersion": "hormone-basics-ag1",
+  "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
     "start": "開始",
@@ -103,7 +104,7 @@ window.MaterialShellContent = {
           "btnText": "血液傳訊",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "內分泌腺把激素釋入血液，再送往具有專一接受器的標的細胞。血流是輸送路徑，接受器則決定細胞能否回應。",
+          "caption": "內分泌腺把激素送進血液，靠血流帶往全身。只有帶專一接受器（能認出並接住那種激素）的細胞才收得到訊息，這就是標的細胞。",
           "highlightNums": [
             "1",
             "2",
@@ -142,7 +143,7 @@ window.MaterialShellContent = {
           "btnText": "有管與無管",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "內分泌用血液輸送，外分泌用導管輸送。可用升糖素送到肝與汗經導管到皮膚對照，兩條輸送路徑不能互換。",
+          "caption": "內分泌腺沒有導管，把激素放進血液送出去，例如升糖素隨血送到肝臟。外分泌腺有導管，像汗腺直接用導管把汗送到皮膚表面。",
           "highlightNums": [
             "1",
             "4"
@@ -180,7 +181,7 @@ window.MaterialShellContent = {
           "btnText": "少量也有反應",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "激素量很少就可以引起反應。激素隨血液到達各處，也不表示所有細胞都有相同接受器，或都產生相同反應。",
+          "caption": "激素只要一點點量，就能讓細胞起反應。雖然血液會把激素帶到全身，但細胞有沒有對應的接受器、接到後做什麼反應，還是看各細胞自己。",
           "highlightNums": [
             "2",
             "3"
@@ -290,7 +291,7 @@ window.MaterialShellContent = {
           "btnText": "化學分類",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "依化學結構，激素可分胺類、胜肽與蛋白質類，以及類固醇類。前列腺素屬二十碳不飽和脂肪酸系列，可作局部激素；化學分類與溶解性不同。",
+          "caption": "激素依化學結構分三類：胺類、胜肽與蛋白質類，以及類固醇類；前列腺素屬二十碳不飽和脂肪酸系列，作局部激素。化學結構跟「溶在水或脂肪裡」是兩種不同分法。",
           "highlightNums": [
             "1",
             "2",
@@ -329,7 +330,7 @@ window.MaterialShellContent = {
           "btnText": "各類的例子",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "兒茶酚胺與甲狀腺素同列胺類；GH與胰島素列在胜肽蛋白質類；醛固酮與性激素則是膽固醇衍生的類固醇。",
+          "caption": "胺類包含兒茶酚胺和甲狀腺素。生長激素（GH，促進身體生長）和胰島素由胺基酸串成，屬胜肽與蛋白質類。醛固酮與性激素用膽固醇做成，屬類固醇類。",
           "highlightNums": [
             "1",
             "2",
@@ -368,7 +369,7 @@ window.MaterialShellContent = {
           "btnText": "甲狀腺素的例子",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "甲狀腺素在化學分類上屬胺類，卻具有脂溶性。不能因為脂溶性就叫它類固醇，也不能把所有胺類都當成同一種溶解性。胺類水脂溶性皆有：兒茶酚胺水溶性、甲狀腺素脂溶性。",
+          "caption": "同一種化學分類裡，溶解性不一定相同，例如胺類裡既有水溶性的兒茶酚胺，也有脂溶性的甲狀腺素。甲狀腺素雖然溶於脂肪，依結構仍屬胺類，不是類固醇。",
           "highlightNums": [
             "1",
             "4"
@@ -478,7 +479,7 @@ window.MaterialShellContent = {
           "btnText": "膜接受器",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "水溶性激素先在細胞外與膜接受器結合，再藉細胞內的第二傳訊者傳遞訊息。膜外的激素與膜內的傳訊者是不同角色。",
+          "caption": "水溶性激素進不去細胞膜，只能在細胞外接上膜表面的接受器。接到後，由細胞內另一群分子當「第二傳訊者」，幫它把消息往內傳。",
           "highlightNums": [
             "1",
             "2"
@@ -521,7 +522,7 @@ window.MaterialShellContent = {
           "btnText": "cAMP路徑",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "cAMP路徑由環腺苷酶（又稱腺苷環酶）把ATP轉成cAMP，再調節PKA。注意訊息在細胞內接續傳遞，而不是把cAMP當成腺體分泌的激素。（圖中膜上藍色方塊為環腺苷酶，透過綠色膜蛋白接續傳訊。）",
+          "caption": "膜上的環腺苷酶把 ATP（能量分子）變成 cAMP（環腺苷酸），再去調節 PKA（蛋白質激酶 A）。cAMP 是細胞內的傳訊者，不是腺體分泌的激素。圖中膜上藍色方塊為環腺苷酶，透過綠色膜蛋白傳訊。",
           "highlightNums": [
             "3",
             "4",
@@ -565,7 +566,7 @@ window.MaterialShellContent = {
           "btnText": "第一與第二",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "激素是第一傳訊者，cAMP等是第二傳訊者。膜外訊息可改變胞內酶、分泌與肌肉活動，這是接受訊息後的細胞反應。",
+          "caption": "停在膜外的激素是先到場的「第一傳訊者」，細胞內接手的 cAMP 等則是「第二傳訊者」。這套傳訊能改變細胞內的酶、分泌與肌肉活動。",
           "highlightNums": [
             "1",
             "4",
@@ -681,7 +682,7 @@ window.MaterialShellContent = {
           "btnText": "PLC與分支",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "水溶性激素的傳訊不只cAMP一條路。另有PLC路徑，形成IP3與DAG，兩個分支接續影響細胞內的反應。",
+          "caption": "水溶性激素還有另一條膜上路徑，由磷脂酶 C（PLC，切開膜上分子的酶）啟動。它會做出 IP3 與 DAG 兩個傳訊分子，分兩路影響細胞反應。",
           "highlightNums": [
             "1",
             "2",
@@ -720,7 +721,7 @@ window.MaterialShellContent = {
           "btnText": "IP3與鈣",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "在PLC路徑中，IP3促進鈣動員。它和DAG的作用要分開記，不能把兩個訊息分支的後續作用直接互換。",
+          "caption": "在 PLC 路徑中，IP3（纖維醇三磷酸）這一支負責促鈣動員，讓細胞內可用鈣離子增加。它和另一支 DAG 各管不同工作。",
           "highlightNums": [
             "2"
           ],
@@ -757,7 +758,7 @@ window.MaterialShellContent = {
           "btnText": "DAG與PKC",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "在同一條PLC路徑中，DAG可活化PKC；cAMP路徑則調節PKA。對照分支與作用對象，比只記縮寫更容易辨認。",
+          "caption": "PLC 路徑的另一支 DAG 會活化蛋白質激酶 C（PKC），讓細胞起反應。相對地，cAMP 路徑調節的是蛋白質激酶 A（PKA）。",
           "highlightNums": [
             "3",
             "4"
@@ -867,7 +868,7 @@ window.MaterialShellContent = {
           "btnText": "進入細胞",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "類固醇與甲狀腺激素可通過細胞膜，經細胞內接受器影響基因表現。這條路與先結合膜接受器的傳訊方式不同。",
+          "caption": "類固醇與甲狀腺激素能穿過細胞膜進到細胞裡，接上細胞內接受器。它們會影響基因表現（決定細胞做哪些蛋白質），走法跟膜接受器不同。",
           "highlightNums": [
             "1",
             "2"
@@ -905,7 +906,7 @@ window.MaterialShellContent = {
           "btnText": "轉錄與蛋白質",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "激素與接受器作用後，調節DNA轉錄，形成mRNA與新蛋白質，再改變細胞功能。要把接受訊息與後續製造步驟接起來。（圖中虛線圓內為含DNA的細胞核，轉錄出的橘色波浪線為mRNA，與核外棕色雙球核糖體結合。）",
+          "caption": "激素接上細胞內接受器後，會調節 DNA 轉錄（把基因抄成 mRNA 藍圖），再做出新蛋白質來改變細胞功能。圖中虛線圓是含 DNA 的細胞核，橘色波浪線是 mRNA，會到核外接上棕色核糖體。",
           "highlightNums": [
             "2",
             "3",
@@ -944,7 +945,7 @@ window.MaterialShellContent = {
           "btnText": "不是所有胺類都相同",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "類固醇與甲狀腺激素均可有基因作用；兒茶酚胺則走膜表面接受器。化學分類同屬胺類，也不表示作用入口都相同。",
+          "caption": "類固醇和甲狀腺激素都能進細胞影響基因；同樣屬胺類的兒茶酚胺卻進不去，必須走膜表面接受器。化學分類同一類，不代表進入細胞的方式相同。",
           "highlightNums": [
             "1",
             "2"
@@ -1054,7 +1055,7 @@ window.MaterialShellContent = {
           "btnText": "負回饋",
           "img": "figures/hormone-basics-06.svg",
           "ratio": "4 / 3",
-          "caption": "多數恆定調節屬負回饋，反應會減弱原刺激。判斷時要看完整因果環，不能只看到某個激素增加，就判定是哪一種回饋。（圖中上方紅色虛線為負回饋，減號代表抑制。）",
+          "caption": "大多數維持身體穩定的調節屬負回饋：做出反應後，會回頭減弱原本的刺激。判斷回饋要看整圈因果，不能只看某個激素變多或變少。圖中上方紅色虛線為負回饋，減號代表抑制。",
           "highlightNums": [
             "1",
             "2",
@@ -1093,7 +1094,7 @@ window.MaterialShellContent = {
           "btnText": "正回饋",
           "img": "figures/hormone-basics-06.svg",
           "ratio": "4 / 3",
-          "caption": "正回饋的反應會加強原刺激，可用分娩催產素為例。正負表示反應的方向，不是在評價對身體有益或有害。（圖中下方綠色虛線為正回饋，加號代表加強。）",
+          "caption": "正回饋的反應會讓原刺激越來越強，例如分娩時催產素讓收縮更強。這裡的「正」和「負」只代表作用方向，不是好壞評價。圖中下方綠色虛線為正回饋，加號代表加強。",
           "highlightNums": [
             "1",
             "2",
@@ -1132,7 +1133,7 @@ window.MaterialShellContent = {
           "btnText": "長路徑與短路徑",
           "img": "figures/hormone-basics-06.svg",
           "ratio": "4 / 3",
-          "caption": "周邊激素回到垂體或下視丘是長路徑；垂體激素回到下視丘是短路徑。判斷路徑長短，要辨認訊息從哪裡回到哪裡。",
+          "caption": "看回饋路徑長短，就看訊號從哪一關回頭：下游周邊腺體的激素回到腦下垂體或下視丘叫長路徑；腦下垂體激素回頭調控下視丘則叫短路徑。",
           "highlightNums": [
             "1",
             "2"
