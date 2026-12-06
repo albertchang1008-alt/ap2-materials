@@ -1,0 +1,42 @@
+{
+  "assets/OpenStax-23.18.jpg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.18，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與解剖構造，遮除英文標籤並加上互動編號"
+  },
+  "assets/OpenStax-23.19.jpg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.19，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與解剖構造，遮除英文標籤並加上互動編號"
+  },
+  "assets/OpenStax-23.21.jpg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.21，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與解剖構造，遮除英文標籤並加上互動編號"
+  },
+  "assets/OpenStax-23.23.jpg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.23，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "保留原圖與解剖構造，遮除英文標籤並加上互動編號"
+  },
+  "figures/intestines-caseq01-23-3-numbered.svg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.3，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "裁切顯示範圍、遮除原印刷標籤與引線，沿用已校正的端點加上作答編號"
+  },
+  "figures/intestines-04.svg": {
+    "source": "自製教學向量圖（依據小腸運動教材）",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": false
+  },
+  "figures/intestines-06-tryout.svg": {
+    "source": "自製教學向量圖（依據迴盲瓣與排便反射教材）",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "Tryout 標號層調整，第 6 號與第 5 號分開"
+  },
+  "figures/intestines-caseq01-23-3-native.svg": {
+    "source": "OpenStax，Anatomy and Physiology 2e，23.3，https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0",
+    "modified": "Tryout 另置編號與英文遮罩，保留原 JPEG 和原印刷引線"
+  }
+}

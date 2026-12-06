@@ -1,0 +1,38 @@
+#app > header, #app > main > .stage-nav {
+  display: none;
+}
+#app > main { padding-top: 6px; }
+@media (max-width: 600px) {
+  #app main { padding-inline: 12px; }
+  .d6-lobule .layout:has(.answer-names > button:nth-child(4)) .answer-names button {
+    min-width: 0;
+    flex: 1 1 45%;
+    padding-inline: 6px;
+  }
+}
+
+@media (max-width: 600px) {
+  #app .figure-frame.focus-mode { height: calc(.36 * var(--review-viewport-height)); }
+  #app .layout:has(.work > .prompt) .figure-frame.focus-mode {
+    height: min(calc(.31 * var(--review-viewport-height)), 260px);
+  }
+  .d6-legacy #app .layout:has(.statement-pad) .figure-frame.focus-mode {
+    height: clamp(163px, calc(.31 * var(--review-viewport-height) - 360px * (var(--font-scale) - 1)), 260px);
+  }
+  .d6-lobule #app .layout:has(.answer-names > button:nth-child(4)) .figure-frame.focus-mode { height: 148px; }
+  .d6-lobule #app .layout:has(.answer-names > button:nth-child(4)) .figure-frame.focus-mode.l23-route-revealed { height: 168px; }
+  .d6-lobule [data-path-badge="outflow"] rect {
+    transform: scaleY(.87);
+  }
+}
+
+@media (max-width: 600px) {
+  .d6-lobule .layout:has([data-path-badges]):is(:has(#reveal), :has(.l23-route-revealed)) .answer-names {
+    display: none;
+  }
+}
+
+/* The v3.4 core sizes the frame. Keep the approved route-reveal size. */
+body[data-review-nav="3.4"] #app.nav-v34 .layout:has(.visual) .figure-frame.focus-mode:not(.l23-route-revealed) {
+  height: var(--nav-frame-height);
+}

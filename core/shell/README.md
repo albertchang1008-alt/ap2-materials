@@ -102,3 +102,12 @@ compare-d7 使用 os.tmpdir() 建立原版／新組裝版，localhost ephemeral 
 
 test/figure-stub.js 僅供合成測試；正式教材不要載入。figure.test.mjs 不使用真教材資料。
 check.mjs 只精確增加本 README 為允許文件，其他 core Markdown 仍拒絕。
+
+## 圖例顯示模式（`legendDisplay`）
+
+預設未設定時為現行行為（超過 5 項可收合、每項一行含說明）。
+可在教材頂層（`lesson-data`）設定 `legendDisplay: 'compact'`，亦可在關卡或狀態層以 `legendDisplay` 覆寫（例如某狀態設 `'default'` 退回現行行為）：
+- 永遠展開，不顯示「看圖例 ▼／收起圖例 ▲」按鈕。
+- 黃底（`highlightNums`）項目排在前方（各自保留原編號順序），一項一行完整顯示「編號＋名稱＋（作用說明）」。
+- 非黃底項目只顯示「編號＋名稱」（不顯示作用說明），兩欄並排、長名稱可換行不截字。
+- `legendMode: 'required'` 的看圖例閘門行為維持不變。
