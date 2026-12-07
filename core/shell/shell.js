@@ -737,11 +737,27 @@ function installRequiredFigures(App) {
         let legendsHtml = '';
         const legendsList = currentState.legends || [];
         if (legendsList.length > 0) {
-          const isCollapsible = legendsList.length > 5;
-          const isExpanded = !isCollapsible || this.state.isLegendExpanded;
+          const legendDisplayMode = currentState.legendDisplay !== undefined
+            ? currentState.legendDisplay
+            : (level.legendDisplay !== undefined ? level.legendDisplay : this.data.legendDisplay);
+          const isCompactLegend = legendDisplayMode === 'compact';
+          const isCollapsible = !isCompactLegend && legendsList.length > 5;
+          const isExpanded = isCompactLegend || !isCollapsible || this.state.isLegendExpanded;
 
-          const rows = legendsList.map(lg => {
-            const isHighlight = currentState.highlightNums && (currentState.highlightNums.includes(lg.num) || currentState.highlightNums.includes(lg.name));
+          const isItemHighlight = lg => Boolean(
+            currentState.highlightNums &&
+            (currentState.highlightNums.includes(lg.num) || currentState.highlightNums.includes(lg.name))
+          );
+
+          const orderedLegends = isCompactLegend
+            ? [
+                ...legendsList.filter(isItemHighlight),
+                ...legendsList.filter(lg => !isItemHighlight(lg))
+              ]
+            : legendsList;
+
+          const rows = orderedLegends.map(lg => {
+            const isHighlight = isItemHighlight(lg);
             let sampleBox = '';
             if (lg.sample) {
               if (lg.sample.img) {
@@ -749,6 +765,17 @@ function installRequiredFigures(App) {
               } else {
                 sampleBox = `<div class="legend-sample-thumb pending"><span>${this.ui.legendUnavailable}</span></div>`;
               }
+            }
+            if (isCompactLegend) {
+              const showFunc = Boolean(lg.func) && isHighlight;
+              return `
+                <div class="legend-row ${isHighlight ? 'highlight' : ''}">
+                  ${lg.num ? `<span class="legend-num">${lg.num}</span>` : sampleBox}
+                  <span class="legend-text">
+                    <span class="legend-name">${lg.name}</span>${showFunc ? ` <span class="text-sm text-muted">(${lg.func})</span>` : ''}
+                  </span>
+                </div>
+              `;
             }
             return `
               <div class="legend-row ${isHighlight ? 'highlight' : ''}">
@@ -760,7 +787,7 @@ function installRequiredFigures(App) {
           }).join('');
 
           legendsHtml = `
-            <div class="legends-container">
+            <div class="legends-container${isCompactLegend ? ' legends-container--compact' : ''}">
               <div class="legend-header" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
                 <span class="legend-title">${this.ui.legendHeading}</span>
                 ${currentState.legendMode === 'required' ? `
@@ -785,7 +812,7 @@ function installRequiredFigures(App) {
                   ${isExpanded ? '收起圖例 ▲' : '看圖例 ▼'}
                 </button>
               ` : ''}
-              <div class="legend-list" style="${isExpanded && !isLocked ? '' : 'display: none;'}">${rows}</div>
+              <div class="legend-list${isCompactLegend ? ' legend-list--compact' : ''}" style="${isExpanded && !isLocked ? '' : 'display: none;'}">${rows}</div>
             </div>
           `;
         } else if (currentState.legendReason) {

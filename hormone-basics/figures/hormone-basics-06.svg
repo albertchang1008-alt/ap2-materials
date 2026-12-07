@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrow-neg" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-pos" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#f8fafc"/>
+
+  <!-- Main Forward Axis Boxes -->
+  <!-- 1: Original Stimulus (原刺激) -->
+  <g transform="translate(60, 230)">
+    <rect x="0" y="0" width="150" height="100" rx="14" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/>
+    <circle cx="75" cy="50" r="26" fill="#f87171" fill-opacity="0.3"/>
+    <path d="M 65 35 L 85 50 L 65 65 Z" fill="#dc2626"/>
+    
+  </g>
+
+  <!-- Forward Flow Arrow 1 -->
+  <path d="M 215 280 L 295 280" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Endocrine Control Center (內分泌腺) -->
+  <g transform="translate(305, 230)">
+    <rect x="0" y="0" width="170" height="100" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+    <!-- Gland / secretory vesicle icon -->
+    <circle cx="60" cy="50" r="20" fill="#38bdf8"/>
+    <circle cx="95" cy="42" r="14" fill="#38bdf8"/>
+    <circle cx="115" cy="58" r="12" fill="#38bdf8"/>
+  </g>
+
+  <!-- Forward Flow Arrow 2 (Hormone delivery) -->
+  <path d="M 480 280 L 560 280" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- 2: Target Response (反應) -->
+  <g transform="translate(570, 230)">
+    <rect x="0" y="0" width="160" height="100" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2.5"/>
+    <!-- Target cell effect icon -->
+    <circle cx="80" cy="50" r="26" fill="#86efac" fill-opacity="0.4"/>
+    <path d="M 65 50 L 75 60 L 95 40" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  </g>
+
+  <!-- 3: Negative Feedback Loop (Top Red Arc) -->
+  <g>
+    <!-- Loop path returning from Response back to Stimulus -->
+    <path d="M 650 225 C 650 110, 135 110, 135 220" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#arrow-neg)"/>
+    <!-- Inhibition sign circle (-) -->
+    <circle cx="390" cy="115" r="22" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+    <line x1="378" y1="115" x2="402" y2="115" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+    
+  </g>
+
+  <!-- 4: Positive Feedback Loop (Bottom Green Arc) -->
+  <g>
+    <!-- Loop path reinforcing stimulus -->
+    <path d="M 650 335 C 650 470, 135 470, 135 340" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#arrow-pos)"/>
+    <!-- Stimulation sign circle (+) -->
+    <circle cx="390" cy="470" r="22" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+    <line x1="378" y1="470" x2="402" y2="470" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+    <line x1="390" y1="458" x2="390" y2="482" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+    
+  </g>
+</svg>

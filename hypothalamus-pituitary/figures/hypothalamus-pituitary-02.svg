@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrow-neg" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-pos" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#f8fafc"/>
+
+  <!-- 1: Hypothalamus Region -->
+  <g transform="translate(100, 50)">
+    <rect x="0" y="0" width="600" height="150" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <!-- Parvocellular neurons (to primary capillary) -->
+    <circle cx="140" cy="50" r="16" fill="#3b82f6"/>
+    <path d="M 140 66 L 140 135" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+    
+    <!-- Magnocellular neurons (to posterior lobe) -->
+    <circle cx="420" cy="50" r="18" fill="#ea580c"/>
+    <!-- 5: Long Axons tract descending to posterior lobe -->
+    <path d="M 420 68 C 420 180, 480 250, 490 350" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+    
+    
+    
+  </g>
+
+  <!-- 2: Primary Capillary Plexus in Median Eminence -->
+  <g transform="translate(190, 180)">
+    <rect x="0" y="0" width="130" height="60" rx="12" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+    <!-- Capillary mesh -->
+    <path d="M 20 20 Q 65 5, 110 20 T 110 45 Q 65 55, 20 40 Z" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+    
+  </g>
+
+  <!-- 3: Hypophyseal Portal Veins descending through stalk -->
+  <g transform="translate(210, 240)">
+    <path d="M 40 5 L 20 120" stroke="#991b1b" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 40 5 L 20 120" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 40 5 L 20 120" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6"/>
+    
+  </g>
+
+  <!-- Left Side: Anterior Lobe with (4) Secondary Capillary Plexus -->
+  <g transform="translate(120, 360)">
+    <rect x="0" y="0" width="250" height="190" rx="16" fill="#fbcfe8" stroke="#db2777" stroke-width="3"/>
+    <!-- 4: Secondary Capillary Plexus distributing releasing hormones to endocrine cells -->
+    <rect x="30" y="35" width="190" height="120" rx="12" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+    <path d="M 50 60 C 90 40, 140 80, 190 60" stroke="#dc2626" stroke-width="3" fill="none"/>
+    <path d="M 50 110 C 100 130, 150 90, 190 120" stroke="#dc2626" stroke-width="3" fill="none"/>
+    <!-- Anterior pituitary gland cells -->
+    <circle cx="70" cy="85" r="12" fill="#f472b6"/>
+    <circle cx="120" cy="75" r="12" fill="#a855f7"/>
+    <circle cx="165" cy="90" r="12" fill="#f472b6"/>
+    
+  </g>
+
+  <!-- Right Side: (6) Posterior Lobe receiving direct axon terminals -->
+  <g transform="translate(430, 360)">
+    <rect x="0" y="0" width="250" height="190" rx="16" fill="#fed7aa" stroke="#ea580c" stroke-width="3"/>
+    <!-- Axon terminals and neurosecretory bodies -->
+    <ellipse cx="80" cy="70" rx="14" ry="10" fill="#c2410c"/>
+    <ellipse cx="150" cy="80" rx="14" ry="10" fill="#c2410c"/>
+    <!-- Surrounding systemic capillary bed taking up ADH & Oxytocin -->
+    <path d="M 40 130 Q 120 110, 210 130" stroke="#ef4444" stroke-width="8" fill="none"/>
+    <circle cx="80" cy="105" r="6" fill="#38bdf8"/>
+    <circle cx="150" cy="110" r="6" fill="#f43f5e"/>
+    
+  </g>
+</svg>
