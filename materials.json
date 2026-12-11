@@ -106,5 +106,95 @@
     "figures": [
       "教案包教學用"
     ]
+  },
+  {
+    "slug": "thyroid-parathyroid",
+    "title": "甲狀腺與副甲狀腺",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "thyroid-parathyroid-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "adrenal",
+    "title": "腎上腺",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "adrenal-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "pancreatic-islets",
+    "title": "胰島與血糖調節（含松果體、胸腺）",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "pancreatic-islets-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "sex-differentiation",
+    "title": "性分化與配子的減數分裂",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "sex-differentiation-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "male-reproductive",
+    "title": "男性生殖構造",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "male-reproductive-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "spermatogenesis-testosterone",
+    "title": "精子生成與男性內分泌",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "spermatogenesis-testosterone-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "female-reproductive",
+    "title": "女性生殖構造",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "female-reproductive-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "ovarian-uterine-cycle",
+    "title": "卵巢週期、子宮週期與激素",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "ovarian-uterine-cycle-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
+  },
+  {
+    "slug": "pregnancy-lactation",
+    "title": "受精、懷孕、分娩與泌乳",
+    "nodeTotal": 0,
+    "questionTotal": 0,
+    "materialVersion": "pregnancy-lactation-ag1-placeholder",
+    "figures": [
+      "待建置"
+    ]
   }
 ]
