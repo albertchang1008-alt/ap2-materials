@@ -110,31 +110,33 @@
   {
     "slug": "thyroid-parathyroid",
     "title": "甲狀腺與副甲狀腺",
-    "nodeTotal": 0,
-    "questionTotal": 0,
-    "materialVersion": "thyroid-parathyroid-ag1-placeholder",
+    "nodeTotal": 21,
+    "questionTotal": 33,
+    "materialVersion": "thyroid-parathyroid-ag1",
     "figures": [
-      "待建置"
+      "CC BY 3.0（候選原圖未匯入；待教師裁定）",
+      "教案包教學用"
     ]
   },
   {
     "slug": "adrenal",
     "title": "腎上腺",
-    "nodeTotal": 0,
-    "questionTotal": 0,
-    "materialVersion": "adrenal-ag1-placeholder",
+    "nodeTotal": 20,
+    "questionTotal": 33,
+    "materialVersion": "adrenal-ag1",
     "figures": [
-      "待建置"
+      "CC BY 3.0（候選原圖未匯入；待教師裁定）",
+      "教案包教學用"
     ]
   },
   {
     "slug": "pancreatic-islets",
-    "title": "胰島與血糖調節（含松果體、胸腺）",
-    "nodeTotal": 0,
-    "questionTotal": 0,
-    "materialVersion": "pancreatic-islets-ag1-placeholder",
+    "title": "胰島與血糖調節",
+    "nodeTotal": 20,
+    "questionTotal": 34,
+    "materialVersion": "pancreatic-islets-ag1",
     "figures": [
-      "待建置"
+      "教案包教學用"
     ]
   },
   {
