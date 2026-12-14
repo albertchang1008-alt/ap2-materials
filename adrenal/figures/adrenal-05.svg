@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.14"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrow-pos" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-neg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#f8fafc"/>
+
+  <!-- 5 Stimuli (left) -->
+  <rect x="45" y="210" width="145" height="175" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" filter="url(#shadow)"/>
+  <!-- Stress lightning, low glucose drop, circadian clock -->
+  <path d="M 88 242 L 72 272 L 88 272 L 78 300 L 106 264 L 88 264 Z" fill="#dc2626"/>
+  <circle cx="145" cy="272" r="20" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+  <path d="M 145 260 L 145 272 L 154 278" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 118 320 C 102 345, 134 360, 118 320 Z" fill="#f97316"/>
+  <path d="M 118 205 C 118 115, 225 105, 290 105" fill="none" stroke="#d97706" stroke-width="3.5" marker-end="url(#arrow-amber)"/>
+
+  <!-- 1 Hypothalamus -->
+  <rect x="298" y="68" width="170" height="72" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" filter="url(#shadow)"/>
+  <circle cx="383" cy="104" r="16" fill="#3b82f6"/>
+  <path d="M 383 144 L 383 206" stroke="#16a34a" stroke-width="4" marker-end="url(#arrow-pos)"/>
+
+  <!-- 2 Anterior Pituitary -->
+  <rect x="298" y="214" width="170" height="72" rx="16" fill="#fce7f3" stroke="#db2777" stroke-width="2.5" filter="url(#shadow)"/>
+  <ellipse cx="383" cy="250" rx="34" ry="18" fill="#f472b6" opacity="0.65"/>
+  <path d="M 383 290 L 383 356" stroke="#16a34a" stroke-width="4" marker-end="url(#arrow-pos)"/>
+
+  <!-- 3 Adrenal Cortex -->
+  <path d="M 308 455 C 312 395, 345 362, 383 362 C 421 362, 454 395, 458 455 Z" fill="#fdba74" stroke="#c2410c" stroke-width="3" filter="url(#shadow)"/>
+  <path d="M 345 450 C 350 415, 365 398, 383 398 C 401 398, 416 415, 421 450 Z" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+
+  <!-- 4 Negative Feedback Loop -->
+  <path d="M 304 415 C 228 415, 228 104, 292 104" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#arrow-neg)"/>
+  <path d="M 244 250 L 292 250" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="6 5" marker-end="url(#arrow-neg)"/>
+  <circle cx="244" cy="250" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <line x1="235" y1="250" x2="253" y2="250" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 6 Target Tissues (Liver, Muscle, Adipose, Immune) -->
+  <rect x="545" y="185" width="210" height="260" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M 462 415 C 505 415, 515 315, 540 315" fill="none" stroke="#0369a1" stroke-width="4" marker-end="url(#arrow)"/>
+  <!-- Liver -->
+  <path d="M 575 245 C 575 215, 608 210, 642 218 C 646 234, 620 255, 575 245 Z" fill="#b45309" opacity="0.82"/>
+  <!-- Muscle -->
+  <ellipse cx="695" cy="232" rx="34" ry="16" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+  <!-- Adipose -->
+  <circle cx="605" cy="315" r="22" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  <!-- Immune cell (inhibition icon) -->
+  <circle cx="695" cy="315" r="22" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <line x1="680" y1="300" x2="710" y2="330" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
