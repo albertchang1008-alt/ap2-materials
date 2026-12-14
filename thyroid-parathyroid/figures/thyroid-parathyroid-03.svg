@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.14"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrow-pos" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-neg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#f8fafc"/>
+
+  <!-- Left Card: Thyroid Tissue -->
+  <rect x="40" y="45" width="375" height="510" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <g opacity="0.55">
+    <circle cx="110" cy="120" r="46" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="166.0" cy="120.0" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="166.0" cy="120.0" r="5.4" fill="#1d4ed8"/>
+    <circle cx="155.3" cy="152.9" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="155.3" cy="152.9" r="5.4" fill="#1d4ed8"/>
+    <circle cx="127.3" cy="173.3" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="127.3" cy="173.3" r="5.4" fill="#1d4ed8"/>
+    <circle cx="92.7" cy="173.3" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="92.7" cy="173.3" r="5.4" fill="#1d4ed8"/>
+    <circle cx="64.7" cy="152.9" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="64.7" cy="152.9" r="5.4" fill="#1d4ed8"/>
+    <circle cx="54.0" cy="120.0" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="54.0" cy="120.0" r="5.4" fill="#1d4ed8"/>
+    <circle cx="64.7" cy="87.1" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="64.7" cy="87.1" r="5.4" fill="#1d4ed8"/>
+    <circle cx="92.7" cy="66.7" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="92.7" cy="66.7" r="5.4" fill="#1d4ed8"/>
+    <circle cx="127.3" cy="66.7" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="127.3" cy="66.7" r="5.4" fill="#1d4ed8"/>
+    <circle cx="155.3" cy="87.1" r="16" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="155.3" cy="87.1" r="5.4" fill="#1d4ed8"/>
+  </g>
+  <!-- Main Thyroid Follicle: 1 Colloid & 2 Follicular cells -->
+  <circle cx="235" cy="290" r="102" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+  <circle cx="235" cy="290" r="82" fill="#fef3c7" opacity="0.7"/>
+  <circle cx="353.0" cy="290.0" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="353.0" cy="290.0" r="7.1" fill="#1d4ed8"/>
+    <circle cx="345.9" cy="330.4" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="345.9" cy="330.4" r="7.1" fill="#1d4ed8"/>
+    <circle cx="325.4" cy="365.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="325.4" cy="365.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="294.0" cy="392.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="294.0" cy="392.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="255.5" cy="406.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="255.5" cy="406.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="214.5" cy="406.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="214.5" cy="406.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="176.0" cy="392.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="176.0" cy="392.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="144.6" cy="365.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="144.6" cy="365.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="124.1" cy="330.4" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="124.1" cy="330.4" r="7.1" fill="#1d4ed8"/>
+    <circle cx="117.0" cy="290.0" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="117.0" cy="290.0" r="7.1" fill="#1d4ed8"/>
+    <circle cx="124.1" cy="249.6" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="124.1" cy="249.6" r="7.1" fill="#1d4ed8"/>
+    <circle cx="144.6" cy="214.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="144.6" cy="214.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="176.0" cy="187.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="176.0" cy="187.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="214.5" cy="173.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="214.5" cy="173.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="255.5" cy="173.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="255.5" cy="173.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="294.0" cy="187.8" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="294.0" cy="187.8" r="7.1" fill="#1d4ed8"/>
+    <circle cx="325.4" cy="214.2" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="325.4" cy="214.2" r="7.1" fill="#1d4ed8"/>
+    <circle cx="345.9" cy="249.6" r="21" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="345.9" cy="249.6" r="7.1" fill="#1d4ed8"/>
+  <!-- 3 Parafollicular C cells cluster between follicles -->
+  <g filter="url(#shadow)">
+    <ellipse cx="345" cy="435" rx="28" ry="20" fill="#fbcfe8" stroke="#db2777" stroke-width="2.5"/>
+    <circle cx="345" cy="435" r="7" fill="#9d174d"/>
+    <ellipse cx="378" cy="400" rx="22" ry="18" fill="#fbcfe8" stroke="#db2777" stroke-width="2.5"/>
+    <circle cx="378" cy="400" r="6" fill="#9d174d"/>
+    <ellipse cx="315" cy="462" rx="22" ry="16" fill="#fbcfe8" stroke="#db2777" stroke-width="2.5"/>
+    <circle cx="315" cy="462" r="6" fill="#9d174d"/>
+  </g>
+
+  <!-- Right Card: Parathyroid Tissue -->
+  <rect x="445" y="45" width="315" height="510" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- 4 Chief cells (abundant small polygonal/round cells) -->
+  <g fill="#dcfce7" stroke="#16a34a" stroke-width="2">
+    <circle cx="515" cy="175" r="20"/><circle cx="560" cy="168" r="21"/><circle cx="605" cy="178" r="20"/><circle cx="650" cy="172" r="19"/><circle cx="695" cy="182" r="20"/>
+    <circle cx="505" cy="220" r="21"/><circle cx="550" cy="215" r="20"/><circle cx="595" cy="222" r="21"/><circle cx="640" cy="218" r="20"/><circle cx="688" cy="225" r="20"/>
+    <circle cx="515" cy="268" r="20"/><circle cx="560" cy="264" r="21"/><circle cx="605" cy="270" r="20"/><circle cx="652" cy="266" r="20"/><circle cx="698" cy="272" r="19"/>
+    <circle cx="510" cy="316" r="20"/><circle cx="556" cy="314" r="20"/><circle cx="690" cy="322" r="20"/>
+    <circle cx="515" cy="364" r="19"/><circle cx="558" cy="368" r="20"/>
+    <circle cx="520" cy="422" r="20"/><circle cx="564" cy="428" r="21"/><circle cx="605" cy="442" r="19"/>
+  </g>
+  <!-- Chief cell nuclei -->
+  <g fill="#15803d">
+    <circle cx="515" cy="175" r="7"/><circle cx="560" cy="168" r="7"/><circle cx="605" cy="178" r="7"/><circle cx="650" cy="172" r="7"/><circle cx="695" cy="182" r="7"/>
+    <circle cx="505" cy="220" r="7"/><circle cx="550" cy="215" r="7"/><circle cx="595" cy="222" r="7"/><circle cx="640" cy="218" r="7"/><circle cx="688" cy="225" r="7"/>
+    <circle cx="515" cy="268" r="7"/><circle cx="560" cy="264" r="7"/><circle cx="605" cy="270" r="7"/><circle cx="652" cy="266" r="7"/><circle cx="698" cy="272" r="7"/>
+    <circle cx="510" cy="316" r="7"/><circle cx="556" cy="314" r="7"/><circle cx="690" cy="322" r="7"/>
+    <circle cx="515" cy="364" r="7"/><circle cx="558" cy="368" r="7"/>
+    <circle cx="520" cy="422" r="7"/><circle cx="564" cy="428" r="7"/><circle cx="605" cy="442" r="7"/>
+  </g>
+  <!-- 5 Oxyphil cells (larger pink eosinophilic cells) -->
+  <g filter="url(#shadow)">
+    <path d="M 595 340 C 595 305, 655 300, 670 335 C 685 370, 650 405, 615 395 C 588 388, 595 360, 595 340 Z" fill="#fecdd3" stroke="#e11d48" stroke-width="3"/>
+    <circle cx="632" cy="350" r="10" fill="#be123c"/>
+    <path d="M 642 405 C 645 380, 705 378, 718 412 C 728 440, 695 470, 660 458 C 638 450, 640 425, 642 405 Z" fill="#fecdd3" stroke="#e11d48" stroke-width="3"/>
+    <circle cx="680" cy="422" r="9" fill="#be123c"/>
+  </g>
+</svg>
