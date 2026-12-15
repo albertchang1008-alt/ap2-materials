@@ -9,14 +9,10 @@ OpenStax Anatomy & Physiology 2e／Biology 2e 使用 CC BY-NC-SA 4.0；OSU 版�
 {"figures/example.svg":{"source":"原書／原頁／圖號","license":"CC BY-NC-SA 4.0","modified":"已修改：標示中文化並加上互動"}}
 ```
 
-上線前由教師確認來源與授權；本空站不含第三方圖片。
+上線前由教師確認來源與授權。
 
-## 內分泌 E3–E5 授權與缺口狀態（2026-12-14）
+## 內分泌 E3–E5 圖片來源（2026-12-15）
 
-E3（`thyroid-parathyroid`）圖 3–7、E4（`adrenal`）圖 2–6、E5（`pancreatic-islets`）圖 1–6 均為教案包原創純向量 SVG（`教案包教學用`）。
-
-下列三張 OpenStax College 候選原圖已於 2026-12-14 核對原檔頁授權確為 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)，但下載實圖檢視後因視角、構造或遮線不符需求而**未匯入站點**，目前站內以灰色「圖待補」占位，待教師逐圖裁定：
-
-- **E3 圖 1 頸部前面觀**：OpenStax College，*1811 The Thyroid Gland*（[檔案頁](https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg)，CC BY 3.0）— 缺錐形葉且標線橫跨甲狀腺側葉與頸總動脈，列缺口。
-- **E3 圖 2 頸部後面觀**：OpenStax College，*1814 The Parathyroid Glands*（[檔案頁](https://commons.wikimedia.org/wiki/File:1814_The_Parathyroid_Glands.jpg)，CC BY 3.0）— 雖為後面觀且具四顆副甲狀腺，但右側組織照灰箭頭與黑框直接遮擋右上副甲狀腺並橫跨右側葉與血管，列缺口。
-- **E4 圖 1 腎與腎上腺前面觀**：OpenStax College，*1818 The Adrenal Glands*（[檔案頁](https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg)，CC BY 3.0）— 僅為單側腎上腺切面與顯微照／表格拼圖，缺雙腎與右錐體／左半月外形，列缺口。
+- E3 圖 1、2 採 OpenStax College 的 [1811 The Thyroid Gland](https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg) 前面觀 (a) 與後面觀 (b)，授權為 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。各取一格，移除英文標示、保留原引線，另加編號與互動。未使用 1814。
+- E4 圖 1 由 Codex 依教師 12/14 指定繪製，以 ImageGen 製作前面觀無字底圖，供教案包教學用。編號及引線獨立疊加。未使用 [1818 The Adrenal Glands](https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg)。
+- E3 圖 3–7、E4 圖 2–6、E5 圖 1–6 與 E5 圖 3、5 的去連線作答版均為教案包原創向量圖，供教案包教學用。

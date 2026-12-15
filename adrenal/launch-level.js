@@ -33,6 +33,56 @@
   const TIP_STROKE_PX = 1.5;
 
   const FIGURE_OVERLAYS = {
+    "figures/adrenal-01.svg": [
+      {
+        "id": "pin-1",
+        "num": 1,
+        "tip": [
+          254,
+          199
+        ],
+        "center": [
+          118,
+          121
+        ]
+      },
+      {
+        "id": "pin-2",
+        "num": 2,
+        "tip": [
+          558,
+          103
+        ],
+        "center": [
+          706,
+          78
+        ]
+      },
+      {
+        "id": "pin-3",
+        "num": 3,
+        "tip": [
+          166,
+          362
+        ],
+        "center": [
+          76,
+          435
+        ]
+      },
+      {
+        "id": "pin-4",
+        "num": 4,
+        "tip": [
+          625,
+          303
+        ],
+        "center": [
+          724,
+          390
+        ]
+      }
+    ],
     "figures/adrenal-02.svg": [
       {
         "id": "pin-1",
@@ -629,9 +679,9 @@ addEventListener('load', () => {
   'use strict';
   const FIGURE_ATTRIBUTIONS = {
   "figures/adrenal-01.svg": {
-    "source": "圖待補（原候選 OpenStax College, 1818 The Adrenal Glands, https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg）",
-    "license": "CC BY 3.0（候選原圖未匯入；待教師裁定）",
-    "modified": "原圖僅為單側腎上腺切面與顯微照／表格拼圖，缺雙腎與右錐體／左半月外形，依 12/14 規則列缺口，暫以灰色「圖待補」占位。"
+    "source": "Codex 依教師 12/14 指定繪製",
+    "license": "教案包教學用",
+    "modified": "以 ImageGen 繪製雙腎與腎上腺前面觀。底圖無字，編號與引線另由教材疊加。"
   },
   "figures/adrenal-02.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
@@ -692,7 +742,7 @@ addEventListener('load', () => {
     body.replaceChildren();
     if (!uniqueSrcs.length) {
       const p = document.createElement('p');
-      p.textContent = '本畫面未顯示圖片；本單元全部圖片皆為純向量教案圖或「圖待補」占位圖。';
+      p.textContent = '本畫面未顯示圖片。';
       body.append(p);
       return;
     }

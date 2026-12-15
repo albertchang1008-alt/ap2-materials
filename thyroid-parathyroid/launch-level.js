@@ -42,7 +42,7 @@
           333
         ],
         "center": [
-          40,
+          80,
           333
         ]
       },
@@ -92,8 +92,8 @@
           283
         ],
         "center": [
-          770,
-          255
+          725,
+          222
         ]
       },
       {
@@ -104,8 +104,8 @@
           135
         ],
         "center": [
-          708,
-          135
+          725,
+          75
         ]
       },
       {
@@ -116,8 +116,8 @@
           504
         ],
         "center": [
-          770,
-          500
+          725,
+          510
         ]
       },
       {
@@ -128,8 +128,8 @@
           316
         ],
         "center": [
-          705,
-          316
+          725,
+          366
         ]
       }
     ],
@@ -718,12 +718,12 @@ addEventListener('load', () => {
   const FIGURE_ATTRIBUTIONS = {
   "figures/thyroid-parathyroid-01.svg": {
     "source": "OpenStax College, 1811 The Thyroid Gland（panel a 前面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
-    "license": "CC BY 3.0",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
     "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
   },
   "figures/thyroid-parathyroid-02.svg": {
     "source": "OpenStax College, 1811 The Thyroid Gland（panel b 後面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
-    "license": "CC BY 3.0",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
     "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
   },
   "figures/thyroid-parathyroid-03.svg": {
@@ -798,7 +798,18 @@ addEventListener('load', () => {
         `說明：${row.modified === false ? '未修改原圖' : row.modified}`,
       ]) {
         const p = document.createElement('p');
-        p.textContent = line;
+        const linkStart = line.indexOf('https://');
+        if (linkStart === -1) {
+          p.textContent = line;
+        } else {
+          const link = document.createElement('a');
+          link.href = line.slice(linkStart);
+          link.style.cssText = "display:inline-flex;align-items:center;min-height:44px;";
+          link.textContent = line.startsWith('授權') ? '授權條款' : '原圖頁';
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          p.append(line.slice(0, linkStart), link);
+        }
         body.append(p);
       }
     }
