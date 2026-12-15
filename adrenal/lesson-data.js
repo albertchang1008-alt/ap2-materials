@@ -1962,5 +1962,6 @@ window.MaterialShellContent = {
     "nodeTotal": 20,
     "questionTotal": 33
   },
-  "keyPointDisplay": "top"
+  "keyPointDisplay": "top",
+  "quizRetryMode": "revisit"
 };
