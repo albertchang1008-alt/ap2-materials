@@ -17,7 +17,14 @@
 /* 探索頁順序（所有寬度）：標題 → 重點句 → 圖 → 圖例 → 解說 → 狀態按鈕 → 進度文字 → 開始作答 */
 #app-view:has(#btn-start-quiz) > div:first-child { order: -4; }
 #app-view:has(#btn-start-quiz) > .key-point-box { order: -3; padding: 6px 10px; }
-#app-view:has(#btn-start-quiz) > .diagram-region.node-figure { order: -2; }
+#app-view:has(#btn-start-quiz) > .diagram-region.node-figure {
+  order: -2;
+  position: sticky;
+  top: var(--header-height, 60px);
+  z-index: 15;
+  background: #f8fafc;
+  box-shadow: 0 0 0 6px #ffffff, 0 6px 12px -4px rgba(15, 23, 42, 0.16);
+}
 #app-view:has(#btn-start-quiz) > .legends-container { order: -1; }
 #app-view:has(#btn-start-quiz) > .caption-box { order: 0; }
 #app-view:has(#btn-start-quiz) > #gate-target-notice { order: 1; }

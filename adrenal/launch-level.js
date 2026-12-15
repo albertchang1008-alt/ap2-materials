@@ -497,10 +497,18 @@
   }, { once: true });
 })();
 
-/* Keep the last explanation above the sticky action at the end of scrolling. */
+/* Keep the last explanation above the sticky action and sticky figure flush below #app-header. */
 addEventListener('load', () => {
   const app = window.App;
   const view = document.getElementById('app-view');
+  const header = document.getElementById('app-header');
+  const syncHeaderHeight = () => {
+    if (header) view.style.setProperty('--header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
+  };
+  if (header) {
+    syncHeaderHeight();
+    new ResizeObserver(syncHeaderHeight).observe(header);
+  }
   const observer = new ResizeObserver(([entry]) => {
     view.style.setProperty('--guide-action-clearance', (entry.target.getBoundingClientRect().height + 8) + 'px');
   });
@@ -512,6 +520,7 @@ addEventListener('load', () => {
       phase === 'ASSESSMENT' ? `assessment-${assStage}-${assIdx}` : undefined;
     observer.disconnect();
     const result = render.call(this);
+    syncHeaderHeight();
     const bar = view.querySelector('.actions-bar:has(#btn-start-quiz)');
     if (bar) {
       view.style.setProperty('--guide-action-clearance', (bar.getBoundingClientRect().height + 8) + 'px');
