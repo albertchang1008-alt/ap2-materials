@@ -15,48 +15,48 @@
     <style>
       .mech-box { transition: opacity 0.18s ease; }
       .mech-box rect.card { stroke-width: 3; }
-      svg[data-has-hl="1"] .mech-box:not(.is-hl) { opacity: 0.48; }
-      svg[data-has-hl="1"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }
+      svg[data-has-hl="1"] .mech-box:not(.is-hl) { opacity: 0.30; }
+      svg[data-has-hl="1"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 6; }
     </style>
   </defs>
   <rect width="800" height="600" fill="#f8fafc"/>
   <g class="mech-box" data-box="1">
     <rect class="card" x="16" y="24" width="218" height="232" rx="16" fill="#eff6ff" stroke="#0284c7"/>
-    <text x="125.0" y="119.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0c4a6e">胰島素過多</text>
-    <text x="125.0" y="162.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">→低血糖</text>
+    <text x="125.0" y="120.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0c4a6e">胰島素過多</text>
+    <text x="125.0" y="161.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">→低血糖</text>
   </g>
   <g class="mech-box" data-box="2">
     <rect class="card" x="264" y="24" width="246" height="232" rx="16" fill="#fef2f2" stroke="#dc2626"/>
-    <text x="387.0" y="98.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#991b1b">胰島素缺乏</text>
+    <text x="387.0" y="99.3" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#991b1b">胰島素缺乏</text>
     <text x="387.0" y="140.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">高血糖糖尿病</text>
-    <text x="387.0" y="183.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">細胞用糖不足</text>
+    <text x="387.0" y="182.4" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">細胞用糖不足</text>
   </g>
   <path d="M 512 140 L 534 140" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
   <g class="mech-box" data-box="3">
     <rect class="card" x="538" y="24" width="246" height="232" rx="16" fill="#fffbeb" stroke="#d97706"/>
-    <text x="661.0" y="98.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">脂解、蛋白異化</text>
+    <text x="661.0" y="99.3" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">脂解、蛋白異化</text>
     <text x="661.0" y="140.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">游離脂肪酸↑</text>
-    <text x="661.0" y="183.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">血中胺基酸↑</text>
+    <text x="661.0" y="182.4" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">血中胺基酸↑</text>
   </g>
   <path d="M 661 258 L 661 304" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
   <g class="mech-box" data-box="4">
     <rect class="card" x="538" y="308" width="246" height="268" rx="16" fill="#fffbeb" stroke="#d97706"/>
-    <text x="661.0" y="400.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">酮體↑</text>
+    <text x="661.0" y="401.3" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">酮體↑</text>
     <text x="661.0" y="442.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">游離脂肪酸</text>
-    <text x="661.0" y="485.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">轉成酮體累積</text>
+    <text x="661.0" y="484.4" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">轉成酮體累積</text>
   </g>
   <path d="M 536 442 L 512 442" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-neg)"/>
   <g class="mech-box" data-box="5">
     <rect class="card" x="264" y="308" width="246" height="268" rx="16" fill="#fef2f2" stroke="#dc2626"/>
-    <text x="387.0" y="400.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#991b1b">血液變酸</text>
+    <text x="387.0" y="401.3" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#991b1b">血液變酸</text>
     <text x="387.0" y="442.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">代謝性酸中毒</text>
-    <text x="387.0" y="485.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">（非呼吸性）</text>
+    <text x="387.0" y="484.4" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">（非呼吸性）</text>
   </g>
   <path d="M 262 442 L 236 442" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
   <g class="mech-box" data-box="6">
     <rect class="card" x="16" y="308" width="218" height="268" rx="16" fill="#f0fdf4" stroke="#16a34a"/>
-    <text x="125.0" y="400.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#14532d">呼吸代償↑</text>
+    <text x="125.0" y="401.3" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#14532d">呼吸代償↑</text>
     <text x="125.0" y="442.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">呼吸加快</text>
-    <text x="125.0" y="485.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">排出CO₂</text>
+    <text x="125.0" y="484.4" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">排出CO₂</text>
   </g>
 </svg>

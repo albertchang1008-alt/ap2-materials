@@ -764,7 +764,7 @@ window.MaterialShellContent = {
         {
           "id": "p2",
           "btnText": "節前纖維直接刺激",
-          "img": "figures/adrenal-03.svg",
+          "img": "figures/adrenal-03b.svg",
           "ratio": "4 / 3",
           "caption": "嗜鉻細胞直接受交感節前纖維刺激，把腎上腺素與正腎上腺素釋放進血液。直接連到嗜鉻細胞的是節前纖維。",
           "highlightNums": [
@@ -773,38 +773,7 @@ window.MaterialShellContent = {
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "交感節前纖維",
-              "func": "交感神經纖維"
-            },
-            {
-              "num": "2",
-              "name": "嗜鉻細胞",
-              "func": "髓質細胞"
-            },
-            {
-              "num": "3",
-              "name": "血竇",
-              "func": "嗜鉻細胞圍繞"
-            },
-            {
-              "num": "4",
-              "name": "腎上腺素",
-              "func": "進入血液"
-            },
-            {
-              "num": "5",
-              "name": "正腎上腺素",
-              "func": "進入血液"
-            },
-            {
-              "num": "6",
-              "name": "交感節後神經元",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
@@ -815,45 +784,14 @@ window.MaterialShellContent = {
         {
           "id": "p3",
           "btnText": "刺激分泌的情況",
-          "img": "figures/adrenal-03.svg",
+          "img": "figures/adrenal-03b.svg",
           "ratio": "4 / 3",
           "caption": "壓力、低血糖、低血壓與疼痛會促進髓質激素分泌。髓質分泌以腎上腺素為主，約占80%。",
           "highlightNums": [
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "交感節前纖維",
-              "func": "交感神經纖維"
-            },
-            {
-              "num": "2",
-              "name": "嗜鉻細胞",
-              "func": "髓質細胞"
-            },
-            {
-              "num": "3",
-              "name": "血竇",
-              "func": "嗜鉻細胞圍繞"
-            },
-            {
-              "num": "4",
-              "name": "腎上腺素",
-              "func": "進入血液"
-            },
-            {
-              "num": "5",
-              "name": "正腎上腺素",
-              "func": "進入血液"
-            },
-            {
-              "num": "6",
-              "name": "交感節後神經元",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
@@ -978,7 +916,7 @@ window.MaterialShellContent = {
           "quizImgState": null,
           "id": "adrenal-level-4-2",
           "quizFigure": {
-            "img": "figures/adrenal-03.svg",
+            "img": "figures/adrenal-03b-quiz.svg",
             "ratio": "4 / 3",
             "legendMode": "none"
           }

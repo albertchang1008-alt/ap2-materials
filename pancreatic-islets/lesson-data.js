@@ -661,7 +661,6 @@ window.MaterialShellContent = {
           "caption": "升糖素促進肝糖分解及肝糖質新生，讓肝臟釋出葡萄糖、血糖上升，也促進脂解。",
           "highlightNums": [
             "2",
-            "4",
             "5"
           ],
           "legends": [],
@@ -984,7 +983,7 @@ window.MaterialShellContent = {
         {
           "id": "p3",
           "btnText": "光照抑制的路徑",
-          "img": "figures/pancreatic-islets-05.svg",
+          "img": "figures/pancreatic-islets-05b.svg",
           "ratio": "4 / 3",
           "caption": "光訊息經視網膜、視交叉上核、室旁核，再由交感纖維經上頸神經節到松果腺，產生抑制褪黑素的光照效應。",
           "highlightNums": [
@@ -994,38 +993,7 @@ window.MaterialShellContent = {
             "5",
             "1"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "松果腺",
-              "func": "分泌褪黑素"
-            },
-            {
-              "num": "2",
-              "name": "第三腦室",
-              "func": "對照用"
-            },
-            {
-              "num": "3",
-              "name": "視交叉上核",
-              "func": "接收光訊息"
-            },
-            {
-              "num": "4",
-              "name": "視網膜",
-              "func": "接收光"
-            },
-            {
-              "num": "5",
-              "name": "上頸神經節",
-              "func": "交感路徑"
-            },
-            {
-              "num": "6",
-              "name": "室旁核",
-              "func": "中繼"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",

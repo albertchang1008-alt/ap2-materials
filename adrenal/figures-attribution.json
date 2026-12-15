@@ -7,14 +7,24 @@
     "jpgSha256": "a402b12a5787681bd3540fe7355279d345e260ca85dac733371b24ab4e262420"
   },
   "figures/adrenal-02.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "source": "OpenStax College, 1818 The Adrenal Glands（皮質三帶與髓質 H&E 組織切片）, https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+    "modified": "已修改：裁取中央無字腎上腺皮質與髓質 H&E 組織切片，加上中文編號層與互動。"
   },
   "figures/adrenal-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
     "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+  },
+  "figures/adrenal-03b-quiz.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "由 adrenal-03b.svg 移除文字，編號 1、2、3、6 由外殼動態疊加供作答。"
+  },
+  "figures/adrenal-03b.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教師 2026-12-15 審閱指示製作純向量髓質交感路徑與分泌比例流程圖。"
   },
   "figures/adrenal-04.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

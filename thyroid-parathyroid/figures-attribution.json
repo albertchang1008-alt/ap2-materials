@@ -10,9 +10,9 @@
     "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
   },
   "figures/thyroid-parathyroid-03.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "source": "左：Berkshire Community College Bioscience Image Library, Parafollicular Cells at the Periphery Human Thyroid Gland, https://commons.wikimedia.org/wiki/File:Parafollicular_Cells_at_the_Periphery_Human_Thyroid_Gland_(%33%32%35%34%36%37%33%34%32%31%37).jpg ；右：Berkshire Community College Bioscience Image Library, Chief and Oxyphilic Cells in Preadolescent Parathyroid Gland, https://commons.wikimedia.org/wiki/File:Cheif_and_Oxyphilic_Cells_in_Preadolescent_Parathyroid_Gland_(%34%37%34%38%33%39%36%39%39%38%32).jpg",
+    "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": "已修改：裁切雙側無標示 H&E 組織切片並排、加分圖標題與中文編號層互動。"
   },
   "figures/thyroid-parathyroid-04.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
