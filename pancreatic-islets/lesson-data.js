@@ -785,37 +785,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號的肝糖，升糖素不會促進其分解？",
+          "prompt": "下列哪一種作用，升糖素不會促進？",
           "options": [
             {
               "id": "o0",
-              "text": "3"
+              "text": "骨骼肌的肝糖分解"
             },
             {
               "id": "o1",
-              "text": "2"
+              "text": "肝臟的肝糖分解"
             },
             {
               "id": "o2",
-              "text": "4"
+              "text": "肝臟的糖質新生"
             },
             {
               "id": "o3",
-              "text": "1"
+              "text": "脂肪組織的脂解"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "升糖素不促進骨骼肌（3）的肝糖分解，只作用於肝臟（2）的肝糖。",
+          "feedbackWrong": "升糖素不促進骨骼肌的肝糖分解，主要作用於肝臟（肝糖分解與糖質新生）及脂肪組織（脂解）。",
           "hint": "兩個儲存肝糖的器官，只有一個是升糖素的標的。",
-          "feedbackCorrect": "升糖素不促進骨骼肌（3）的肝糖分解，只作用於肝臟（2）的肝糖。",
+          "feedbackCorrect": "升糖素不促進骨骼肌的肝糖分解，主要作用於肝臟（肝糖分解與糖質新生）及脂肪組織（脂解）。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "pancreatic-islets-level-4-2",
-          "quizFigure": {
-            "img": "figures/pancreatic-islets-03-quiz.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         },
         {
           "template": "choice",

@@ -686,37 +686,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號是合成物的儲存處？",
+          "prompt": "甲狀腺激素合成後會先儲存在哪裡，需要時再經胞飲與水解後釋放？",
           "options": [
             {
               "id": "o0",
-              "text": "5"
+              "text": "濾泡腔的膠體"
             },
             {
               "id": "o1",
-              "text": "3"
+              "text": "濾泡旁細胞的分泌囊泡"
             },
             {
               "id": "o2",
-              "text": "4"
+              "text": "微血管內皮細胞"
             },
             {
               "id": "o3",
-              "text": "6"
+              "text": "副甲狀腺主細胞"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "合成物存於膠體（5），經胞飲與水解（6）後才釋放。",
-          "hint": "找濾泡腔裡的位置。",
-          "feedbackCorrect": "合成物存於膠體（5），經胞飲與水解（6）後才釋放。",
+          "feedbackWrong": "合成物先存在濾泡腔的膠體，需要時再經胞飲與蛋白水解後釋放。",
+          "hint": "找儲存甲狀腺球蛋白與合成物的大腔室。",
+          "feedbackCorrect": "合成物先存在濾泡腔的膠體，需要時再經胞飲與蛋白水解後釋放。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "thyroid-parathyroid-level-3-2",
-          "quizFigure": {
-            "img": "figures/thyroid-parathyroid-04-quiz.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         }
       ]
     },

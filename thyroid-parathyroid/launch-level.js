@@ -194,80 +194,6 @@
           495
         ]
       }
-    ],
-    "figures/thyroid-parathyroid-04-quiz.svg": [
-      {
-        "id": "pin-1",
-        "num": 1,
-        "tip": [
-          134,
-          132
-        ],
-        "center": [
-          134,
-          62
-        ]
-      },
-      {
-        "id": "pin-2",
-        "num": 2,
-        "tip": [
-          381,
-          132
-        ],
-        "center": [
-          381,
-          62
-        ]
-      },
-      {
-        "id": "pin-3",
-        "num": 3,
-        "tip": [
-          647,
-          132
-        ],
-        "center": [
-          647,
-          62
-        ]
-      },
-      {
-        "id": "pin-4",
-        "num": 4,
-        "tip": [
-          589,
-          326
-        ],
-        "center": [
-          589,
-          256
-        ]
-      },
-      {
-        "id": "pin-5",
-        "num": 5,
-        "tip": [
-          601,
-          526
-        ],
-        "center": [
-          601,
-          456
-        ]
-      },
-      {
-        "id": "pin-6",
-        "num": 6,
-        "tip": [
-          200,
-          526
-        ],
-        "center": [
-          200,
-          456
-        ]
-      }
     ]
   };
   function el(tag, attrs = {}) {
@@ -584,11 +510,6 @@ addEventListener('load', () => {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
     "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
-  },
-  "figures/thyroid-parathyroid-04-quiz.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "作答版純向量方框流程 SVG：移除文字名稱，保留方框與外殼動態疊加編號。"
   },
   "figures/thyroid-parathyroid-05.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

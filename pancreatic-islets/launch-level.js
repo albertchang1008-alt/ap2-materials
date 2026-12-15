@@ -107,68 +107,6 @@
         ]
       }
     ],
-    "figures/pancreatic-islets-03-quiz.svg": [
-      {
-        "id": "pin-1",
-        "num": 1,
-        "tip": [
-          356,
-          332
-        ],
-        "center": [
-          356,
-          246
-        ]
-      },
-      {
-        "id": "pin-2",
-        "num": 2,
-        "tip": [
-          647,
-          146
-        ],
-        "center": [
-          647,
-          72
-        ]
-      },
-      {
-        "id": "pin-3",
-        "num": 3,
-        "tip": [
-          647,
-          526
-        ],
-        "center": [
-          647,
-          446
-        ]
-      },
-      {
-        "id": "pin-4",
-        "num": 4,
-        "tip": [
-          647,
-          332
-        ],
-        "center": [
-          647,
-          258
-        ]
-      },
-      {
-        "id": "pin-5",
-        "num": 5,
-        "tip": [
-          128,
-          340
-        ],
-        "center": [
-          128,
-          240
-        ]
-      }
-    ],
     "figures/pancreatic-islets-05-quiz.svg": [
       {
         "id": "pin-1",
@@ -622,11 +560,6 @@ addEventListener('load', () => {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
     "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
-  },
-  "figures/pancreatic-islets-03-quiz.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "作答版純向量方框流程 SVG：移除文字名稱，保留方框與外殼動態疊加編號。"
   },
   "figures/pancreatic-islets-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
