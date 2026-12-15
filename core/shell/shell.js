@@ -479,6 +479,45 @@ function installRequiredFigures(App) {
         this.setPhase('TEACH');
       },
 
+      isRevisitRetry() {
+        return this.data.quizRetryMode === 'revisit';
+      },
+
+      wrongFeedbackText(item) {
+        if (!this.isRevisitRetry()) return item?.feedbackWrong || this.ui.retry;
+        return item?.hint
+          ? `${this.ui.hintLabel || '提示：'} ${item.hint}`
+          : '答錯了，請回到本關複習圖示與重點，再從本關第 1 題重新作答。';
+      },
+
+      restartQuizLevelForRevisit() {
+        if (this.state.retryTimer) {
+          clearInterval(this.state.retryTimer);
+          this.state.retryTimer = null;
+        }
+        this.state.retryDwellSec = 0;
+        this.state.quizAnswerLocked = false;
+        this.state.selectedOptId = null;
+        this.state.selectedTfVal = null;
+        this.state.selectedEndOptId = null;
+        this.state.quizSubStateIdx = 0;
+        this.state.matchAnswers = {};
+        this.state.matchLockedRows = new Set();
+        this.state.multiSelections = new Set();
+        this.state.orderPicks = [];
+        this.state.currentOptions = [];
+        this.state.feedback = null;
+
+        const idx = this.state.levelIdx;
+        const lvl = this.data.levels[idx];
+        if (this.state.globalSeenTeach && lvl && Array.isArray(lvl.states)) {
+          lvl.states.forEach((_, sIdx) => {
+            this.state.globalSeenTeach.delete(`${idx}_${sIdx}`);
+          });
+        }
+        this.startLevel(idx);
+      },
+
       isTeachSeen(levelIdx, stateIdx) {
         const key = `${levelIdx}_${stateIdx}`;
         return !!(this.state.globalSeenTeach && this.state.globalSeenTeach.has(key));
@@ -1378,12 +1417,13 @@ function installRequiredFigures(App) {
         } else if (q.mode === 'multi') {
           // Multi choice
           const needed = q.selectCount || 2;
+          const revealAnswer = !this.isRevisitRetry() || (this.state.feedback && this.state.feedback.type === 'correct');
           const optionsHtml = (q.options || []).map(opt => {
             const isSel = this.state.multiSelections.has(opt.id);
             let stateCls = isSel ? 'selected' : '';
             if (this.state.quizAnswerLocked) {
-              if (Array.isArray(q.answer) && q.answer.includes(opt.id)) stateCls = 'correct';
-              else if (isSel) stateCls = 'wrong';
+              if (revealAnswer && Array.isArray(q.answer) && q.answer.includes(opt.id)) stateCls = 'correct';
+              else if (isSel && (!revealAnswer || !(Array.isArray(q.answer) && q.answer.includes(opt.id)))) stateCls = 'wrong';
             }
             return `
               <button class="btn btn-option ${stateCls}" type="button" data-opt-id="${opt.id}" ${this.state.quizAnswerLocked ? 'disabled' : ''}>
@@ -1408,10 +1448,11 @@ function installRequiredFigures(App) {
             this.state.currentOptions.qid = q.id;
           }
 
+          const revealAnswer = !this.isRevisitRetry() || (this.state.feedback && this.state.feedback.type === 'correct');
           const optionsHtml = this.state.currentOptions.map(opt => {
             let stateCls = '';
             if (this.state.quizAnswerLocked) {
-              if (opt.id === q.answer) stateCls = 'correct';
+              if (revealAnswer && opt.id === q.answer) stateCls = 'correct';
               else if (opt.id === this.state.selectedOptId) stateCls = 'wrong';
             } else if (this.state.selectedOptId === opt.id) {
               stateCls = 'selected';
@@ -1469,6 +1510,8 @@ function installRequiredFigures(App) {
             ${this.state.quizAnswerLocked ? `
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-q">${this.ui.next}</button>
+              ` : this.isRevisitRetry() ? `
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry">回到本關複習（從第 1 題重考）</button>
               ` : `
                 <div class="actions-row">
                   ${q.hint ? `<button class="btn" type="button" id="btn-hint">${this.ui.hint}</button>` : ''}
@@ -1553,13 +1596,17 @@ function installRequiredFigures(App) {
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !this.isRevisitRetry()) {
           this.startRetryCountdown('btn-retry', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (this.isRevisitRetry()) {
+              this.restartQuizLevelForRevisit();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
@@ -1610,7 +1657,9 @@ function installRequiredFigures(App) {
           }
           this.state.feedback = { type: 'correct', text: correctText };
         } else {
-          const wrongText = (q.byOption && q.byOption[selectedOptId]) || q.feedbackWrong || this.ui.retry;
+          const wrongText = this.isRevisitRetry()
+            ? this.wrongFeedbackText(q)
+            : ((q.byOption && q.byOption[selectedOptId]) || q.feedbackWrong || this.ui.retry);
           this.state.feedback = { type: 'wrong', text: wrongText };
         }
         this.render();
@@ -1627,7 +1676,7 @@ function installRequiredFigures(App) {
         if (isCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: q.feedbackWrong || this.ui.retry };
+          this.state.feedback = { type: 'wrong', text: this.wrongFeedbackText(q) };
         }
         this.render();
       },
@@ -1643,7 +1692,7 @@ function installRequiredFigures(App) {
         if (isCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: q.feedbackWrong || this.ui.retry };
+          this.state.feedback = { type: 'wrong', text: this.wrongFeedbackText(q) };
         }
         this.render();
       },
@@ -1656,7 +1705,7 @@ function installRequiredFigures(App) {
           const expected = q.answer[it.id];
           const actual = this.state.matchAnswers[it.id];
           if (expected === actual) {
-            this.state.matchLockedRows.add(it.id);
+            if (!this.isRevisitRetry()) this.state.matchLockedRows.add(it.id);
           } else {
             allCorrect = false;
             if (q.byItem && q.byItem[it.id]) wrongFeedback = q.byItem[it.id];
@@ -1669,7 +1718,7 @@ function installRequiredFigures(App) {
         if (allCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: wrongFeedback };
+          this.state.feedback = { type: 'wrong', text: this.isRevisitRetry() ? this.wrongFeedbackText(q) : wrongFeedback };
         }
         this.render();
       },
@@ -1766,10 +1815,21 @@ function installRequiredFigures(App) {
           return;
         }
 
-        const optionsHtml = (step.options || []).map(opt => {
+        const revisit = this.isRevisitRetry();
+        let endingOpts = step.options || [];
+        if (revisit) {
+          const key = `ending_${this.state.endingStepIdx}`;
+          if (!this.state.currentOptions || this.state.currentOptions.qid !== key) {
+            this.state.currentOptions = [...endingOpts].sort(() => Math.random() - 0.5);
+            this.state.currentOptions.qid = key;
+          }
+          endingOpts = this.state.currentOptions;
+        }
+        const revealEnd = !revisit || (this.state.feedback && this.state.feedback.type === 'correct');
+        const optionsHtml = endingOpts.map(opt => {
           let cls = '';
           if (this.state.quizAnswerLocked) {
-            if (opt.id === step.answer) cls = 'correct';
+            if (revealEnd && opt.id === step.answer) cls = 'correct';
             else if (opt.id === this.state.selectedEndOptId) cls = 'wrong';
           } else if (this.state.selectedEndOptId === opt.id) {
             cls = 'selected';
@@ -1806,7 +1866,7 @@ function installRequiredFigures(App) {
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-ending">${this.ui.next}</button>
               ` : `
-                <button class="btn btn-primary btn-block" type="button" id="btn-retry-ending">${this.ui.retry}</button>
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry-ending">${revisit ? '回到第 1 題重答' : this.ui.retry}</button>
               `}
             ` : ''}
           </div>
@@ -1830,19 +1890,30 @@ function installRequiredFigures(App) {
             window.CourseLearning.answer(step.id, ok);
             this.state.feedback = {
               type: ok ? 'correct' : 'wrong',
-              text: ok ? (step.feedbackCorrect || this.ui.correct) : (step.feedbackWrong || this.ui.retry)
+              text: ok ? (step.feedbackCorrect || this.ui.correct) : (revisit ? '答錯了，請回到本階段第 1 題重新作答。' : (step.feedbackWrong || this.ui.retry))
             };
             this.render();
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !revisit) {
           this.startRetryCountdown('btn-retry-ending', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry-ending');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (revisit) {
+              if (this.state.retryTimer) clearInterval(this.state.retryTimer);
+              this.state.retryDwellSec = 0;
+              this.state.endingStepIdx = 0;
+              this.state.quizAnswerLocked = false;
+              this.state.selectedEndOptId = null;
+              this.state.currentOptions = [];
+              this.state.feedback = null;
+              this.render();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
@@ -1867,6 +1938,7 @@ function installRequiredFigures(App) {
             this.state.endingStepIdx++;
             this.state.quizAnswerLocked = false;
             this.state.selectedEndOptId = null;
+            this.state.currentOptions = [];
             this.state.feedback = null;
             this.render();
           };
@@ -1902,11 +1974,13 @@ function installRequiredFigures(App) {
         let trueCls = isTrueSelected ? 'selected' : '';
         let falseCls = isFalseSelected ? 'selected' : '';
 
+        const revisit = this.isRevisitRetry();
+        const revealTf = !revisit || (this.state.feedback && this.state.feedback.type === 'correct');
         if (this.state.quizAnswerLocked) {
-          if (tf.answer === true) trueCls = 'correct';
+          if (revealTf && tf.answer === true) trueCls = 'correct';
           else if (isTrueSelected) trueCls = 'wrong';
 
-          if (tf.answer === false) falseCls = 'correct';
+          if (revealTf && tf.answer === false) falseCls = 'correct';
           else if (isFalseSelected) falseCls = 'wrong';
         }
 
@@ -1942,7 +2016,7 @@ function installRequiredFigures(App) {
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-tf">${this.ui.next}</button>
               ` : `
-                <button class="btn btn-primary btn-block" type="button" id="btn-retry-tf">${this.ui.retry}</button>
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry-tf">${revisit ? '回到第 1 題重答' : this.ui.retry}</button>
               `}
             ` : ''}
           </div>
@@ -1966,19 +2040,29 @@ function installRequiredFigures(App) {
             window.CourseLearning.answer(tf.id, ok);
             this.state.feedback = {
               type: ok ? 'correct' : 'wrong',
-              text: ok ? (tf.feedbackCorrect || this.ui.correct) : (tf.feedbackWrong || this.ui.retry)
+              text: ok ? (tf.feedbackCorrect || this.ui.correct) : (revisit ? '答錯了，請回到是非題第 1 題重新作答。' : (tf.feedbackWrong || this.ui.retry))
             };
             this.render();
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !revisit) {
           this.startRetryCountdown('btn-retry-tf', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry-tf');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (revisit) {
+              if (this.state.retryTimer) clearInterval(this.state.retryTimer);
+              this.state.retryDwellSec = 0;
+              this.state.tfIdx = 0;
+              this.state.quizAnswerLocked = false;
+              this.state.selectedTfVal = null;
+              this.state.feedback = null;
+              this.render();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
