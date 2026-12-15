@@ -539,9 +539,9 @@ addEventListener('load', () => {
   "figures/adrenal-01.svg": {
     "source": "Codex 依教師 12/14 指定繪製",
     "license": "教案包教學用",
-    "modified": "以 ImageGen 繪製雙腎與腎上腺前面觀，依教師指示修正左腎上腺位置。編號與引線由教材疊加。",
-    "sha256": "583cb4fd5812ec4e0eaa1cebf91d267984fc1976abd2cea135ea834dc3eaa05c",
-    "pngSha256": "f40ad5eaf6b7181961c37e5fd0912742bc2119701adfa1d038e06dbbd5e50851"
+    "modified": "以 ImageGen 繪製雙腎與腎上腺前面觀，依教師指示修正左腎上腺位置並壓縮為 960×720 JPEG 加速載入。編號與引線由教材疊加。",
+    "sha256": "a9680446190acff8d32f19141b0c38b73c8818a9b2defdc022371366722b8b1b",
+    "jpgSha256": "a402b12a5787681bd3540fe7355279d345e260ca85dac733371b24ab4e262420"
   },
   "figures/adrenal-02.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
