@@ -206,7 +206,8 @@
     if (!svg?.isConnected) return;
     const m = svg.getScreenCTM();
     if (!m) return;
-    const ratio = Math.hypot(m.a, m.b);
+    const zoom = svg.closest('.assessment-zoom') ? 1.35 : 1;
+    const ratio = Math.hypot(m.a, m.b) / zoom;
     if (!ratio) return;
     const fontSize = FONT_PX / ratio;
     const circleR = CIRCLE_R_PX / ratio;
@@ -246,9 +247,11 @@
 
     for (const pt of points) {
       const pathPts = `${pt.center[0]},${pt.center[1]} ${pt.tip[0]},${pt.tip[1]}`;
+      const active = !highlighted || highlighted.has(String(pt.num));
+      const opacity = active ? 1 : 0.32;
       leaders.append(
         el('polyline', {
-          'data-leader-halo': pt.id,
+          'data-leader-halo': pt.id, opacity,
           points: pathPts,
           fill: 'none',
           stroke: '#ffffff',
@@ -256,7 +259,7 @@
           'stroke-linejoin': 'round',
         }),
         el('polyline', {
-          'data-leader-id': pt.id,
+          'data-leader-id': pt.id, opacity,
           points: pathPts,
           fill: 'none',
           stroke: '#283b35',
@@ -264,12 +267,11 @@
           'stroke-linejoin': 'round',
         }),
       );
-      const active = !highlighted || highlighted.has(String(pt.num));
       const fill = active ? '#0369a1' : '#475569';
       tips.append(
         el('circle', {
           class: 'focus-tip',
-          'data-focus-tip': pt.id,
+          'data-focus-tip': pt.id, opacity,
           cx: pt.tip[0],
           cy: pt.tip[1],
           r: 12,
@@ -277,7 +279,7 @@
           stroke: '#ffffff',
         }),
       );
-      const g = el('g', { 'data-number-id': pt.id });
+      const g = el('g', { 'data-number-id': pt.id, opacity });
       const text = el('text', {
         x: pt.center[0],
         y: pt.center[1],
@@ -340,6 +342,15 @@
     dialog.append(body);
     document.body.append(dialog);
 
+    function showZoom(art, explore = false) {
+      diagram.classList.toggle('explore-zoom', explore);
+      diagram.replaceChildren(art);
+      dialog.showModal();
+      diagram.scrollTo(0, 0);
+      const overlay = art.querySelector('.figure-overlay-svg');
+      if (overlay) sizeOverlay(overlay);
+    }
+
     function decorateQuestionFigure(original) {
       if (!original) return;
       const region = original.closest('.node-figure');
@@ -359,10 +370,7 @@
         if (!original.naturalWidth) return;
         const enlarged = layers.cloneNode(true);
         enlarged.querySelector('[data-assessment-figure]')?.removeAttribute('data-assessment-figure');
-        diagram.replaceChildren(enlarged);
-        dialog.showModal();
-        const enlargedSvg = enlarged.querySelector('.figure-overlay-svg');
-        if (enlargedSvg) sizeOverlay(enlargedSvg);
+        showZoom(enlarged);
       };
       region.append(open);
     }
@@ -399,12 +407,14 @@
       img.classList.add('figure-hidden-backing');
     }
 
+    dialog.addEventListener('close', () => {
+      if (!dialog.open) diagram.replaceChildren();
+    });
+
     function openExploreZoom(vp, img) {
       const inlineSvg = vp?.querySelector('.figure-inline-svg');
       if (inlineSvg) {
-        const enlarged = inlineSvg.cloneNode(true);
-        diagram.replaceChildren(enlarged);
-        dialog.showModal();
+        showZoom(inlineSvg.cloneNode(true), true);
         return;
       }
       if (!img || !img.naturalWidth) return;
@@ -413,10 +423,7 @@
       layers.append(img.cloneNode(true));
       const ov = vp.querySelector('.figure-overlay-svg');
       if (ov) layers.append(ov.cloneNode(true));
-      diagram.replaceChildren(layers);
-      dialog.showModal();
-      const enlargedSvg = layers.querySelector('.figure-overlay-svg');
-      if (enlargedSvg) sizeOverlay(enlargedSvg);
+      showZoom(layers, true);
     }
 
     const renderTeach = app.renderTeach;
