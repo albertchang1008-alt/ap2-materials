@@ -21,12 +21,6 @@
   </defs>
   <rect width="800" height="600" fill="#f8fafc"/>
 
-  <!-- Central Blood Calcium Vessel -->
-  <rect x="295" y="250" width="210" height="62" rx="31" fill="#ffe4e6" stroke="#e11d48" stroke-width="3"/>
-  <circle cx="350" cy="281" r="11" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
-  <circle cx="400" cy="281" r="11" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
-  <circle cx="450" cy="281" r="11" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
-
   <!-- 1 Parathyroid Gland (top-left) -->
   <g transform="translate(85, 90)">
     <rect x="0" y="0" width="125" height="90" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" filter="url(#shadow)"/>

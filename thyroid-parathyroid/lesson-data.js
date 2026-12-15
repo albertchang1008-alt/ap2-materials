@@ -211,8 +211,8 @@ window.MaterialShellContent = {
           "caption": "甲狀腺位於喉的下方，左右兩個側葉分布在喉與氣管的兩側。先找到喉與氣管，再沿兩側找側葉。",
           "highlightNums": [
             "1",
-            "4",
-            "5"
+            "3",
+            "4"
           ],
           "legends": [
             {
@@ -227,16 +227,11 @@ window.MaterialShellContent = {
             },
             {
               "num": "3",
-              "name": "錐形葉",
-              "func": "部分人才有"
-            },
-            {
-              "num": "4",
               "name": "喉",
               "func": "甲狀腺上方"
             },
             {
-              "num": "5",
+              "num": "4",
               "name": "氣管",
               "func": "峽部跨在其前方"
             }
@@ -252,11 +247,10 @@ window.MaterialShellContent = {
           "btnText": "中間的峽部",
           "img": "figures/thyroid-parathyroid-01.svg",
           "ratio": "4 / 3",
-          "caption": "峽部在氣管第2–3軟骨環前方，把左右兩葉連起來；部分人由峽部向上延伸出錐形葉。峽部在氣管前方，不在兩葉後方。",
+          "caption": "峽部在氣管第2–3軟骨環前方，把左右兩葉連起來；部分人由峽部向上延伸出錐形葉（本圖未畫出）。峽部在氣管前方，不在兩葉後方。",
           "highlightNums": [
             "2",
-            "3",
-            "5"
+            "4"
           ],
           "legends": [
             {
@@ -271,16 +265,11 @@ window.MaterialShellContent = {
             },
             {
               "num": "3",
-              "name": "錐形葉",
-              "func": "部分人才有"
-            },
-            {
-              "num": "4",
               "name": "喉",
               "func": "甲狀腺上方"
             },
             {
-              "num": "5",
+              "num": "4",
               "name": "氣管",
               "func": "峽部跨在其前方"
             }
@@ -299,7 +288,7 @@ window.MaterialShellContent = {
           "caption": "副甲狀腺通常有四顆，包埋在甲狀腺兩側葉的後面，呈上下兩對。從前面看到的是峽部與氣管，翻到後面才看得到副甲狀腺。",
           "highlightNums": [
             "1",
-            "6"
+            "5"
           ],
           "legends": [
             {
@@ -308,17 +297,17 @@ window.MaterialShellContent = {
               "func": "後面觀"
             },
             {
-              "num": "4",
+              "num": "3",
               "name": "喉",
               "func": "甲狀腺上方"
             },
             {
-              "num": "5",
+              "num": "4",
               "name": "氣管",
               "func": "峽部跨在其前方"
             },
             {
-              "num": "6",
+              "num": "5",
               "name": "副甲狀腺",
               "func": "包埋於側葉後面"
             }
@@ -479,13 +468,13 @@ window.MaterialShellContent = {
             },
             {
               "id": "o3",
-              "text": "5"
+              "text": "4"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是錐形葉。",
+          "feedbackWrong": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是喉。",
           "hint": "找兩葉中間、跨在氣管前方的部分。",
-          "feedbackCorrect": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是錐形葉。",
+          "feedbackCorrect": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是喉。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "thyroid-parathyroid-level-2-1",
@@ -2005,7 +1994,7 @@ window.MaterialShellContent = {
         "options": [
           {
             "id": "o0",
-            "text": "6"
+            "text": "5"
           },
           {
             "id": "o1",
@@ -2013,17 +2002,17 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "5"
+            "text": "4"
           },
           {
             "id": "o3",
-            "text": "4"
+            "text": "3"
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "副甲狀腺（6）包埋於甲狀腺兩側葉後面；誤傷會使副甲狀腺素（PTH）不足、血鈣下降。",
+        "feedbackWrong": "副甲狀腺（5）包埋於甲狀腺兩側葉後面；誤傷會使副甲狀腺素（PTH）不足、血鈣下降。",
         "hint": "",
-        "feedbackCorrect": "副甲狀腺（6）包埋於甲狀腺兩側葉後面；誤傷會使副甲狀腺素（PTH）不足、血鈣下降。",
+        "feedbackCorrect": "副甲狀腺（5）包埋於甲狀腺兩側葉後面；誤傷會使副甲狀腺素（PTH）不足、血鈣下降。",
         "bankEligible": false,
         "quizImgState": null,
         "id": "thyroid-parathyroid-case-q01",

@@ -33,6 +33,106 @@
   const TIP_STROKE_PX = 1.5;
 
   const FIGURE_OVERLAYS = {
+    "figures/thyroid-parathyroid-01.svg": [
+      {
+        "id": "pin-1",
+        "num": 1,
+        "tip": [
+          335,
+          333
+        ],
+        "center": [
+          40,
+          333
+        ]
+      },
+      {
+        "id": "pin-2",
+        "num": 2,
+        "tip": [
+          458,
+          377
+        ],
+        "center": [
+          726,
+          302
+        ]
+      },
+      {
+        "id": "pin-3",
+        "num": 3,
+        "tip": [
+          470,
+          217
+        ],
+        "center": [
+          727,
+          176
+        ]
+      },
+      {
+        "id": "pin-4",
+        "num": 4,
+        "tip": [
+          458,
+          532
+        ],
+        "center": [
+          727,
+          532
+        ]
+      }
+    ],
+    "figures/thyroid-parathyroid-02.svg": [
+      {
+        "id": "pin-1",
+        "num": 1,
+        "tip": [
+          590,
+          283
+        ],
+        "center": [
+          770,
+          255
+        ]
+      },
+      {
+        "id": "pin-3",
+        "num": 3,
+        "tip": [
+          650,
+          135
+        ],
+        "center": [
+          708,
+          135
+        ]
+      },
+      {
+        "id": "pin-4",
+        "num": 4,
+        "tip": [
+          507,
+          504
+        ],
+        "center": [
+          770,
+          500
+        ]
+      },
+      {
+        "id": "pin-5",
+        "num": 5,
+        "tip": [
+          650,
+          316
+        ],
+        "center": [
+          705,
+          316
+        ]
+      }
+    ],
     "figures/thyroid-parathyroid-03.svg": [
       {
         "id": "pin-1",
@@ -222,8 +322,8 @@
         "id": "pin-5",
         "num": 5,
         "tip": [
-          595,
-          210
+          676,
+          192
         ],
         "center": [
           715,
@@ -617,14 +717,14 @@ addEventListener('load', () => {
   'use strict';
   const FIGURE_ATTRIBUTIONS = {
   "figures/thyroid-parathyroid-01.svg": {
-    "source": "圖待補（原候選 OpenStax College, 1811 The Thyroid Gland, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg）",
-    "license": "CC BY 3.0（候選原圖未匯入；待教師裁定）",
-    "modified": "原圖缺錐形葉且標線橫跨腺體與動脈輪廓，依 12/14 規則列缺口，暫以灰色「圖待補」占位。"
+    "source": "OpenStax College, 1811 The Thyroid Gland（panel a 前面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
+    "license": "CC BY 3.0",
+    "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
   },
   "figures/thyroid-parathyroid-02.svg": {
-    "source": "圖待補（原候選 OpenStax College, 1814 The Parathyroid Glands, https://commons.wikimedia.org/wiki/File:1814_The_Parathyroid_Glands.jpg）",
-    "license": "CC BY 3.0（候選原圖未匯入；待教師裁定）",
-    "modified": "原圖含組織放大灰箭頭與黑框遮擋右上副甲狀腺且標線傷輪廓，依 12/14 規則列缺口，暫以灰色「圖待補」占位。"
+    "source": "OpenStax College, 1811 The Thyroid Gland（panel b 後面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
+    "license": "CC BY 3.0",
+    "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
   },
   "figures/thyroid-parathyroid-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
@@ -685,7 +785,7 @@ addEventListener('load', () => {
     body.replaceChildren();
     if (!uniqueSrcs.length) {
       const p = document.createElement('p');
-      p.textContent = '本畫面未顯示圖片；本單元全部圖片皆為純向量教案圖或「圖待補」占位圖。';
+      p.textContent = '本畫面未顯示圖片。';
       body.append(p);
       return;
     }

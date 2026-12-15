@@ -1094,7 +1094,7 @@ window.MaterialShellContent = {
           "quizImgState": null,
           "id": "pancreatic-islets-level-4-2",
           "quizFigure": {
-            "img": "figures/pancreatic-islets-03.svg",
+            "img": "figures/pancreatic-islets-03-quiz.svg",
             "ratio": "4 / 3",
             "legendMode": "none"
           }
@@ -1379,7 +1379,7 @@ window.MaterialShellContent = {
           "quizImgState": null,
           "id": "pancreatic-islets-level-5-2",
           "quizFigure": {
-            "img": "figures/pancreatic-islets-05.svg",
+            "img": "figures/pancreatic-islets-05-quiz.svg",
             "ratio": "4 / 3",
             "legendMode": "none"
           }

@@ -9,6 +9,11 @@
     "license": "教案包教學用",
     "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
   },
+  "figures/pancreatic-islets-03-quiz.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "由 pancreatic-islets-03.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
+  },
   "figures/pancreatic-islets-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
@@ -18,6 +23,11 @@
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
     "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+  },
+  "figures/pancreatic-islets-05-quiz.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "由 pancreatic-islets-05.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
   },
   "figures/pancreatic-islets-05.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

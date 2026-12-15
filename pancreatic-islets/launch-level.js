@@ -181,6 +181,68 @@
         ]
       }
     ],
+    "figures/pancreatic-islets-03-quiz.svg": [
+      {
+        "id": "pin-1",
+        "num": 1,
+        "tip": [
+          305,
+          300
+        ],
+        "center": [
+          280,
+          125
+        ]
+      },
+      {
+        "id": "pin-2",
+        "num": 2,
+        "tip": [
+          590,
+          145
+        ],
+        "center": [
+          725,
+          75
+        ]
+      },
+      {
+        "id": "pin-3",
+        "num": 3,
+        "tip": [
+          595,
+          458
+        ],
+        "center": [
+          725,
+          525
+        ]
+      },
+      {
+        "id": "pin-4",
+        "num": 4,
+        "tip": [
+          595,
+          300
+        ],
+        "center": [
+          728,
+          300
+        ]
+      },
+      {
+        "id": "pin-5",
+        "num": 5,
+        "tip": [
+          118,
+          300
+        ],
+        "center": [
+          75,
+          145
+        ]
+      }
+    ],
     "figures/pancreatic-islets-03.svg": [
       {
         "id": "pin-1",
@@ -317,13 +379,13 @@
         ]
       }
     ],
-    "figures/pancreatic-islets-05.svg": [
+    "figures/pancreatic-islets-05-quiz.svg": [
       {
         "id": "pin-1",
         "num": 1,
         "tip": [
-          565,
-          200
+          548,
+          238
         ],
         "center": [
           695,
@@ -370,12 +432,86 @@
         "id": "pin-5",
         "num": 5,
         "tip": [
-          445,
-          475
+          590,
+          490
         ],
         "center": [
-          615,
-          525
+          705,
+          545
+        ]
+      },
+      {
+        "id": "pin-6",
+        "num": 6,
+        "tip": [
+          330,
+          245
+        ],
+        "center": [
+          255,
+          110
+        ]
+      }
+    ],
+    "figures/pancreatic-islets-05.svg": [
+      {
+        "id": "pin-1",
+        "num": 1,
+        "tip": [
+          548,
+          238
+        ],
+        "center": [
+          695,
+          95
+        ]
+      },
+      {
+        "id": "pin-2",
+        "num": 2,
+        "tip": [
+          445,
+          235
+        ],
+        "center": [
+          450,
+          82
+        ]
+      },
+      {
+        "id": "pin-3",
+        "num": 3,
+        "tip": [
+          275,
+          325
+        ],
+        "center": [
+          225,
+          465
+        ]
+      },
+      {
+        "id": "pin-4",
+        "num": 4,
+        "tip": [
+          115,
+          310
+        ],
+        "center": [
+          72,
+          175
+        ]
+      },
+      {
+        "id": "pin-5",
+        "num": 5,
+        "tip": [
+          590,
+          490
+        ],
+        "center": [
+          705,
+          545
         ]
       },
       {
@@ -700,6 +836,11 @@ addEventListener('load', () => {
     "license": "教案包教學用",
     "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
   },
+  "figures/pancreatic-islets-03-quiz.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "由 pancreatic-islets-03.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
+  },
   "figures/pancreatic-islets-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
@@ -709,6 +850,11 @@ addEventListener('load', () => {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
     "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+  },
+  "figures/pancreatic-islets-05-quiz.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "由 pancreatic-islets-05.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
   },
   "figures/pancreatic-islets-05.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
@@ -754,7 +900,7 @@ addEventListener('load', () => {
     body.replaceChildren();
     if (!uniqueSrcs.length) {
       const p = document.createElement('p');
-      p.textContent = '本畫面未顯示圖片；本單元全部圖片皆為純向量教案圖或「圖待補」占位圖。';
+      p.textContent = '本畫面未顯示圖片；本單元圖片皆為純向量教案圖。';
       body.append(p);
       return;
     }
