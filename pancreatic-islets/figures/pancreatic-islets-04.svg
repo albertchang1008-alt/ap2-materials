@@ -1,54 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
   <defs>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.14"/>
-    </filter>
-    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
-    </marker>
-    <marker id="arrow-pos" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arr-pos" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
     </marker>
-    <marker id="arrow-neg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arr-neg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
     </marker>
-    <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
     </marker>
-    <marker id="arrow-purple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
     </marker>
+    <style>
+      .mech-box { transition: opacity 0.18s ease; }
+      .mech-box rect.card { stroke-width: 3; }
+      svg[data-has-hl="1"] .mech-box:not(.is-hl) { opacity: 0.48; }
+      svg[data-has-hl="1"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }
+    </style>
   </defs>
   <rect width="800" height="600" fill="#f8fafc"/>
-
-  <!-- 1 Insulin (top-left, lowering elevated glucose) -->
-  <rect x="75" y="105" width="210" height="115" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5" filter="url(#shadow)"/>
-  <circle cx="180" cy="162" r="28" fill="#38bdf8" stroke="#0369a1" stroke-width="2.5"/>
-  <path d="M 290 180 L 345 230" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
-
-  <!-- 6 Blood Glucose Homeostasis (center) -->
-  <rect x="315" y="218" width="210" height="90" rx="45" fill="#ffe4e6" stroke="#e11d48" stroke-width="3.5" filter="url(#shadow)"/>
-  <polygon points="390,248 405,257 405,274 390,283 375,274 375,257" fill="#ef4444"/>
-  <polygon points="445,248 460,257 460,274 445,283 430,274 430,257" fill="#ef4444"/>
-
-  <!-- Counter-regulatory hormones (bottom row raising glucose) -->
-  <!-- 2 Glucagon -->
-  <rect x="95" y="375" width="145" height="105" rx="16" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
-  <circle cx="168" cy="428" r="22" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
-  <path d="M 195 370 L 330 305" stroke="#16a34a" stroke-width="3.5" marker-end="url(#arrow-pos)"/>
-
-  <!-- 3 Catecholamines -->
-  <rect x="265" y="385" width="145" height="105" rx="16" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>
-  <circle cx="338" cy="438" r="22" fill="#f43f5e" stroke="#be123c" stroke-width="2"/>
-  <path d="M 355 380 L 390 315" stroke="#16a34a" stroke-width="3.5" marker-end="url(#arrow-pos)"/>
-
-  <!-- 4 Growth Hormone -->
-  <rect x="435" y="385" width="145" height="105" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
-  <circle cx="508" cy="438" r="22" fill="#a78bfa" stroke="#5b21b6" stroke-width="2"/>
-  <path d="M 485 380 L 450 315" stroke="#16a34a" stroke-width="3.5" marker-end="url(#arrow-pos)"/>
-
-  <!-- 5 Cortisol -->
-  <rect x="605" y="365" width="140" height="105" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
-  <circle cx="675" cy="418" r="22" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
-  <path d="M 635 360 L 510 305" stroke="#16a34a" stroke-width="3.5" marker-end="url(#arrow-pos)"/>
+  <g class="mech-box" data-box="1">
+    <rect class="card" x="16" y="20" width="250" height="204" rx="16" fill="#eff6ff" stroke="#0284c7"/>
+    <text x="141.0" y="80.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0c4a6e">血糖↑</text>
+    <text x="141.0" y="122.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">→胰島素↑</text>
+    <text x="141.0" y="165.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">降血糖回恆定</text>
+  </g>
+  <g class="mech-box" data-box="6">
+    <rect class="card" x="282" y="32" width="236" height="146" rx="16" fill="#ffffff" stroke="#64748b"/>
+    <text x="400.0" y="84.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0f172a">血糖恆定</text>
+    <text x="400.0" y="127.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">負回饋調節</text>
+  </g>
+  <g class="mech-box" data-box="2">
+    <rect class="card" x="534" y="20" width="250" height="204" rx="16" fill="#fffbeb" stroke="#d97706"/>
+    <text x="659.0" y="59.5" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">低血糖↓</text>
+    <text x="659.0" y="101.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">→升糖素↑</text>
+    <text x="659.0" y="144.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">肝糖分解↑</text>
+    <text x="659.0" y="186.2" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">糖質新生↑</text>
+  </g>
+  <path d="M 268 105 L 280 105" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <path d="M 532 105 L 520 105" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="3">
+    <rect class="card" x="16" y="276" width="246" height="298" rx="16" fill="#fef2f2" stroke="#dc2626"/>
+    <text x="139.0" y="362.5" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#991b1b">兒茶酚胺</text>
+    <text x="139.0" y="404.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">腎上腺素</text>
+    <text x="139.0" y="447.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">正腎上腺素</text>
+    <text x="139.0" y="489.2" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">動員糖與脂肪</text>
+  </g>
+  <g class="mech-box" data-box="4">
+    <rect class="card" x="277" y="276" width="246" height="298" rx="16" fill="#faf5ff" stroke="#7c3aed"/>
+    <text x="400.0" y="362.5" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#4c1d95">生長激素GH</text>
+    <text x="400.0" y="404.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">抗胰島素：</text>
+    <text x="400.0" y="447.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">減攝糖、促脂解</text>
+    <text x="400.0" y="489.2" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">肝糖質新生↑</text>
+  </g>
+  <g class="mech-box" data-box="5">
+    <rect class="card" x="538" y="276" width="246" height="298" rx="16" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="661.0" y="362.5" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#14532d">皮質醇糖皮素</text>
+    <text x="661.0" y="404.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">蛋白異化↑</text>
+    <text x="661.0" y="447.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">供糖質新生</text>
+    <text x="661.0" y="489.2" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">支持血糖回升</text>
+  </g>
 </svg>

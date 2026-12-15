@@ -1,82 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
   <defs>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.14"/>
-    </filter>
-    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1"/>
-    </marker>
-    <marker id="arrow-pos" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arr-pos" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
     </marker>
-    <marker id="arrow-neg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arr-neg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
     </marker>
-    <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
     </marker>
-    <marker id="arrow-purple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
     </marker>
+    <style>
+      .mech-box { transition: opacity 0.18s ease; }
+      .mech-box rect.card { stroke-width: 3; }
+      svg[data-has-hl="1"] .mech-box:not(.is-hl) { opacity: 0.48; }
+      svg[data-has-hl="1"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }
+    </style>
   </defs>
   <rect width="800" height="600" fill="#f8fafc"/>
-
-  <!-- Capillary (left) -->
-  <rect x="45" y="70" width="95" height="460" rx="20" fill="#ffe4e6" stroke="#e11d48" stroke-width="2.5"/>
-  <ellipse cx="92" cy="140" rx="22" ry="12" fill="#be123c" opacity="0.85"/>
-  <ellipse cx="92" cy="330" rx="22" ry="12" fill="#be123c" opacity="0.85"/>
-  <ellipse cx="92" cy="470" rx="22" ry="12" fill="#be123c" opacity="0.85"/>
-
-  <!-- Follicular Cell (center) -->
-  <rect x="160" y="70" width="320" height="460" rx="22" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
-  <ellipse cx="265" cy="300" rx="44" ry="34" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
-
-  <!-- Colloid Lumen (right) -->
-  <rect x="500" y="70" width="255" height="460" rx="24" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
-
-  <!-- 1 Iodide trapping (pump across basolateral membrane) -->
-  <rect x="144" y="185" width="32" height="50" rx="8" fill="#7c3aed" stroke="#5b21b6" stroke-width="2"/>
-  <circle cx="105" cy="210" r="10" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
-  <circle cx="215" cy="210" r="10" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M 118 210 L 200 210" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#arrow-purple)"/>
-
-  <!-- 2 Oxidation at apical border -->
-  <path d="M 230 210 C 310 185, 380 185, 445 190" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-purple)"/>
-  <circle cx="480" cy="190" r="24" fill="#fde047" stroke="#ca8a04" stroke-width="2.5" filter="url(#shadow)"/>
-  <path d="M 480 174 L 484 186 L 496 190 L 484 194 L 480 206 L 476 194 L 464 190 L 476 186 Z" fill="#b45309"/>
-  <path d="M 505 190 L 555 190" stroke="#d97706" stroke-width="3" marker-end="url(#arrow-amber)"/>
-
-  <!-- 3 Iodination (MIT / DIT on thyroglobulin chain) -->
-  <path d="M 565 160 Q 595 145, 625 165 T 685 165" fill="none" stroke="#0369a1" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="595" cy="182" r="11" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
-  <circle cx="605" cy="176" r="6" fill="#f97316"/>
-  <circle cx="655" cy="184" r="11" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
-  <circle cx="646" cy="177" r="6" fill="#f97316"/>
-  <circle cx="664" cy="177" r="6" fill="#f97316"/>
-
-  <!-- 4 Coupling (MIT+DIT -> T3, DIT+DIT -> T4) -->
-  <path d="M 628 210 L 628 258" stroke="#d97706" stroke-width="3" marker-end="url(#arrow-amber)"/>
-  <g transform="translate(565, 272)">
-    <rect x="0" y="0" width="128" height="72" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
-    <circle cx="34" cy="36" r="12" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
-    <circle cx="62" cy="36" r="12" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
-    <path d="M 46 36 L 50 36" stroke="#ea580c" stroke-width="3"/>
-    <circle cx="25" cy="24" r="4.5" fill="#dc2626"/><circle cx="71" cy="24" r="4.5" fill="#dc2626"/>
-    <circle cx="25" cy="48" r="4.5" fill="#dc2626"/><circle cx="71" cy="48" r="4.5" fill="#dc2626"/>
-    <circle cx="102" cy="36" r="10" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <g class="mech-box" data-box="1">
+    <rect class="card" x="18" y="22" width="232" height="154" rx="16" fill="#eff6ff" stroke="#0284c7"/>
+    <text x="134.0" y="57.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0c4a6e">捕捉碘</text>
+    <text x="134.0" y="99.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">碘離子主動</text>
+    <text x="134.0" y="142.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">運輸進細胞</text>
   </g>
-
-  <!-- 5 Colloid Storage -->
-  <path d="M 628 352 L 628 395" stroke="#d97706" stroke-width="3" marker-end="url(#arrow-amber)"/>
-  <ellipse cx="628" cy="445" rx="68" ry="40" fill="#fde68a" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
-  <circle cx="600" cy="440" r="8" fill="#ea580c"/><circle cx="628" cy="452" r="8" fill="#ea580c"/><circle cx="655" cy="438" r="8" fill="#ea580c"/>
-
-  <!-- 6 Endocytosis & Proteolysis -> Blood release -->
-  <path d="M 555 445 C 510 445, 485 430, 445 425" fill="none" stroke="#0369a1" stroke-width="3" marker-end="url(#arrow)"/>
-  <circle cx="405" cy="420" r="32" fill="#fef3c7" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5 3"/>
-  <circle cx="315" cy="420" r="28" fill="#e9d5ff" stroke="#7c3aed" stroke-width="2.5"/>
-  <path d="M 370 420 L 348 420" stroke="#0369a1" stroke-width="3" marker-end="url(#arrow)"/>
-  <path d="M 282 420 L 148 420" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrow-neg)"/>
-  <circle cx="215" cy="420" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
-  <circle cx="185" cy="408" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 252 99 L 278 99" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="2">
+    <rect class="card" x="282" y="22" width="198" height="154" rx="16" fill="#eff6ff" stroke="#0284c7"/>
+    <text x="381.0" y="78.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#0c4a6e">氧化</text>
+    <text x="381.0" y="121.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">形成碘原子</text>
+  </g>
+  <path d="M 482 99 L 508 99" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="3">
+    <rect class="card" x="512" y="22" width="270" height="154" rx="16" fill="#fffbeb" stroke="#d97706"/>
+    <text x="647.0" y="57.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">碘化</text>
+    <text x="647.0" y="99.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">單碘MIT</text>
+    <text x="647.0" y="142.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">雙碘DIT</text>
+  </g>
+  <path d="M 647 178 L 647 208" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="4">
+    <rect class="card" x="396" y="214" width="386" height="154" rx="16" fill="#fffbeb" stroke="#d97706"/>
+    <text x="589.0" y="249.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#78350f">偶聯形成激素</text>
+    <text x="589.0" y="291.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">DIT＋DIT→T4</text>
+    <text x="589.0" y="334.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">MIT＋DIT→T3</text>
+  </g>
+  <path d="M 589 370 L 589 402" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="5">
+    <rect class="card" x="420" y="408" width="362" height="168" rx="16" fill="#faf5ff" stroke="#7c3aed"/>
+    <text x="601.0" y="471.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#4c1d95">存在膠體</text>
+    <text x="601.0" y="514.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">合成物先儲存</text>
+  </g>
+  <path d="M 416 492 L 386 492" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <g class="mech-box" data-box="6">
+    <rect class="card" x="18" y="408" width="364" height="168" rx="16" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="200.0" y="471.7" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#14532d">胞飲與水解</text>
+    <text x="200.0" y="514.0" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">釋放T3、T4</text>
+  </g>
+  <g class="mech-box">
+    <rect class="card" x="18" y="226" width="344" height="130" rx="16" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="190.0" y="249.6" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="700" fill="#14532d">甲狀腺刺激素TSH</text>
+    <text x="190.0" y="291.8" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">促捕碘、碘化</text>
+    <text x="190.0" y="334.1" text-anchor="middle" dominant-baseline="central" data-diagram-text="" font-family="system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#0f172a">促膠體水解</text>
+  </g>
+  <path d="M 134 224 L 134 182" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
+  <path d="M 190 358 L 190 404" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-pos)"/>
 </svg>

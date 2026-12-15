@@ -206,7 +206,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "腎的上方",
+          "btnText": "腎上腺的位置與形狀",
           "img": "figures/adrenal-01.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺左右各一，位於腎的上方，是腹膜後器官。右側呈錐體狀，左側呈半月形。",
@@ -242,11 +242,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L2-p1"
+          "nodeId": "adrenal-node-L2-p1",
+          "keyPoint": "腎上腺在腎上方；右側錐體狀，左側半月形"
         },
         {
           "id": "p2",
-          "btnText": "外皮內髓",
+          "btnText": "皮質與髓質",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺分外層的皮質與內層的髓質。皮質來自中胚層、分泌類固醇；髓質來自外胚層、分泌兒茶酚胺。",
@@ -290,11 +291,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L2-p2"
+          "nodeId": "adrenal-node-L2-p2",
+          "keyPoint": "外層皮質分泌類固醇；內層髓質分泌兒茶酚胺"
         },
         {
           "id": "p3",
-          "btnText": "不是腎的一部分",
+          "btnText": "和腎臟分開",
           "img": "figures/adrenal-01.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺在腎的上方，不是腎臟皮質、髓質的一部分。腎上腺的皮質與髓質也是兩個不同的內分泌構造。",
@@ -328,7 +330,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L2-p3"
+          "nodeId": "adrenal-node-L2-p3",
+          "keyPoint": "腎上腺不是腎臟的一部分，皮質與髓質是兩個內分泌構造"
         }
       ],
       "questions": [
@@ -408,7 +411,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "由外到內",
+          "btnText": "皮質三帶的順序",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺皮質由外至內分絲球帶、束狀帶、網狀帶。束狀帶在中間而且最寬；三帶都是皮質，髓質不算最內一帶。",
@@ -453,11 +456,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L3-p1"
+          "nodeId": "adrenal-node-L3-p1",
+          "keyPoint": "由外至內：絲球帶→束狀帶（最寬）→網狀帶"
         },
         {
           "id": "p2",
-          "btnText": "三帶三產物",
+          "btnText": "三帶的產物",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "絲球帶分泌礦皮素（鹽皮質激素），束狀帶分泌糖皮素（糖皮質激素），網狀帶以性激素為主，包括雄性激素（題庫稱雄激素）與動情激素。「主要」不等於「唯一」。",
@@ -502,11 +506,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L3-p2"
+          "nodeId": "adrenal-node-L3-p2",
+          "keyPoint": "絲球帶→礦皮素；束狀帶→糖皮素；網狀帶→以性激素為主"
         },
         {
           "id": "p3",
-          "btnText": "皮質與醛固酮",
+          "btnText": "醛固酮的調節",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "血管收縮素II可作用於腎上腺皮質釋出醛固酮，使遠曲小管及集尿管再吸收Na⁺增加、尿量減少。醛固酮受促腎上腺皮質素（ACTH）與腎素—血管收縮素系統調節：低血壓刺激近腎絲球細胞分泌腎素，最後促進醛固酮分泌。",
@@ -549,11 +554,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L3-p3"
+          "nodeId": "adrenal-node-L3-p3",
+          "keyPoint": "低血壓→腎素→血管收縮素II→醛固酮↑→保Na⁺"
         },
         {
           "id": "p4",
-          "btnText": "對手：心房利鈉尿肽",
+          "btnText": "ANP與醛固酮相反",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "心房利鈉尿肽（ANP）主要由心房分泌；回心血量增加、心房壁受牽張時分泌增加。它增加腎絲球過濾率、促進排鈉，並降低絲球帶釋放醛固酮、抑制腎素與抗利尿激素（ADH），作用與腎素—血管收縮素—醛固酮系統（RAAS）相反。",
@@ -596,7 +602,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L3-p4"
+          "nodeId": "adrenal-node-L3-p4",
+          "keyPoint": "心房牽張→心房利鈉尿肽（ANP）↑→排鈉、醛固酮↓"
         }
       ],
       "questions": [
@@ -751,11 +758,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p1"
+          "nodeId": "adrenal-node-L4-p1",
+          "keyPoint": "髓質嗜鉻細胞與交感節後神經元同源"
         },
         {
           "id": "p2",
-          "btnText": "節前纖維直達",
+          "btnText": "節前纖維直接刺激",
           "img": "figures/adrenal-03.svg",
           "ratio": "4 / 3",
           "caption": "嗜鉻細胞直接受交感節前纖維刺激，把腎上腺素與正腎上腺素釋放進血液。直接連到嗜鉻細胞的是節前纖維。",
@@ -801,11 +809,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p2"
+          "nodeId": "adrenal-node-L4-p2",
+          "keyPoint": "交感節前纖維→嗜鉻細胞→腎上腺素、正腎上腺素入血"
         },
         {
           "id": "p3",
-          "btnText": "什麼時候分泌",
+          "btnText": "刺激分泌的情況",
           "img": "figures/adrenal-03.svg",
           "ratio": "4 / 3",
           "caption": "壓力、低血糖、低血壓與疼痛會促進髓質激素分泌。髓質分泌以腎上腺素為主，約占80%。",
@@ -849,58 +858,29 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p3"
+          "nodeId": "adrenal-node-L4-p3",
+          "keyPoint": "壓力、低血糖、低血壓、疼痛；以腎上腺素為主（約80%）"
         },
         {
           "id": "p4",
-          "btnText": "心臟加速",
+          "btnText": "對心臟的作用",
           "img": "figures/adrenal-04.svg",
           "ratio": "4 / 3",
           "caption": "兒茶酚胺增加心跳、心肌收縮力與心輸出量，和其他作用一起形成應付緊急情況的戰鬥或逃跑反應。",
           "highlightNums": [
             "1"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "心臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "目標器官"
-            },
-            {
-              "num": "4",
-              "name": "呼吸道",
-              "func": "目標器官"
-            },
-            {
-              "num": "5",
-              "name": "胃",
-              "func": "目標器官"
-            },
-            {
-              "num": "6",
-              "name": "血管",
-              "func": "各器官反應不同"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p4"
+          "nodeId": "adrenal-node-L4-p4",
+          "keyPoint": "心跳↑、收縮力↑、心輸出量↑"
         },
         {
           "id": "p5",
-          "btnText": "把能量拿出來",
+          "btnText": "對能量的作用",
           "img": "figures/adrenal-04.svg",
           "ratio": "4 / 3",
           "caption": "兒茶酚胺促進肝糖分解、糖質新生與脂解，讓身體在緊急時有更多能量可用。",
@@ -908,47 +888,17 @@ window.MaterialShellContent = {
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "心臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "目標器官"
-            },
-            {
-              "num": "4",
-              "name": "呼吸道",
-              "func": "目標器官"
-            },
-            {
-              "num": "5",
-              "name": "胃",
-              "func": "目標器官"
-            },
-            {
-              "num": "6",
-              "name": "血管",
-              "func": "各器官反應不同"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p5"
+          "nodeId": "adrenal-node-L4-p5",
+          "keyPoint": "肝糖分解↑、糖質新生↑、脂解↑"
         },
         {
           "id": "p6",
-          "btnText": "呼吸與消化",
+          "btnText": "對呼吸與消化的作用",
           "img": "figures/adrenal-04.svg",
           "ratio": "4 / 3",
           "caption": "兒茶酚胺擴張呼吸道、減慢胃排空，並使唾液腺和消化腺的分泌降低。不同器官的血管反應不同，不能說所有血管都收縮；激素作用也比單次神經刺激持久。",
@@ -957,43 +907,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "心臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "目標器官"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "目標器官"
-            },
-            {
-              "num": "4",
-              "name": "呼吸道",
-              "func": "目標器官"
-            },
-            {
-              "num": "5",
-              "name": "胃",
-              "func": "目標器官"
-            },
-            {
-              "num": "6",
-              "name": "血管",
-              "func": "各器官反應不同"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L4-p6"
+          "nodeId": "adrenal-node-L4-p6",
+          "keyPoint": "呼吸道擴張；胃排空↓、唾液與消化腺分泌↓"
         }
       ],
       "questions": [
@@ -1136,7 +1056,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "下視丘到前葉",
+          "btnText": "腎上腺皮質軸",
           "img": "figures/adrenal-05.svg",
           "ratio": "4 / 3",
           "caption": "下視丘促腎上腺皮質素釋放因子（CRF）促前葉分泌促腎上腺皮質素（ACTH），ACTH刺激腎上腺皮質，糖皮素再回饋調節上游。CRF來自下視丘，ACTH來自前葉，不可互換。",
@@ -1146,47 +1066,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌促腎上腺皮質素釋放因子（CRF）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌促腎上腺皮質素（ACTH）"
-            },
-            {
-              "num": "3",
-              "name": "腎上腺皮質",
-              "func": "分泌糖皮素"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "刺激因素",
-              "func": "壓力、低血糖、節律"
-            },
-            {
-              "num": "6",
-              "name": "目標組織",
-              "func": "肝、肌肉、脂肪、免疫"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L5-p1"
+          "nodeId": "adrenal-node-L5-p1",
+          "keyPoint": "下視丘促腎上腺皮質素釋放因子（CRF）→前葉促腎上腺皮質素（ACTH）→糖皮素"
         },
         {
           "id": "p2",
-          "btnText": "壓力也會啟動",
+          "btnText": "啟動這條軸的因素",
           "img": "figures/adrenal-05.svg",
           "ratio": "4 / 3",
           "caption": "壓力、低血糖及日變節律都會影響這條軸。糖皮素由束狀帶分泌，以皮質醇為主要活性來源。",
@@ -1194,90 +1084,30 @@ window.MaterialShellContent = {
             "5",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌促腎上腺皮質素釋放因子（CRF）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌促腎上腺皮質素（ACTH）"
-            },
-            {
-              "num": "3",
-              "name": "腎上腺皮質",
-              "func": "分泌糖皮素"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "刺激因素",
-              "func": "壓力、低血糖、節律"
-            },
-            {
-              "num": "6",
-              "name": "目標組織",
-              "func": "肝、肌肉、脂肪、免疫"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L5-p2"
+          "nodeId": "adrenal-node-L5-p2",
+          "keyPoint": "壓力、低血糖、日變節律；糖皮素以皮質醇為主"
         },
         {
           "id": "p3",
-          "btnText": "糖皮素做什麼",
+          "btnText": "糖皮素的作用",
           "img": "figures/adrenal-05.svg",
           "ratio": "4 / 3",
           "caption": "糖皮素促進蛋白異化、肝糖質新生與脂解，使血糖升高；也抑制發炎介質、淋巴球增生與免疫功能。抗發炎不等於增強免疫。",
           "highlightNums": [
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌促腎上腺皮質素釋放因子（CRF）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌促腎上腺皮質素（ACTH）"
-            },
-            {
-              "num": "3",
-              "name": "腎上腺皮質",
-              "func": "分泌糖皮素"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "刺激因素",
-              "func": "壓力、低血糖、節律"
-            },
-            {
-              "num": "6",
-              "name": "目標組織",
-              "func": "肝、肌肉、脂肪、免疫"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L5-p3"
+          "nodeId": "adrenal-node-L5-p3",
+          "keyPoint": "血糖↑（蛋白異化、糖質新生、脂解）；抑制發炎與免疫"
         }
       ],
       "questions": [
@@ -1353,7 +1183,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "糖皮素長期過量",
+          "btnText": "庫辛氏症候群",
           "img": "figures/adrenal-06.svg",
           "ratio": "4 / 3",
           "caption": "庫辛氏症候群是糖皮素長期過量：皮膚薄、肌肉無力、傷口癒合差；月亮臉、水牛肩、軀幹肥胖，並有高血糖、高血壓、低血鉀與骨質流失。糖質新生使血糖升高，可誘發抗胰島素的糖尿病。",
@@ -1361,47 +1191,17 @@ window.MaterialShellContent = {
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "糖皮素長期過量",
-              "func": "庫辛氏症候群"
-            },
-            {
-              "num": "2",
-              "name": "軀幹與臉",
-              "func": "脂肪重新分布"
-            },
-            {
-              "num": "3",
-              "name": "皮質功能不足",
-              "func": "原發性"
-            },
-            {
-              "num": "4",
-              "name": "促腎上腺皮質素（ACTH）",
-              "func": "前葉分泌"
-            },
-            {
-              "num": "5",
-              "name": "醛固酮過多",
-              "func": "腎臟作用"
-            },
-            {
-              "num": "6",
-              "name": "腎臟",
-              "func": "鈉、鉀、氫的處理"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L6-p1"
+          "nodeId": "adrenal-node-L6-p1",
+          "keyPoint": "糖皮素長期過量：月亮臉、水牛肩、高血糖、低血鉀"
         },
         {
           "id": "p2",
-          "btnText": "皮質功能不足",
+          "btnText": "愛迪生氏病",
           "img": "figures/adrenal-06.svg",
           "ratio": "4 / 3",
           "caption": "皮質萎縮或受破壞造成功能不足（愛迪生氏病）時，糖皮素分泌不足，經負回饋使促腎上腺皮質素（ACTH）升高；可見低血糖、疲倦、低血壓與皮膚色素沈積。",
@@ -1409,43 +1209,13 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "糖皮素長期過量",
-              "func": "庫辛氏症候群"
-            },
-            {
-              "num": "2",
-              "name": "軀幹與臉",
-              "func": "脂肪重新分布"
-            },
-            {
-              "num": "3",
-              "name": "皮質功能不足",
-              "func": "原發性"
-            },
-            {
-              "num": "4",
-              "name": "促腎上腺皮質素（ACTH）",
-              "func": "前葉分泌"
-            },
-            {
-              "num": "5",
-              "name": "醛固酮過多",
-              "func": "腎臟作用"
-            },
-            {
-              "num": "6",
-              "name": "腎臟",
-              "func": "鈉、鉀、氫的處理"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L6-p2"
+          "nodeId": "adrenal-node-L6-p2",
+          "keyPoint": "皮質功能不足：糖皮素↓、促腎上腺皮質素（ACTH）↑、色素沈積"
         },
         {
           "id": "p3",
@@ -1457,43 +1227,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "糖皮素長期過量",
-              "func": "庫辛氏症候群"
-            },
-            {
-              "num": "2",
-              "name": "軀幹與臉",
-              "func": "脂肪重新分布"
-            },
-            {
-              "num": "3",
-              "name": "皮質功能不足",
-              "func": "原發性"
-            },
-            {
-              "num": "4",
-              "name": "促腎上腺皮質素（ACTH）",
-              "func": "前葉分泌"
-            },
-            {
-              "num": "5",
-              "name": "醛固酮過多",
-              "func": "腎臟作用"
-            },
-            {
-              "num": "6",
-              "name": "腎臟",
-              "func": "鈉、鉀、氫的處理"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "adrenal-node-L6-p3"
+          "nodeId": "adrenal-node-L6-p3",
+          "keyPoint": "保鈉排鉀排氫：高血壓、低血鉀、代謝性鹼中毒"
         }
       ],
       "questions": [
@@ -2221,5 +1961,6 @@ window.MaterialShellContent = {
     },
     "nodeTotal": 20,
     "questionTotal": 33
-  }
+  },
+  "keyPointDisplay": "top"
 };

@@ -206,7 +206,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "腺泡與胰島",
+          "btnText": "內分泌與外分泌",
           "img": "figures/pancreatic-islets-01.svg",
           "ratio": "4 / 3",
           "caption": "胰臟的腺泡分泌消化液，經導管進腸道；胰島是內分泌部分，激素進入血液，不經胰管送到腸腔。",
@@ -250,11 +250,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L2-p1"
+          "nodeId": "pancreatic-islets-node-L2-p1",
+          "keyPoint": "腺泡→消化液經導管入腸；胰島→激素入血液"
         },
         {
           "id": "p2",
-          "btnText": "α與β",
+          "btnText": "α細胞與β細胞",
           "img": "figures/pancreatic-islets-01.svg",
           "ratio": "4 / 3",
           "caption": "α細胞分泌升糖素，使血糖上升；β細胞分泌胰島素，使血糖下降。兩者以相反方向調節血糖。",
@@ -298,11 +299,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L2-p2"
+          "nodeId": "pancreatic-islets-node-L2-p2",
+          "keyPoint": "α→升糖素（血糖↑）；β→胰島素（血糖↓）"
         },
         {
           "id": "p3",
-          "btnText": "δ與F",
+          "btnText": "δ細胞與F細胞",
           "img": "figures/pancreatic-islets-01.svg",
           "ratio": "4 / 3",
           "caption": "δ細胞分泌體制素，可抑制胰島素與升糖素；F細胞分泌胰多肽，功能不完全明確。腺泡不是第五種胰島細胞。",
@@ -347,7 +349,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L2-p3"
+          "nodeId": "pancreatic-islets-node-L2-p3",
+          "keyPoint": "δ→體制素（抑制胰島素與升糖素）；F→胰多肽"
         }
       ],
       "questions": [
@@ -427,7 +430,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "誰叫β細胞分泌",
+          "btnText": "促進胰島素分泌的因素",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
           "caption": "高血糖、胺基酸與腸胃激素都促進胰島素分泌：胃泌素、胃抑素、膽囊收縮素（CCK）、胰泌素把小腸接到食糜的訊息傳給胰島；副交感神經（乙醯膽鹼）也促進。腎上腺素、正腎上腺素則抑制胰島素分泌。",
@@ -437,47 +440,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "β細胞",
-              "func": "分泌胰島素"
-            },
-            {
-              "num": "2",
-              "name": "血糖",
-              "func": "刺激因子"
-            },
-            {
-              "num": "3",
-              "name": "胺基酸",
-              "func": "刺激因子"
-            },
-            {
-              "num": "4",
-              "name": "腸胃激素",
-              "func": "刺激因子"
-            },
-            {
-              "num": "5",
-              "name": "肌肉與脂肪細胞",
-              "func": "攝糖"
-            },
-            {
-              "num": "6",
-              "name": "肝臟",
-              "func": "肝糖與糖質新生"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L3-p1"
+          "nodeId": "pancreatic-islets-node-L3-p1",
+          "keyPoint": "高血糖、胺基酸、腸胃激素、副交感↑；腎上腺素抑制"
         },
         {
           "id": "p2",
-          "btnText": "把糖收起來",
+          "btnText": "胰島素的四個作用",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
           "caption": "胰島素增加細胞膜上的葡萄糖轉運體，促進肌肉與脂肪細胞攝糖；也促進肝糖、蛋白與脂肪合成，並抑制糖質新生與脂解，使血糖下降。攝糖與合成要分開看。",
@@ -485,47 +458,17 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "β細胞",
-              "func": "分泌胰島素"
-            },
-            {
-              "num": "2",
-              "name": "血糖",
-              "func": "刺激因子"
-            },
-            {
-              "num": "3",
-              "name": "胺基酸",
-              "func": "刺激因子"
-            },
-            {
-              "num": "4",
-              "name": "腸胃激素",
-              "func": "刺激因子"
-            },
-            {
-              "num": "5",
-              "name": "肌肉與脂肪細胞",
-              "func": "攝糖"
-            },
-            {
-              "num": "6",
-              "name": "肝臟",
-              "func": "肝糖與糖質新生"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L3-p2"
+          "nodeId": "pancreatic-islets-node-L3-p2",
+          "keyPoint": "攝糖↑、肝糖合成↑、糖質新生↓、脂解↓"
         },
         {
           "id": "p3",
-          "btnText": "作用有快慢",
+          "btnText": "作用的快慢",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
           "caption": "胰島素的作用有快慢：以秒計，增加葡萄糖運入細胞；以分計，促進蛋白質合成、肝糖生成並抑制糖質新生；以小時計，增加脂質合成。",
@@ -533,47 +476,17 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "β細胞",
-              "func": "分泌胰島素"
-            },
-            {
-              "num": "2",
-              "name": "血糖",
-              "func": "刺激因子"
-            },
-            {
-              "num": "3",
-              "name": "胺基酸",
-              "func": "刺激因子"
-            },
-            {
-              "num": "4",
-              "name": "腸胃激素",
-              "func": "刺激因子"
-            },
-            {
-              "num": "5",
-              "name": "肌肉與脂肪細胞",
-              "func": "攝糖"
-            },
-            {
-              "num": "6",
-              "name": "肝臟",
-              "func": "肝糖與糖質新生"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L3-p3"
+          "nodeId": "pancreatic-islets-node-L3-p3",
+          "keyPoint": "秒：攝糖；分：肝糖與蛋白合成；小時：脂質合成"
         },
         {
           "id": "p4",
-          "btnText": "不是每個細胞都靠它",
+          "btnText": "不靠胰島素的細胞",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
           "caption": "腦、紅血球等細胞攝糖不直接依賴胰島素促進。胰島素由β細胞分泌，前胰島素裂解成胰島素與C段胜肽。",
@@ -581,43 +494,13 @@ window.MaterialShellContent = {
             "1",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "β細胞",
-              "func": "分泌胰島素"
-            },
-            {
-              "num": "2",
-              "name": "血糖",
-              "func": "刺激因子"
-            },
-            {
-              "num": "3",
-              "name": "胺基酸",
-              "func": "刺激因子"
-            },
-            {
-              "num": "4",
-              "name": "腸胃激素",
-              "func": "刺激因子"
-            },
-            {
-              "num": "5",
-              "name": "肌肉與脂肪細胞",
-              "func": "攝糖"
-            },
-            {
-              "num": "6",
-              "name": "肝臟",
-              "func": "肝糖與糖質新生"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L3-p4"
+          "nodeId": "pancreatic-islets-node-L3-p4",
+          "keyPoint": "腦、紅血球攝糖不直接依賴胰島素"
         }
       ],
       "questions": [
@@ -754,7 +637,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "禁食時出場",
+          "btnText": "升糖素的分泌調節",
           "img": "figures/pancreatic-islets-03.svg",
           "ratio": "4 / 3",
           "caption": "禁食、低血糖及胺基酸刺激α細胞分泌升糖素；高血糖、胰島素與體制素則抑制升糖素分泌。",
@@ -762,42 +645,17 @@ window.MaterialShellContent = {
             "1",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "α細胞",
-              "func": "分泌升糖素"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "3",
-              "name": "骨骼肌",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "4",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "5",
-              "name": "血糖",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p1"
+          "nodeId": "pancreatic-islets-node-L4-p1",
+          "keyPoint": "禁食、低血糖、胺基酸→升糖素↑；高血糖、胰島素→↓"
         },
         {
           "id": "p2",
-          "btnText": "作用在肝",
+          "btnText": "升糖素的作用",
           "img": "figures/pancreatic-islets-03.svg",
           "ratio": "4 / 3",
           "caption": "升糖素促進肝糖分解及肝糖質新生，讓肝臟釋出葡萄糖、血糖上升，也促進脂解。",
@@ -806,42 +664,17 @@ window.MaterialShellContent = {
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "α細胞",
-              "func": "分泌升糖素"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "3",
-              "name": "骨骼肌",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "4",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "5",
-              "name": "血糖",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p2"
+          "nodeId": "pancreatic-islets-node-L4-p2",
+          "keyPoint": "肝糖分解↑、糖質新生↑→血糖↑；也促脂解"
         },
         {
           "id": "p3",
-          "btnText": "骨骼肌不歸它管",
+          "btnText": "升糖素的標的",
           "img": "figures/pancreatic-islets-03.svg",
           "ratio": "4 / 3",
           "caption": "升糖素不促進骨骼肌的肝糖分解。肝臟與骨骼肌的肝糖不是同一個作用標的。",
@@ -849,42 +682,17 @@ window.MaterialShellContent = {
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "α細胞",
-              "func": "分泌升糖素"
-            },
-            {
-              "num": "2",
-              "name": "肝臟",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "3",
-              "name": "骨骼肌",
-              "func": "肝糖儲存處"
-            },
-            {
-              "num": "4",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "5",
-              "name": "血糖",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p3"
+          "nodeId": "pancreatic-islets-node-L4-p3",
+          "keyPoint": "只作用於肝臟肝糖，不作用於骨骼肌肝糖"
         },
         {
           "id": "p4",
-          "btnText": "一升一降",
+          "btnText": "血糖的負回饋",
           "img": "figures/pancreatic-islets-04.svg",
           "ratio": "4 / 3",
           "caption": "高血糖促胰島素，空腹或低血糖促升糖素，使血糖朝恆定方向回復，這是負回饋。肝糖生成和糖質新生名稱相近，是不同路徑。",
@@ -893,47 +701,17 @@ window.MaterialShellContent = {
             "2",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素",
-              "func": "β細胞"
-            },
-            {
-              "num": "2",
-              "name": "升糖素",
-              "func": "α細胞"
-            },
-            {
-              "num": "3",
-              "name": "兒茶酚胺",
-              "func": "腎上腺髓質"
-            },
-            {
-              "num": "4",
-              "name": "生長激素",
-              "func": "腦下垂體前葉"
-            },
-            {
-              "num": "5",
-              "name": "皮質醇",
-              "func": "腎上腺皮質"
-            },
-            {
-              "num": "6",
-              "name": "血糖恆定",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p4"
+          "nodeId": "pancreatic-islets-node-L4-p4",
+          "keyPoint": "血糖↑→胰島素；血糖↓→升糖素"
         },
         {
           "id": "p5",
-          "btnText": "低血糖的救兵",
+          "btnText": "低血糖的反調節激素",
           "img": "figures/pancreatic-islets-04.svg",
           "ratio": "4 / 3",
           "caption": "低血糖時，升糖素、腎上腺素、正腎上腺素、生長激素與皮質醇分泌增加，從不同路徑共同支持血糖回升。甲狀腺素也能刺激糖質新生。",
@@ -943,47 +721,17 @@ window.MaterialShellContent = {
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素",
-              "func": "β細胞"
-            },
-            {
-              "num": "2",
-              "name": "升糖素",
-              "func": "α細胞"
-            },
-            {
-              "num": "3",
-              "name": "兒茶酚胺",
-              "func": "腎上腺髓質"
-            },
-            {
-              "num": "4",
-              "name": "生長激素",
-              "func": "腦下垂體前葉"
-            },
-            {
-              "num": "5",
-              "name": "皮質醇",
-              "func": "腎上腺皮質"
-            },
-            {
-              "num": "6",
-              "name": "血糖恆定",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p5"
+          "nodeId": "pancreatic-islets-node-L4-p5",
+          "keyPoint": "升糖素、腎上腺素、正腎上腺素、生長激素、皮質醇"
         },
         {
           "id": "p6",
-          "btnText": "救兵各走各的路",
+          "btnText": "反調節的路徑",
           "img": "figures/pancreatic-islets-04.svg",
           "ratio": "4 / 3",
           "caption": "升糖素促肝糖分解與糖質新生；兒茶酚胺動員糖與脂肪；生長激素（GH）增加肝臟糖質新生，也減少攝糖、促脂解；糖皮素讓蛋白異化，供糖質新生。醛固酮則主要調節電解質與細胞外液。",
@@ -993,43 +741,13 @@ window.MaterialShellContent = {
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素",
-              "func": "β細胞"
-            },
-            {
-              "num": "2",
-              "name": "升糖素",
-              "func": "α細胞"
-            },
-            {
-              "num": "3",
-              "name": "兒茶酚胺",
-              "func": "腎上腺髓質"
-            },
-            {
-              "num": "4",
-              "name": "生長激素",
-              "func": "腦下垂體前葉"
-            },
-            {
-              "num": "5",
-              "name": "皮質醇",
-              "func": "腎上腺皮質"
-            },
-            {
-              "num": "6",
-              "name": "血糖恆定",
-              "func": "對照用"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L4-p6"
+          "nodeId": "pancreatic-islets-node-L4-p6",
+          "keyPoint": "升糖素：肝糖分解；生長激素（GH）：抗胰島素；糖皮素：蛋白異化"
         }
       ],
       "questions": [
@@ -1172,7 +890,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "第三腦室頂部",
+          "btnText": "松果腺的位置",
           "img": "figures/pancreatic-islets-05.svg",
           "ratio": "4 / 3",
           "caption": "松果腺屬於上視丘（位於視丘後上方），在第三腦室頂部，含松果腺細胞與神經膠細胞。青春期後鈣化可形成腦砂，腦砂不是分泌細胞。",
@@ -1216,11 +934,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L5-p1"
+          "nodeId": "pancreatic-islets-node-L5-p1",
+          "keyPoint": "松果腺屬上視丘，在第三腦室頂部"
         },
         {
           "id": "p2",
-          "btnText": "夜高晝低",
+          "btnText": "褪黑素的節律",
           "img": "figures/pancreatic-islets-05.svg",
           "ratio": "4 / 3",
           "caption": "松果腺細胞由血清胺合成褪黑素，分泌量夜高晝低，參與日夜節律同步，也和時差不適有關。",
@@ -1263,11 +982,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L5-p2"
+          "nodeId": "pancreatic-islets-node-L5-p2",
+          "keyPoint": "由血清胺合成；分泌夜高晝低"
         },
         {
           "id": "p3",
-          "btnText": "光照怎麼傳過去",
+          "btnText": "光照抑制的路徑",
           "img": "figures/pancreatic-islets-05.svg",
           "ratio": "4 / 3",
           "caption": "光訊息經視網膜、視交叉上核、室旁核，再由交感纖維經上頸神經節到松果腺，產生抑制褪黑素的光照效應。",
@@ -1314,7 +1034,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L5-p3"
+          "nodeId": "pancreatic-islets-node-L5-p3",
+          "keyPoint": "視網膜→視交叉上核→室旁核→上頸神經節→松果腺"
         }
       ],
       "questions": [
@@ -1394,7 +1115,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "過多與缺乏",
+          "btnText": "胰島素過多與缺乏",
           "img": "figures/pancreatic-islets-06.svg",
           "ratio": "4 / 3",
           "caption": "胰島素過多可造成低血糖；胰島素缺乏則造成高血糖與糖尿病。",
@@ -1402,43 +1123,13 @@ window.MaterialShellContent = {
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素過多",
-              "func": "對照用"
-            },
-            {
-              "num": "2",
-              "name": "胰島素缺乏",
-              "func": "對照用"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "4",
-              "name": "酮體",
-              "func": "脂肪異化產物"
-            },
-            {
-              "num": "5",
-              "name": "血液酸鹼",
-              "func": "對照用"
-            },
-            {
-              "num": "6",
-              "name": "呼吸",
-              "func": "代償"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L6-p1"
+          "nodeId": "pancreatic-islets-node-L6-p1",
+          "keyPoint": "過多→低血糖；缺乏→高血糖、糖尿病"
         },
         {
           "id": "p2",
@@ -1451,47 +1142,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素過多",
-              "func": "對照用"
-            },
-            {
-              "num": "2",
-              "name": "胰島素缺乏",
-              "func": "對照用"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "4",
-              "name": "酮體",
-              "func": "脂肪異化產物"
-            },
-            {
-              "num": "5",
-              "name": "血液酸鹼",
-              "func": "對照用"
-            },
-            {
-              "num": "6",
-              "name": "呼吸",
-              "func": "代償"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L6-p2"
+          "nodeId": "pancreatic-islets-node-L6-p2",
+          "keyPoint": "脂解↑→酮體↑→代謝性酸中毒；胺基酸↑"
         },
         {
           "id": "p3",
-          "btnText": "呼吸來幫忙",
+          "btnText": "呼吸代償",
           "img": "figures/pancreatic-islets-06.svg",
           "ratio": "4 / 3",
           "caption": "血液變酸會刺激呼吸，增加CO₂排出來代償。這是代謝性酸中毒，不能改叫呼吸性酸中毒；高血糖也不代表細胞有充分利用葡萄糖。",
@@ -1499,43 +1160,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胰島素過多",
-              "func": "對照用"
-            },
-            {
-              "num": "2",
-              "name": "胰島素缺乏",
-              "func": "對照用"
-            },
-            {
-              "num": "3",
-              "name": "脂肪組織",
-              "func": "脂解"
-            },
-            {
-              "num": "4",
-              "name": "酮體",
-              "func": "脂肪異化產物"
-            },
-            {
-              "num": "5",
-              "name": "血液酸鹼",
-              "func": "對照用"
-            },
-            {
-              "num": "6",
-              "name": "呼吸",
-              "func": "代償"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "pancreatic-islets-node-L6-p3"
+          "nodeId": "pancreatic-islets-node-L6-p3",
+          "keyPoint": "血液變酸→呼吸↑、排CO₂（代謝性，不是呼吸性）"
         }
       ],
       "questions": [
@@ -2264,5 +1895,6 @@ window.MaterialShellContent = {
     },
     "nodeTotal": 20,
     "questionTotal": 34
-  }
+  },
+  "keyPointDisplay": "top"
 };

@@ -230,228 +230,6 @@
           75
         ]
       }
-    ],
-    "figures/adrenal-04.svg": [
-      {
-        "id": "pin-1",
-        "num": 1,
-        "tip": [
-          152,
-          165
-        ],
-        "center": [
-          75,
-          75
-        ]
-      },
-      {
-        "id": "pin-2",
-        "num": 2,
-        "tip": [
-          400,
-          165
-        ],
-        "center": [
-          400,
-          72
-        ]
-      },
-      {
-        "id": "pin-3",
-        "num": 3,
-        "tip": [
-          645,
-          165
-        ],
-        "center": [
-          725,
-          75
-        ]
-      },
-      {
-        "id": "pin-4",
-        "num": 4,
-        "tip": [
-          152,
-          435
-        ],
-        "center": [
-          75,
-          528
-        ]
-      },
-      {
-        "id": "pin-5",
-        "num": 5,
-        "tip": [
-          400,
-          435
-        ],
-        "center": [
-          400,
-          528
-        ]
-      },
-      {
-        "id": "pin-6",
-        "num": 6,
-        "tip": [
-          645,
-          435
-        ],
-        "center": [
-          725,
-          528
-        ]
-      }
-    ],
-    "figures/adrenal-05.svg": [
-      {
-        "id": "pin-1",
-        "num": 1,
-        "tip": [
-          383,
-          104
-        ],
-        "center": [
-          520,
-          82
-        ]
-      },
-      {
-        "id": "pin-2",
-        "num": 2,
-        "tip": [
-          383,
-          250
-        ],
-        "center": [
-          520,
-          232
-        ]
-      },
-      {
-        "id": "pin-3",
-        "num": 3,
-        "tip": [
-          330,
-          435
-        ],
-        "center": [
-          383,
-          528
-        ]
-      },
-      {
-        "id": "pin-4",
-        "num": 4,
-        "tip": [
-          244,
-          250
-        ],
-        "center": [
-          225,
-          120
-        ]
-      },
-      {
-        "id": "pin-5",
-        "num": 5,
-        "tip": [
-          118,
-          295
-        ],
-        "center": [
-          78,
-          440
-        ]
-      },
-      {
-        "id": "pin-6",
-        "num": 6,
-        "tip": [
-          650,
-          315
-        ],
-        "center": [
-          720,
-          485
-        ]
-      }
-    ],
-    "figures/adrenal-06.svg": [
-      {
-        "id": "pin-1",
-        "num": 1,
-        "tip": [
-          155,
-          160
-        ],
-        "center": [
-          85,
-          75
-        ]
-      },
-      {
-        "id": "pin-2",
-        "num": 2,
-        "tip": [
-          155,
-          415
-        ],
-        "center": [
-          155,
-          528
-        ]
-      },
-      {
-        "id": "pin-3",
-        "num": 3,
-        "tip": [
-          400,
-          395
-        ],
-        "center": [
-          400,
-          522
-        ]
-      },
-      {
-        "id": "pin-4",
-        "num": 4,
-        "tip": [
-          400,
-          165
-        ],
-        "center": [
-          400,
-          75
-        ]
-      },
-      {
-        "id": "pin-5",
-        "num": 5,
-        "tip": [
-          645,
-          160
-        ],
-        "center": [
-          715,
-          75
-        ]
-      },
-      {
-        "id": "pin-6",
-        "num": 6,
-        "tip": [
-          615,
-          395
-        ],
-        "center": [
-          715,
-          522
-        ]
-      }
     ]
   };
   function el(tag, attrs = {}) {
@@ -625,13 +403,84 @@
       region.append(open);
     }
 
+    const MECHANISM_SVGS = {"figures/adrenal-04.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" width=\"100%\" height=\"100%\">\n  <defs>\n    <marker id=\"arr-pos\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n    <marker id=\"arr-neg\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arr-blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\"/>\n    </marker>\n    <marker id=\"arr-slate\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n    </marker>\n    <style>\n      .mech-box { transition: opacity 0.18s ease; }\n      .mech-box rect.card { stroke-width: 3; }\n      svg[data-has-hl=\"1\"] .mech-box:not(.is-hl) { opacity: 0.48; }\n      svg[data-has-hl=\"1\"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }\n    </style>\n  </defs>\n  <rect width=\"800\" height=\"600\" fill=\"#f8fafc\"/>\n  <g class=\"mech-box\">\n    <rect class=\"card\" x=\"18\" y=\"16\" width=\"764\" height=\"72\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"400.0\" y=\"52.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">腎上腺髓質→兒茶酚胺（作用較神經持久）</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"1\">\n    <rect class=\"card\" x=\"16\" y=\"110\" width=\"246\" height=\"218\" rx=\"16\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n    <text x=\"139.0\" y=\"156.5\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#991b1b\">心臟</text>\n    <text x=\"139.0\" y=\"198.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">心跳↑</text>\n    <text x=\"139.0\" y=\"241.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">心肌收縮力↑</text>\n    <text x=\"139.0\" y=\"283.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">心輸出量↑</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"2\">\n    <rect class=\"card\" x=\"277\" y=\"110\" width=\"246\" height=\"218\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"400.0\" y=\"177.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">肝臟</text>\n    <text x=\"400.0\" y=\"219.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">肝糖分解↑</text>\n    <text x=\"400.0\" y=\"262.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">糖質新生↑</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"3\">\n    <rect class=\"card\" x=\"538\" y=\"110\" width=\"246\" height=\"218\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"661.0\" y=\"177.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">脂肪組織</text>\n    <text x=\"661.0\" y=\"219.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">脂解↑</text>\n    <text x=\"661.0\" y=\"262.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">供緊急能量</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"4\">\n    <rect class=\"card\" x=\"16\" y=\"356\" width=\"246\" height=\"222\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#0284c7\"/>\n    <text x=\"139.0\" y=\"446.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0c4a6e\">呼吸道</text>\n    <text x=\"139.0\" y=\"489.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">呼吸道擴張</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"5\">\n    <rect class=\"card\" x=\"277\" y=\"356\" width=\"246\" height=\"222\" rx=\"16\" fill=\"#faf5ff\" stroke=\"#7c3aed\"/>\n    <text x=\"400.0\" y=\"425.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#4c1d95\">胃與消化腺</text>\n    <text x=\"400.0\" y=\"467.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">胃排空↓</text>\n    <text x=\"400.0\" y=\"510.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">消化液分泌↓</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"6\">\n    <rect class=\"card\" x=\"538\" y=\"356\" width=\"246\" height=\"222\" rx=\"16\" fill=\"#ffffff\" stroke=\"#64748b\"/>\n    <text x=\"661.0\" y=\"425.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0f172a\">血管</text>\n    <text x=\"661.0\" y=\"467.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">各器官反應不同</text>\n    <text x=\"661.0\" y=\"510.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">非全部收縮</text>\n  </g>\n</svg>", "figures/adrenal-05.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" width=\"100%\" height=\"100%\">\n  <defs>\n    <marker id=\"arr-pos\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n    <marker id=\"arr-neg\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arr-blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\"/>\n    </marker>\n    <marker id=\"arr-slate\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n    </marker>\n    <style>\n      .mech-box { transition: opacity 0.18s ease; }\n      .mech-box rect.card { stroke-width: 3; }\n      svg[data-has-hl=\"1\"] .mech-box:not(.is-hl) { opacity: 0.48; }\n      svg[data-has-hl=\"1\"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }\n    </style>\n  </defs>\n  <rect width=\"800\" height=\"600\" fill=\"#f8fafc\"/>\n  <g class=\"mech-box\" data-box=\"5\">\n    <rect class=\"card\" x=\"14\" y=\"24\" width=\"210\" height=\"232\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"119.0\" y=\"98.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">啟動因素</text>\n    <text x=\"119.0\" y=\"140.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">壓力、低血糖</text>\n    <text x=\"119.0\" y=\"183.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">日變節律</text>\n  </g>\n  <path d=\"M 226 100 L 244 100\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"1\">\n    <rect class=\"card\" x=\"248\" y=\"22\" width=\"256\" height=\"152\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#0284c7\"/>\n    <text x=\"376.0\" y=\"56.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0c4a6e\">下視丘</text>\n    <text x=\"376.0\" y=\"98.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">促腎上腺皮質素</text>\n    <text x=\"376.0\" y=\"141.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">釋放因子CRF</text>\n  </g>\n  <path d=\"M 376 176 L 376 210\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"2\">\n    <rect class=\"card\" x=\"248\" y=\"214\" width=\"256\" height=\"152\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#0284c7\"/>\n    <text x=\"376.0\" y=\"248.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0c4a6e\">腦下垂體前葉</text>\n    <text x=\"376.0\" y=\"290.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">促腎上腺皮質素</text>\n    <text x=\"376.0\" y=\"333.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">（ACTH）</text>\n  </g>\n  <path d=\"M 376 368 L 376 404\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"3\">\n    <rect class=\"card\" x=\"248\" y=\"410\" width=\"256\" height=\"166\" rx=\"16\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n    <text x=\"376.0\" y=\"451.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#14532d\">腎上腺皮質</text>\n    <text x=\"376.0\" y=\"493.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">束狀帶糖皮素</text>\n    <text x=\"376.0\" y=\"536.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">（主：皮質醇）</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"4\">\n    <rect class=\"card\" x=\"14\" y=\"326\" width=\"210\" height=\"174\" rx=\"16\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n    <text x=\"119.0\" y=\"371.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#991b1b\">負回饋調節</text>\n    <text x=\"119.0\" y=\"413.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">抑制CRF</text>\n    <text x=\"119.0\" y=\"456.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">抑制ACTH</text>\n  </g>\n  <path d=\"M 246 530 L 119 530 L 119 504\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"10 6\" marker-end=\"url(#arr-neg)\"/>\n  <path d=\"M 226 412 L 244 290\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"10 6\" marker-end=\"url(#arr-neg)\"/>\n  <path d=\"M 506 495 L 522 495\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"6\">\n    <rect class=\"card\" x=\"526\" y=\"24\" width=\"258\" height=\"552\" rx=\"16\" fill=\"#faf5ff\" stroke=\"#7c3aed\"/>\n    <text x=\"655.0\" y=\"195.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#4c1d95\">目標組織作用</text>\n    <text x=\"655.0\" y=\"237.5\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">蛋白異化↑</text>\n    <text x=\"655.0\" y=\"279.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">肝糖質新生↑</text>\n    <text x=\"655.0\" y=\"322.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">脂解↑→血糖↑</text>\n    <text x=\"655.0\" y=\"364.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">抑制發炎與免疫</text>\n    <text x=\"655.0\" y=\"406.4\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">（非增強免疫）</text>\n  </g>\n</svg>", "figures/adrenal-06.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" width=\"100%\" height=\"100%\">\n  <defs>\n    <marker id=\"arr-pos\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n    <marker id=\"arr-neg\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arr-blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\"/>\n    </marker>\n    <marker id=\"arr-slate\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#475569\"/>\n    </marker>\n    <style>\n      .mech-box { transition: opacity 0.18s ease; }\n      .mech-box rect.card { stroke-width: 3; }\n      svg[data-has-hl=\"1\"] .mech-box:not(.is-hl) { opacity: 0.48; }\n      svg[data-has-hl=\"1\"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 5.5; }\n    </style>\n  </defs>\n  <rect width=\"800\" height=\"600\" fill=\"#f8fafc\"/>\n  <g class=\"mech-box\" data-box=\"1\">\n    <rect class=\"card\" x=\"16\" y=\"22\" width=\"246\" height=\"170\" rx=\"16\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n    <text x=\"139.0\" y=\"86.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#991b1b\">庫辛氏症候群</text>\n    <text x=\"139.0\" y=\"129.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">糖皮素過量</text>\n  </g>\n  <path d=\"M 139 194 L 139 224\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"2\">\n    <rect class=\"card\" x=\"16\" y=\"228\" width=\"246\" height=\"350\" rx=\"16\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n    <text x=\"139.0\" y=\"340.5\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#991b1b\">月亮臉水牛肩</text>\n    <text x=\"139.0\" y=\"382.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">高血糖高血壓</text>\n    <text x=\"139.0\" y=\"425.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">低血鉀骨流失</text>\n    <text x=\"139.0\" y=\"467.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">肌無力傷口差</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"3\">\n    <rect class=\"card\" x=\"277\" y=\"22\" width=\"246\" height=\"232\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#0284c7\"/>\n    <text x=\"400.0\" y=\"75.5\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0c4a6e\">愛迪生氏病</text>\n    <text x=\"400.0\" y=\"117.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">皮質萎縮不足</text>\n    <text x=\"400.0\" y=\"160.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">糖皮素↓低血糖</text>\n    <text x=\"400.0\" y=\"202.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">疲倦、低血壓</text>\n  </g>\n  <path d=\"M 400 256 L 400 286\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"10 6\" marker-end=\"url(#arr-neg)\"/>\n  <g class=\"mech-box\" data-box=\"4\">\n    <rect class=\"card\" x=\"277\" y=\"290\" width=\"246\" height=\"288\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#0284c7\"/>\n    <text x=\"400.0\" y=\"392.6\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#0c4a6e\">負回饋ACTH↑</text>\n    <text x=\"400.0\" y=\"434.8\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">促腎上腺皮質素</text>\n    <text x=\"400.0\" y=\"477.1\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">皮膚色素沈積</text>\n  </g>\n  <g class=\"mech-box\" data-box=\"5\">\n    <rect class=\"card\" x=\"538\" y=\"22\" width=\"246\" height=\"170\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"661.0\" y=\"86.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">醛固酮過多</text>\n    <text x=\"661.0\" y=\"129.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">鈉水滯留血壓↑</text>\n  </g>\n  <path d=\"M 661 194 L 661 224\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#arr-pos)\"/>\n  <g class=\"mech-box\" data-box=\"6\">\n    <rect class=\"card\" x=\"538\" y=\"228\" width=\"246\" height=\"350\" rx=\"16\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n    <text x=\"661.0\" y=\"340.5\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#78350f\">腎臟異常處理</text>\n    <text x=\"661.0\" y=\"382.7\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">保鈉↑</text>\n    <text x=\"661.0\" y=\"425.0\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">排鉀↑→低血鉀</text>\n    <text x=\"661.0\" y=\"467.2\" text-anchor=\"middle\" dominant-baseline=\"central\" data-diagram-text=\"\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"33\" font-weight=\"600\" fill=\"#0f172a\">排氫↑→鹼中毒</text>\n  </g>\n</svg>"};
+
+    function applyBoxHighlights(svg, highlightNums) {
+      if (!svg) return;
+      const boxes = svg.querySelectorAll('[data-box]');
+      const activeSet = Array.isArray(highlightNums) && highlightNums.length
+        ? new Set(highlightNums.map(String))
+        : null;
+      if (activeSet) {
+        svg.dataset.hasHl = '1';
+      } else {
+        delete svg.dataset.hasHl;
+      }
+      for (const box of boxes) {
+        box.classList.toggle('is-hl', Boolean(activeSet && activeSet.has(box.getAttribute('data-box'))));
+      }
+    }
+
+    function mountInlineMechanismSvg(vp, img, markup, highlightNums) {
+      if (!vp || !img || !vp.isConnected || !markup) return;
+      const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
+      const parsed = doc.documentElement;
+      if (!parsed || parsed.tagName.toLowerCase() !== 'svg') return;
+      const inlineSvg = document.importNode(parsed, true);
+      inlineSvg.classList.add('figure-inline-svg');
+      inlineSvg.setAttribute('aria-hidden', 'true');
+      vp.querySelector('.figure-inline-svg')?.remove();
+      applyBoxHighlights(inlineSvg, highlightNums);
+      vp.append(inlineSvg);
+      img.classList.add('figure-hidden-backing');
+    }
+
+    function openExploreZoom(vp, img) {
+      const inlineSvg = vp?.querySelector('.figure-inline-svg');
+      if (inlineSvg) {
+        const enlarged = inlineSvg.cloneNode(true);
+        diagram.replaceChildren(enlarged);
+        dialog.showModal();
+        return;
+      }
+      if (!img || !img.naturalWidth) return;
+      const layers = document.createElement('div');
+      layers.className = 'assessment-image-layers';
+      layers.append(img.cloneNode(true));
+      const ov = vp.querySelector('.figure-overlay-svg');
+      if (ov) layers.append(ov.cloneNode(true));
+      diagram.replaceChildren(layers);
+      dialog.showModal();
+      const enlargedSvg = layers.querySelector('.figure-overlay-svg');
+      if (enlargedSvg) sizeOverlay(enlargedSvg);
+    }
+
     const renderTeach = app.renderTeach;
     app.renderTeach = function(view, level) {
       renderTeach.call(this, view, level);
       const vp = view.querySelector('.diagram-viewport');
       const img = vp?.querySelector('img');
+      if (!vp || !img) return;
+      const src = img.getAttribute('src');
       const currentState = level?.states?.[this.state.stateIdx];
-      attachOverlay(vp, img, currentState?.highlightNums);
+      vp.tabIndex = 0;
+      vp.setAttribute('role', 'button');
+      vp.setAttribute('aria-label', app.ui.zoom || '放大檢視圖片');
+      vp.onclick = event => {
+        if (event.target.closest('button')) return;
+        openExploreZoom(vp, img);
+      };
+      vp.onkeydown = event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openExploreZoom(vp, img);
+        }
+      };
+      if (Object.hasOwn(MECHANISM_SVGS, src)) {
+        mountInlineMechanismSvg(vp, img, MECHANISM_SVGS[src], currentState?.highlightNums);
+      } else {
+        attachOverlay(vp, img, currentState?.highlightNums);
+      }
     };
 
     const renderQuiz = app.renderQuiz;
@@ -698,17 +547,17 @@ addEventListener('load', () => {
   "figures/adrenal-04.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/adrenal-05.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/adrenal-06.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   }
 };
 

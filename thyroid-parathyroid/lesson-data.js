@@ -205,7 +205,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "兩個側葉",
+          "btnText": "甲狀腺的位置",
           "img": "figures/thyroid-parathyroid-01.svg",
           "ratio": "4 / 3",
           "caption": "甲狀腺位於喉的下方，左右兩個側葉分布在喉與氣管的兩側。先找到喉與氣管，再沿兩側找側葉。",
@@ -240,11 +240,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p1"
+          "nodeId": "thyroid-parathyroid-node-L2-p1",
+          "keyPoint": "甲狀腺在喉下方，兩側葉位於喉與氣管兩側"
         },
         {
           "id": "p2",
-          "btnText": "中間的峽部",
+          "btnText": "峽部的位置",
           "img": "figures/thyroid-parathyroid-01.svg",
           "ratio": "4 / 3",
           "caption": "峽部在氣管第2–3軟骨環前方，把左右兩葉連起來；部分人由峽部向上延伸出錐形葉（本圖未畫出）。峽部在氣管前方，不在兩葉後方。",
@@ -278,11 +279,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p2"
+          "nodeId": "thyroid-parathyroid-node-L2-p2",
+          "keyPoint": "峽部在氣管第2–3軟骨環前方，連接兩葉"
         },
         {
           "id": "p3",
-          "btnText": "翻到後面",
+          "btnText": "副甲狀腺的位置",
           "img": "figures/thyroid-parathyroid-02.svg",
           "ratio": "4 / 3",
           "caption": "副甲狀腺通常有四顆，包埋在甲狀腺兩側葉的後面，呈上下兩對。從前面看到的是峽部與氣管，翻到後面才看得到副甲狀腺。",
@@ -316,7 +318,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p3"
+          "nodeId": "thyroid-parathyroid-node-L2-p3",
+          "keyPoint": "副甲狀腺通常四顆，在甲狀腺兩側葉後面"
         },
         {
           "id": "p4",
@@ -359,11 +362,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p4"
+          "nodeId": "thyroid-parathyroid-node-L2-p4",
+          "keyPoint": "甲狀腺由濾泡組成，濾泡腔充滿膠體"
         },
         {
           "id": "p5",
-          "btnText": "兩種甲狀腺細胞",
+          "btnText": "三種激素的來源",
           "img": "figures/thyroid-parathyroid-03.svg",
           "ratio": "4 / 3",
           "caption": "濾泡細胞的產物是三碘甲狀腺素（T3）、甲狀腺素（T4）；濾泡旁細胞（C 細胞）的產物是降鈣素。降鈣素來自甲狀腺，副甲狀腺素（PTH）才來自副甲狀腺。",
@@ -402,11 +406,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p5"
+          "nodeId": "thyroid-parathyroid-node-L2-p5",
+          "keyPoint": "濾泡細胞→三碘甲狀腺素（T3）、甲狀腺素（T4）；濾泡旁細胞（C細胞）→降鈣素"
         },
         {
           "id": "p6",
-          "btnText": "副甲狀腺主細胞",
+          "btnText": "副甲狀腺素的來源",
           "img": "figures/thyroid-parathyroid-03.svg",
           "ratio": "4 / 3",
           "caption": "副甲狀腺的主細胞數目較多，負責合成副甲狀腺素（PTH）；嗜酸性細胞較大，功能不明顯。它和胃的主細胞同名，功能並不相同。",
@@ -445,7 +450,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L2-p6"
+          "nodeId": "thyroid-parathyroid-node-L2-p6",
+          "keyPoint": "副甲狀腺主細胞合成副甲狀腺素（PTH）"
         }
       ],
       "questions": [
@@ -592,7 +598,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "捕捉與氧化",
+          "btnText": "合成第一步：捕碘與氧化",
           "img": "figures/thyroid-parathyroid-04.svg",
           "ratio": "4 / 3",
           "caption": "合成前，濾泡細胞先把甲狀腺球蛋白分泌到膠體。接著捕捉碘：血中的碘離子經主動運輸進入濾泡細胞（碘幫浦）；再經氧化形成碘原子，才能接到甲狀腺球蛋白的酪胺酸上。",
@@ -600,43 +606,13 @@ window.MaterialShellContent = {
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "捕捉碘",
-              "func": "碘進入濾泡細胞"
-            },
-            {
-              "num": "2",
-              "name": "氧化",
-              "func": "碘被氧化"
-            },
-            {
-              "num": "3",
-              "name": "碘化",
-              "func": "形成單碘酪胺酸（MIT）、雙碘酪胺酸（二碘酪胺酸DIT）"
-            },
-            {
-              "num": "4",
-              "name": "偶聯",
-              "func": "形成甲狀腺素（T4）、三碘甲狀腺素（T3）"
-            },
-            {
-              "num": "5",
-              "name": "膠體",
-              "func": "濾泡腔內"
-            },
-            {
-              "num": "6",
-              "name": "胞飲與水解",
-              "func": "釋放激素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L3-p1"
+          "nodeId": "thyroid-parathyroid-node-L3-p1",
+          "keyPoint": "碘離子經主動運輸進入濾泡細胞，再氧化成碘原子"
         },
         {
           "id": "p2",
@@ -648,47 +624,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "捕捉碘",
-              "func": "碘進入濾泡細胞"
-            },
-            {
-              "num": "2",
-              "name": "氧化",
-              "func": "碘被氧化"
-            },
-            {
-              "num": "3",
-              "name": "碘化",
-              "func": "形成單碘酪胺酸（MIT）、雙碘酪胺酸（二碘酪胺酸DIT）"
-            },
-            {
-              "num": "4",
-              "name": "偶聯",
-              "func": "形成甲狀腺素（T4）、三碘甲狀腺素（T3）"
-            },
-            {
-              "num": "5",
-              "name": "膠體",
-              "func": "濾泡腔內"
-            },
-            {
-              "num": "6",
-              "name": "胞飲與水解",
-              "func": "釋放激素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L3-p2"
+          "nodeId": "thyroid-parathyroid-node-L3-p2",
+          "keyPoint": "雙碘酪胺酸（DIT）＋DIT→甲狀腺素（T4）；單碘酪胺酸（MIT）＋DIT→三碘甲狀腺素（T3）"
         },
         {
           "id": "p3",
-          "btnText": "先存後放",
+          "btnText": "儲存與釋放",
           "img": "figures/thyroid-parathyroid-04.svg",
           "ratio": "4 / 3",
           "caption": "合成物先存在膠體裡，需要時經胞飲及蛋白水解後釋放。甲狀腺刺激素（TSH）可以增加碘捕捉、碘化及膠體水解。",
@@ -696,43 +642,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "捕捉碘",
-              "func": "碘進入濾泡細胞"
-            },
-            {
-              "num": "2",
-              "name": "氧化",
-              "func": "碘被氧化"
-            },
-            {
-              "num": "3",
-              "name": "碘化",
-              "func": "形成單碘酪胺酸（MIT）、雙碘酪胺酸（二碘酪胺酸DIT）"
-            },
-            {
-              "num": "4",
-              "name": "偶聯",
-              "func": "形成甲狀腺素（T4）、三碘甲狀腺素（T3）"
-            },
-            {
-              "num": "5",
-              "name": "膠體",
-              "func": "濾泡腔內"
-            },
-            {
-              "num": "6",
-              "name": "胞飲與水解",
-              "func": "釋放激素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L3-p3"
+          "nodeId": "thyroid-parathyroid-node-L3-p3",
+          "keyPoint": "合成物存在膠體，經胞飲與水解後釋放；甲狀腺刺激素（TSH）促進"
         }
       ],
       "questions": [
@@ -797,7 +713,7 @@ window.MaterialShellContent = {
           "quizImgState": null,
           "id": "thyroid-parathyroid-level-3-2",
           "quizFigure": {
-            "img": "figures/thyroid-parathyroid-04.svg",
+            "img": "figures/thyroid-parathyroid-04-quiz.svg",
             "ratio": "4 / 3",
             "legendMode": "none"
           }
@@ -812,7 +728,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "由上往下",
+          "btnText": "甲狀腺軸",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
           "caption": "下視丘的甲狀腺素釋放素（TRH）促進前葉分泌甲狀腺刺激素（TSH），TSH再促進甲狀腺合成、分泌與生長。TSH來自前葉，本身不是甲狀腺激素。",
@@ -821,47 +737,17 @@ window.MaterialShellContent = {
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌甲狀腺素釋放素（TRH）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌甲狀腺刺激素（TSH）"
-            },
-            {
-              "num": "3",
-              "name": "甲狀腺",
-              "func": "分泌三碘甲狀腺素（T3）、甲狀腺素（T4）"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "結合型（甲狀腺素結合球蛋白TBG）",
-              "func": "血中運送"
-            },
-            {
-              "num": "6",
-              "name": "游離型",
-              "func": "可作用於細胞"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L4-p1"
+          "nodeId": "thyroid-parathyroid-node-L4-p1",
+          "keyPoint": "下視丘甲狀腺素釋放素（TRH）→前葉甲狀腺刺激素（TSH）→甲狀腺激素"
         },
         {
           "id": "p2",
-          "btnText": "回頭踩煞車",
+          "btnText": "甲狀腺軸的負回饋",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
           "caption": "三碘甲狀腺素（T3）、甲狀腺素（T4）升高後，會負回饋抑制前葉的甲狀腺刺激素（TSH）與下視丘的甲狀腺素釋放素（TRH），讓甲狀腺的分泌不會一直增加。",
@@ -869,47 +755,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌甲狀腺素釋放素（TRH）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌甲狀腺刺激素（TSH）"
-            },
-            {
-              "num": "3",
-              "name": "甲狀腺",
-              "func": "分泌三碘甲狀腺素（T3）、甲狀腺素（T4）"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "結合型（甲狀腺素結合球蛋白TBG）",
-              "func": "血中運送"
-            },
-            {
-              "num": "6",
-              "name": "游離型",
-              "func": "可作用於細胞"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L4-p2"
+          "nodeId": "thyroid-parathyroid-node-L4-p2",
+          "keyPoint": "甲狀腺激素升高→負回饋抑制甲狀腺刺激素（TSH）與甲狀腺素釋放素（TRH）"
         },
         {
           "id": "p3",
-          "btnText": "分泌量與活性",
+          "btnText": "兩種甲狀腺激素比較",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
           "caption": "甲狀腺素（T4）分泌較多，三碘甲狀腺素（T3）活性較強。血中多與甲狀腺素結合球蛋白（TBG）結合運送，游離態才具活性；周邊組織可把T4去碘轉成T3。甲狀腺激素也增加突觸和髓鞘的形成。",
@@ -917,43 +773,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "分泌甲狀腺素釋放素（TRH）"
-            },
-            {
-              "num": "2",
-              "name": "腦下垂體前葉",
-              "func": "分泌甲狀腺刺激素（TSH）"
-            },
-            {
-              "num": "3",
-              "name": "甲狀腺",
-              "func": "分泌三碘甲狀腺素（T3）、甲狀腺素（T4）"
-            },
-            {
-              "num": "4",
-              "name": "回饋箭頭",
-              "func": "回到上游"
-            },
-            {
-              "num": "5",
-              "name": "結合型（甲狀腺素結合球蛋白TBG）",
-              "func": "血中運送"
-            },
-            {
-              "num": "6",
-              "name": "游離型",
-              "func": "可作用於細胞"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L4-p3"
+          "nodeId": "thyroid-parathyroid-node-L4-p3",
+          "keyPoint": "甲狀腺素（T4）分泌多、三碘甲狀腺素（T3）活性強；游離態才有活性"
         }
       ],
       "questions": [
@@ -1029,7 +855,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "血鈣下降：副甲狀腺素",
+          "btnText": "低血鈣：副甲狀腺素的作用",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
           "caption": "低血鈣刺激副甲狀腺素（PTH）分泌：促蝕骨細胞分解骨基質、促進維生素D活化以增加腸道吸收鈣、加強腎小管回收鈣並排出磷酸根，使血鈣回升。",
@@ -1040,47 +866,17 @@ window.MaterialShellContent = {
             "4",
             "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "副甲狀腺",
-              "func": "分泌副甲狀腺素（PTH）"
-            },
-            {
-              "num": "2",
-              "name": "骨",
-              "func": "鈣與磷的貯存處"
-            },
-            {
-              "num": "3",
-              "name": "腎小管",
-              "func": "鈣與磷酸根的處理"
-            },
-            {
-              "num": "4",
-              "name": "腸道",
-              "func": "吸收鈣"
-            },
-            {
-              "num": "5",
-              "name": "維生素D",
-              "func": "活化後作用於腸道"
-            },
-            {
-              "num": "6",
-              "name": "濾泡旁細胞（C 細胞）",
-              "func": "分泌降鈣素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L5-p1"
+          "nodeId": "thyroid-parathyroid-node-L5-p1",
+          "keyPoint": "副甲狀腺素（PTH）：骨釋鈣、活化維生素D增加腸吸鈣、腎回收鈣"
         },
         {
           "id": "p2",
-          "btnText": "血鈣過高：降鈣素",
+          "btnText": "高血鈣：降鈣素",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
           "caption": "血鈣升高時，副甲狀腺素（PTH）分泌受抑制、降鈣素分泌增加，一增一減。降鈣素促進成骨細胞製造骨質、抑制蝕骨細胞，並抑制腎對鈣、磷的再吸收。維生素D促進腸道吸收鈣、磷，參與維持正常骨骼。",
@@ -1088,47 +884,17 @@ window.MaterialShellContent = {
             "6",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "副甲狀腺",
-              "func": "分泌副甲狀腺素（PTH）"
-            },
-            {
-              "num": "2",
-              "name": "骨",
-              "func": "鈣與磷的貯存處"
-            },
-            {
-              "num": "3",
-              "name": "腎小管",
-              "func": "鈣與磷酸根的處理"
-            },
-            {
-              "num": "4",
-              "name": "腸道",
-              "func": "吸收鈣"
-            },
-            {
-              "num": "5",
-              "name": "維生素D",
-              "func": "活化後作用於腸道"
-            },
-            {
-              "num": "6",
-              "name": "濾泡旁細胞（C 細胞）",
-              "func": "分泌降鈣素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L5-p2"
+          "nodeId": "thyroid-parathyroid-node-L5-p2",
+          "keyPoint": "高血鈣→副甲狀腺素（PTH）↓、降鈣素↑：促成骨、抑制蝕骨細胞"
         },
         {
           "id": "p3",
-          "btnText": "磷要分位置看",
+          "btnText": "副甲狀腺素對磷的作用",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
           "caption": "副甲狀腺素（PTH）讓骨同時釋出鈣與磷，在腎卻是回收鈣、排出磷酸根。血鈣太低時神經興奮性增加，可出現手足抽搐、強直痙攣。",
@@ -1136,43 +902,13 @@ window.MaterialShellContent = {
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "副甲狀腺",
-              "func": "分泌副甲狀腺素（PTH）"
-            },
-            {
-              "num": "2",
-              "name": "骨",
-              "func": "鈣與磷的貯存處"
-            },
-            {
-              "num": "3",
-              "name": "腎小管",
-              "func": "鈣與磷酸根的處理"
-            },
-            {
-              "num": "4",
-              "name": "腸道",
-              "func": "吸收鈣"
-            },
-            {
-              "num": "5",
-              "name": "維生素D",
-              "func": "活化後作用於腸道"
-            },
-            {
-              "num": "6",
-              "name": "濾泡旁細胞（C 細胞）",
-              "func": "分泌降鈣素"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L5-p3"
+          "nodeId": "thyroid-parathyroid-node-L5-p3",
+          "keyPoint": "副甲狀腺素（PTH）：骨釋出鈣與磷，腎回收鈣、排出磷酸根"
         }
       ],
       "questions": [
@@ -1256,43 +992,13 @@ window.MaterialShellContent = {
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "甲狀腺功能低下",
-              "func": "激素不足"
-            },
-            {
-              "num": "2",
-              "name": "甲狀腺腫",
-              "func": "腺體變大"
-            },
-            {
-              "num": "3",
-              "name": "刺激性抗體",
-              "func": "格雷氏病"
-            },
-            {
-              "num": "4",
-              "name": "甲狀腺刺激素（TSH）接受器",
-              "func": "甲狀腺細胞上"
-            },
-            {
-              "num": "5",
-              "name": "副甲狀腺功能亢進",
-              "func": "副甲狀腺素（PTH）過多"
-            },
-            {
-              "num": "6",
-              "name": "副甲狀腺功能低下",
-              "func": "副甲狀腺素（PTH）不足"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L6-p1"
+          "nodeId": "thyroid-parathyroid-node-L6-p1",
+          "keyPoint": "不足：兒童呆小症；成人黏液性水腫、代謝↓、心跳慢"
         },
         {
           "id": "p2",
@@ -1304,47 +1010,17 @@ window.MaterialShellContent = {
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "甲狀腺功能低下",
-              "func": "激素不足"
-            },
-            {
-              "num": "2",
-              "name": "甲狀腺腫",
-              "func": "腺體變大"
-            },
-            {
-              "num": "3",
-              "name": "刺激性抗體",
-              "func": "格雷氏病"
-            },
-            {
-              "num": "4",
-              "name": "甲狀腺刺激素（TSH）接受器",
-              "func": "甲狀腺細胞上"
-            },
-            {
-              "num": "5",
-              "name": "副甲狀腺功能亢進",
-              "func": "副甲狀腺素（PTH）過多"
-            },
-            {
-              "num": "6",
-              "name": "副甲狀腺功能低下",
-              "func": "副甲狀腺素（PTH）不足"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L6-p2"
+          "nodeId": "thyroid-parathyroid-node-L6-p2",
+          "keyPoint": "缺碘→甲狀腺激素↓→甲狀腺刺激素（TSH）↑→甲狀腺增生腫大"
         },
         {
           "id": "p3",
-          "btnText": "抗體冒充刺激素",
+          "btnText": "格雷氏病",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
           "caption": "格雷氏病的自體抗體接上甲狀腺刺激素（TSH）接受器，刺激激素分泌與腺體增生。三碘甲狀腺素（T3）、甲狀腺素（T4）升高雖抑制TSH，卻壓不住抗體；可見怕熱、手顫、體重下降與突眼。",
@@ -1352,47 +1028,17 @@ window.MaterialShellContent = {
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "甲狀腺功能低下",
-              "func": "激素不足"
-            },
-            {
-              "num": "2",
-              "name": "甲狀腺腫",
-              "func": "腺體變大"
-            },
-            {
-              "num": "3",
-              "name": "刺激性抗體",
-              "func": "格雷氏病"
-            },
-            {
-              "num": "4",
-              "name": "甲狀腺刺激素（TSH）接受器",
-              "func": "甲狀腺細胞上"
-            },
-            {
-              "num": "5",
-              "name": "副甲狀腺功能亢進",
-              "func": "副甲狀腺素（PTH）過多"
-            },
-            {
-              "num": "6",
-              "name": "副甲狀腺功能低下",
-              "func": "副甲狀腺素（PTH）不足"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L6-p3"
+          "nodeId": "thyroid-parathyroid-node-L6-p3",
+          "keyPoint": "抗體刺激甲狀腺刺激素（TSH）接受器→甲狀腺激素↑、TSH↓"
         },
         {
           "id": "p4",
-          "btnText": "副甲狀腺素過多或不足",
+          "btnText": "副甲狀腺素過多與不足",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
           "caption": "副甲狀腺素（PTH）過多：高血鈣、低血磷、骨脫鈣；PTH不足：低血鈣、高血磷、低尿磷、強直。甲狀腺手術誤傷副甲狀腺可造成PTH不足。",
@@ -1400,47 +1046,17 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "甲狀腺功能低下",
-              "func": "激素不足"
-            },
-            {
-              "num": "2",
-              "name": "甲狀腺腫",
-              "func": "腺體變大"
-            },
-            {
-              "num": "3",
-              "name": "刺激性抗體",
-              "func": "格雷氏病"
-            },
-            {
-              "num": "4",
-              "name": "甲狀腺刺激素（TSH）接受器",
-              "func": "甲狀腺細胞上"
-            },
-            {
-              "num": "5",
-              "name": "副甲狀腺功能亢進",
-              "func": "副甲狀腺素（PTH）過多"
-            },
-            {
-              "num": "6",
-              "name": "副甲狀腺功能低下",
-              "func": "副甲狀腺素（PTH）不足"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L6-p4"
+          "nodeId": "thyroid-parathyroid-node-L6-p4",
+          "keyPoint": "副甲狀腺素（PTH）過多：高血鈣低血磷；不足：低血鈣高血磷"
         },
         {
           "id": "p5",
-          "btnText": "續發性亢進",
+          "btnText": "續發性副甲狀腺亢進",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
           "caption": "維生素D攝取不足是低血鈣的可能原因之一。常年不照光所致的佝僂症或慢性腎臟發炎使血鈣下降，導致副甲狀腺素（PTH）分泌過多，稱為續發性副甲狀腺機能亢進。",
@@ -1448,43 +1064,13 @@ window.MaterialShellContent = {
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "甲狀腺功能低下",
-              "func": "激素不足"
-            },
-            {
-              "num": "2",
-              "name": "甲狀腺腫",
-              "func": "腺體變大"
-            },
-            {
-              "num": "3",
-              "name": "刺激性抗體",
-              "func": "格雷氏病"
-            },
-            {
-              "num": "4",
-              "name": "甲狀腺刺激素（TSH）接受器",
-              "func": "甲狀腺細胞上"
-            },
-            {
-              "num": "5",
-              "name": "副甲狀腺功能亢進",
-              "func": "副甲狀腺素（PTH）過多"
-            },
-            {
-              "num": "6",
-              "name": "副甲狀腺功能低下",
-              "func": "副甲狀腺素（PTH）不足"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；實線綠箭頭（↑＋）＝促進或增加，虛線紅箭頭（↓−×）＝抑制或不足，藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "thyroid-parathyroid-node-L6-p5"
+          "nodeId": "thyroid-parathyroid-node-L6-p5",
+          "keyPoint": "維生素D不足→血鈣↓→副甲狀腺素（PTH）分泌過多"
         }
       ],
       "questions": [
@@ -2244,5 +1830,6 @@ window.MaterialShellContent = {
     },
     "nodeTotal": 21,
     "questionTotal": 33
-  }
+  },
+  "keyPointDisplay": "top"
 };

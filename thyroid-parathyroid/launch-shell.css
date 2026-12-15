@@ -14,8 +14,9 @@
   #app-view .caption-box { padding: 8px; }
 }
 
-/* 探索頁順序（所有寬度）：圖 → 圖例 → 解說 → 狀態按鈕 → 進度文字 → 開始作答 */
-#app-view:has(#btn-start-quiz) > div:first-child { order: -3; }
+/* 探索頁順序（所有寬度）：標題 → 重點句 → 圖 → 圖例 → 解說 → 狀態按鈕 → 進度文字 → 開始作答 */
+#app-view:has(#btn-start-quiz) > div:first-child { order: -4; }
+#app-view:has(#btn-start-quiz) > .key-point-box { order: -3; padding: 6px 10px; }
 #app-view:has(#btn-start-quiz) > .diagram-region.node-figure { order: -2; }
 #app-view:has(#btn-start-quiz) > .legends-container { order: -1; }
 #app-view:has(#btn-start-quiz) > .caption-box { order: 0; }
@@ -37,6 +38,7 @@
 #app-view .legends-container:has(#btn-open-legend) > .legend-header { margin-bottom: 6px; }
 #app-view .legends-container > :first-child:not(.legend-list) { margin: 0; }
 #app-view .legends-container > :first-child:not(.legend-list):not(:has(#btn-open-legend)) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+#app-view .legends-container:not(:has(.legend-row)):not(:has(#btn-open-legend)) { padding: 0; border: 0; margin: 0; min-height: 0; height: 0; overflow: hidden; }
 #app-view .legends-container .legend-list { flex: 1 1 200px; }
 #app-view .legend-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; }
 #app-view .legend-row { padding: 2px 4px; min-height: 0; }
@@ -149,11 +151,34 @@ dialog.modal-sheet.assessment-zoom {
   width: 100%;
 }
 #app-view .diagram-region.node-figure .diagram-viewport {
-  width: min(100%, calc((27vh - (var(--font-scale, 1) - 1) * 20vh) * 4 / 3));
+  position: relative;
+  width: min(100%, 358px);
   height: auto;
   aspect-ratio: 4 / 3;
-  max-height: calc(27vh - (var(--font-scale, 1) - 1) * 20vh);
+  max-height: 268.5px;
   margin-inline: auto;
+  cursor: zoom-in;
+}
+#app-view .diagram-region.node-figure .diagram-viewport .figure-hidden-backing {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+#app-view .diagram-region.node-figure .diagram-viewport .figure-inline-svg {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.assessment-zoom-diagram .figure-inline-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  max-height: 70dvh;
 }
 #app-view .diagram-region.node-figure .diagram-viewport img {
   width: 100%;
