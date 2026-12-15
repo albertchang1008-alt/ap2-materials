@@ -428,6 +428,20 @@
       justify-content: center;
     }
     /* Caption & Callout */
+    .key-point-box {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+    .key-point-text {
+      margin: 0;
+      font-size: calc(18px * var(--font-scale, 1));
+      font-weight: 700;
+      line-height: 1.6;
+      color: #0f172a;
+    }
     .caption-box {
       background: #f1f5f9;
       border-radius: 10px;

@@ -921,6 +921,17 @@ function installRequiredFigures(App) {
           <div class="gate-notice" id="gate-target-notice">👉 先按黃框的「${targetStateForNotice.btnText}」，才能開始作答。</div>
         ` : '';
 
+        const keyPointMode = currentState.keyPointDisplay !== undefined
+          ? currentState.keyPointDisplay
+          : (level.keyPointDisplay !== undefined ? level.keyPointDisplay : this.data.keyPointDisplay);
+        const keyPointText = (keyPointMode === 'top' || keyPointMode === true) && currentState.keyPoint
+          ? String(currentState.keyPoint).trim()
+          : '';
+        const keyPointHtml = keyPointText ? `
+            <div class="key-point-box" role="note">
+              <p class="key-point-text">${keyPointText}</p>
+            </div>` : '';
+
         view.innerHTML = `
           <div>
             <h2 class="title-lg">${level.title}</h2>
@@ -929,7 +940,7 @@ function installRequiredFigures(App) {
             </p>
           </div>
 
-          ${noFigureHtml}
+          ${noFigureHtml}${keyPointHtml}
 
           ${!level.noFigure && currentState.img ? `
             <div class="diagram-region node-figure">
