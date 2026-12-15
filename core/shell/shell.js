@@ -214,7 +214,33 @@ function installRequiredFigures(App) {
   };
 }
 
+  // Use the live header, figure and action heights, including after a font change.
+  function positionGuide(view, target) {
+    const header = document.getElementById('app-header').getBoundingClientRect().bottom;
+    const bar = view.querySelector('#btn-start-quiz')?.parentElement;
+    if (!bar) return;
+    const figure = view.querySelector('.diagram-region');
+    const point = view.querySelector('.key-point-box');
+    if (!figure || !point) return;
+    const room = innerHeight - header - bar.offsetHeight;
+    // Only numbered artwork can reflow. Its overlay keeps a fixed screen font.
+    const highlights = view.querySelectorAll('.legend-row.highlight');
+    if (highlights.length) {
+      const list = highlights[0].parentElement;
+      const rows = highlights[highlights.length - 1].getBoundingClientRect().bottom -
+        list.getBoundingClientRect().top;
+      // Reserve padding, borders, gaps and the sticky shadow outside the artwork.
+      const height = Math.max(150, room - point.offsetHeight - rows - 48);
+      figure.style.setProperty('--guide-art-width', Math.floor(height * 4 / 3) + 'px');
+    }
+    if (!target) return;
+    const y = target === point ? header + 5 :
+      header + figure.offsetHeight + Math.max(10, (room - figure.offsetHeight - target.offsetHeight) / 2);
+    window.scrollBy({top: target.getBoundingClientRect().top - y, behavior: 'instant'});
+  }
+
   function mount(DATA) {
+    const guided = document.documentElement.hasAttribute('data-guided-figures');
     if (window.App) throw new Error('MaterialShell supports one mount per document');
     document.body.insertAdjacentHTML('afterbegin', "\n  <div class=\"app-shell\" id=\"app\">\n    <!-- Header -->\n    <header class=\"header-bar\" id=\"app-header\">\n      <div class=\"header-top\">\n        <span class=\"header-label\" id=\"hdr-stage\">載入中</span>\n        <span class=\"header-step\" id=\"hdr-step\"></span>\n      </div>\n      <div class=\"progress-track\">\n        <div class=\"progress-fill\" id=\"hdr-progress\"></div>\n      </div>\n      <div class=\"timer-wrap\" id=\"timer-box\" style=\"display: none;\">\n        <div class=\"timer-track\">\n          <div class=\"timer-fill\" id=\"timer-fill\"></div>\n        </div>\n        <div class=\"timer-text\" id=\"timer-text\">剩下 0 秒</div>\n      </div>\n    </header>\n\n    <!-- Main View Area -->\n    <main class=\"main-content\" id=\"app-view\">\n      <!-- Dynamic views will render here -->\n    </main>\n\n    <!-- Legend Sample Dialog -->\n    <dialog class=\"modal-sheet\" id=\"legend-dialog\">\n      <div class=\"modal-body\">\n        <h3 class=\"title-stem\" id=\"legend-dlg-title\">放大圖例</h3>\n        <p class=\"text-sm text-muted\" id=\"legend-dlg-hint\">請查看全部圖例，再按「圖例看完了」。</p>\n        <div class=\"modal-samples-list\" id=\"legend-dlg-list\"></div>\n        <button class=\"btn btn-primary btn-block\" type=\"button\" id=\"btn-legend-confirm\">圖例看完了</button>\n      </div>\n    </dialog>\n\n    <!-- Fail / Message Dialog -->\n    <dialog class=\"modal-sheet\" id=\"msg-dialog\">\n      <div class=\"modal-body\">\n        <h3 class=\"title-stem\" id=\"msg-dlg-title\">提示</h3>\n        <p class=\"text-body\" id=\"msg-dlg-content\"></p>\n        <button class=\"btn btn-primary btn-block\" type=\"button\" id=\"btn-msg-confirm\">確定</button>\n      </div>\n    </dialog>\n  </div>");
 
@@ -759,13 +785,14 @@ function installRequiredFigures(App) {
           locked: !allStatesSeen,
           hint: `還有 ${remainingStates} 張圖沒看`,
           onLockedTap: () => {
-            this.showToast(`還有 ${remainingStates} 張圖沒看`);
+            if (!guided) this.showToast(`還有 ${remainingStates} 張圖沒看`);
             if (firstUnseenIdx >= 0) {
               this.state.guideTargetStateIdx = firstUnseenIdx;
               this.render();
               const targetEl = document.querySelector(`[data-state-idx="${firstUnseenIdx}"]`);
               if (targetEl) {
-                targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                if (guided) positionGuide(view, targetEl);
+                else targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                 this.triggerGateWiggle(targetEl);
               }
             }
@@ -960,6 +987,10 @@ function installRequiredFigures(App) {
           <div class="gate-notice" id="gate-target-notice">👉 先按黃框的「${targetStateForNotice.btnText}」，才能開始作答。</div>
         ` : '';
 
+        const mechanism = guided && currentState.img && !legendsList.length;
+        const guideText = mechanism
+          ? '沿箭頭看流程，藍框是本步重點。綠箭頭表示促進或增加，紅虛線表示抑制或減少。按圖下按鈕切換重點。'
+          : (level.teachGuide || this.ui.teachGuide);
         const keyPointMode = currentState.keyPointDisplay !== undefined
           ? currentState.keyPointDisplay
           : (level.keyPointDisplay !== undefined ? level.keyPointDisplay : this.data.keyPointDisplay);
@@ -975,7 +1006,7 @@ function installRequiredFigures(App) {
           <div>
             <h2 class="title-lg">${level.title}</h2>
             <p class="text-sm text-muted" style="margin-top: 4px;">
-              ${level.noFigure ? this.ui.textGuide : (level.teachGuide || this.ui.teachGuide)}
+              ${level.noFigure ? this.ui.textGuide : guideText}
             </p>
           </div>
 
@@ -1021,6 +1052,8 @@ function installRequiredFigures(App) {
           </div>
         `;
 
+        if (guided) positionGuide(view);
+
         // Bind events
         view.querySelectorAll('[data-state-idx]').forEach(btn => {
           btn.onclick = () => {
@@ -1029,9 +1062,8 @@ function installRequiredFigures(App) {
               legendGate.check();
               return;
             }
-            if (this.state.guideTargetStateIdx === idx) {
-              this.state.guideTargetStateIdx = null;
-            }
+            const wasTarget = this.state.guideTargetStateIdx === idx;
+            if (wasTarget || guided) this.state.guideTargetStateIdx = null;
             if (this.state.stateIdx !== idx) {
               this.state.stateIdx = idx;
               this.state.isZoomed = false;
@@ -1043,7 +1075,10 @@ function installRequiredFigures(App) {
                 this.startTeachReading(idx, states[idx].caption || '');
               }
               this.render();
+            } else if (guided && wasTarget) {
+              this.render();
             }
+            if (guided) positionGuide(view, view.querySelector('.key-point-box'));
           };
         });
 
@@ -2282,6 +2317,12 @@ function installRequiredFigures(App) {
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) { App.clearActiveReading(); App.render(); }
     });
+    if (guided) {
+      const view = document.getElementById('app-view');
+      const fit = () => positionGuide(view);
+      window.addEventListener('resize', fit);
+      new ResizeObserver(fit).observe(document.getElementById('app-header'));
+    }
     App.init();
     return App;
   }
