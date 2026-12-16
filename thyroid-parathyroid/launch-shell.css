@@ -314,3 +314,6 @@ dialog.modal-sheet.assessment-zoom {
   gap: 5px;
 }
 #app-view:has(#btn-start-quiz) { overflow-anchor: none; }
+
+/* #92 教學說明框：caption 以 \n 分行、箭頭鏈一步一行 */
+.caption-box p.text-body { white-space: pre-line; }

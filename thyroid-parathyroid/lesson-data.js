@@ -597,7 +597,7 @@ window.MaterialShellContent = {
           "btnText": "合成第一步：捕碘與氧化",
           "img": "figures/thyroid-parathyroid-04.svg",
           "ratio": "4 / 3",
-          "caption": "合成前，濾泡細胞先把甲狀腺球蛋白分泌到膠體。接著捕捉碘：血中的碘離子經主動運輸進入濾泡細胞（碘幫浦）；再經氧化形成碘原子，才能接到甲狀腺球蛋白的酪胺酸上。",
+          "caption": "濾泡細胞先把甲狀腺球蛋白分泌到膠體\n→ 捕碘：血中碘離子經主動運輸進入濾泡細胞（碘幫浦）\n→ 氧化：形成碘原子\n→ 才能接到甲狀腺球蛋白的酪胺酸上",
           "highlightNums": [
             "1",
             "2"
@@ -615,7 +615,7 @@ window.MaterialShellContent = {
           "btnText": "碘化與偶聯",
           "img": "figures/thyroid-parathyroid-04.svg",
           "ratio": "4 / 3",
-          "caption": "酪胺酸接上碘成為單碘酪胺酸（MIT）與雙碘酪胺酸（二碘酪胺酸DIT），再偶聯：兩個DIT形成甲狀腺素（T4），MIT與DIT可形成三碘甲狀腺素（T3）。MIT、DIT只是碘化酪胺酸，還不是T3、T4。",
+          "caption": "酪胺酸＋碘 → 單碘酪胺酸（MIT）、雙碘酪胺酸（二碘酪胺酸DIT）\n偶聯：DIT＋DIT → 甲狀腺素（T4）\n偶聯：MIT＋DIT → 三碘甲狀腺素（T3）\nMIT、DIT只是碘化酪胺酸，還不是T3、T4。",
           "highlightNums": [
             "3",
             "4"
@@ -633,7 +633,7 @@ window.MaterialShellContent = {
           "btnText": "儲存與釋放",
           "img": "figures/thyroid-parathyroid-04.svg",
           "ratio": "4 / 3",
-          "caption": "合成物先存在膠體裡，需要時經胞飲及蛋白水解後釋放。甲狀腺刺激素（TSH）可以增加碘捕捉、碘化及膠體水解。",
+          "caption": "合成物存在膠體 → 需要時胞飲 → 蛋白水解 → 釋放\n甲狀腺刺激素（TSH）↑：碘捕捉、碘化、膠體水解",
           "highlightNums": [
             "5",
             "6"
@@ -723,7 +723,7 @@ window.MaterialShellContent = {
           "btnText": "甲狀腺軸",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘的甲狀腺素釋放素（TRH）促進前葉分泌甲狀腺刺激素（TSH），TSH再促進甲狀腺合成、分泌與生長。TSH來自前葉，本身不是甲狀腺激素。",
+          "caption": "下視丘 甲狀腺素釋放素（TRH）\n→ 前葉 甲狀腺刺激素（TSH）\n→ 甲狀腺 合成、分泌、生長\nTSH來自前葉，本身不是甲狀腺激素。",
           "highlightNums": [
             "1",
             "2",
@@ -742,7 +742,7 @@ window.MaterialShellContent = {
           "btnText": "甲狀腺軸的負回饋",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
-          "caption": "三碘甲狀腺素（T3）、甲狀腺素（T4）升高後，會負回饋抑制前葉的甲狀腺刺激素（TSH）與下視丘的甲狀腺素釋放素（TRH），讓甲狀腺的分泌不會一直增加。",
+          "caption": "三碘甲狀腺素（T3）、甲狀腺素（T4）↑\n⊣ 前葉 甲狀腺刺激素（TSH）\n⊣ 下視丘 甲狀腺素釋放素（TRH）\n→ 甲狀腺的分泌不會一直增加",
           "highlightNums": [
             "3",
             "4"
@@ -760,7 +760,7 @@ window.MaterialShellContent = {
           "btnText": "兩種甲狀腺激素比較",
           "img": "figures/thyroid-parathyroid-05.svg",
           "ratio": "4 / 3",
-          "caption": "甲狀腺素（T4）分泌較多，三碘甲狀腺素（T3）活性較強。血中多與甲狀腺素結合球蛋白（TBG）結合運送，游離態才具活性；周邊組織可把T4去碘轉成T3。甲狀腺激素也增加突觸和髓鞘的形成。",
+          "caption": "甲狀腺素（T4）：分泌較多\n三碘甲狀腺素（T3）：活性較強\n血中多與甲狀腺素結合球蛋白（TBG）結合運送，游離態才具活性\n周邊組織：T4 → 去碘 → T3\n甲狀腺激素也增加突觸和髓鞘的形成。",
           "highlightNums": [
             "5",
             "6"
@@ -850,7 +850,7 @@ window.MaterialShellContent = {
           "btnText": "低血鈣：副甲狀腺素的作用",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
-          "caption": "低血鈣刺激副甲狀腺素（PTH）分泌：促蝕骨細胞分解骨基質、促進維生素D活化以增加腸道吸收鈣、加強腎小管回收鈣並排出磷酸根，使血鈣回升。",
+          "caption": "低血鈣 → 副甲狀腺素（PTH）↑\n・骨：促蝕骨細胞分解骨基質\n・腸：促進維生素D活化 → 腸道吸收鈣↑\n・腎：腎小管回收鈣↑、排出磷酸根\n→ 血鈣回升",
           "highlightNums": [
             "1",
             "2",
@@ -871,7 +871,7 @@ window.MaterialShellContent = {
           "btnText": "高血鈣：降鈣素",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
-          "caption": "血鈣升高時，副甲狀腺素（PTH）分泌受抑制、降鈣素分泌增加，一增一減。降鈣素促進成骨細胞製造骨質、抑制蝕骨細胞，並抑制腎對鈣、磷的再吸收。維生素D促進腸道吸收鈣、磷，參與維持正常骨骼。",
+          "caption": "血鈣↑ → 副甲狀腺素（PTH）↓、降鈣素↑（一增一減）\n降鈣素：\n・促進成骨細胞製造骨質、抑制蝕骨細胞\n・抑制腎對鈣、磷的再吸收\n維生素D：促進腸道吸收鈣、磷，參與維持正常骨骼。",
           "highlightNums": [
             "6",
             "2"
@@ -889,7 +889,7 @@ window.MaterialShellContent = {
           "btnText": "副甲狀腺素對磷的作用",
           "img": "figures/thyroid-parathyroid-06.svg",
           "ratio": "4 / 3",
-          "caption": "副甲狀腺素（PTH）讓骨同時釋出鈣與磷，在腎卻是回收鈣、排出磷酸根。血鈣太低時神經興奮性增加，可出現手足抽搐、強直痙攣。",
+          "caption": "副甲狀腺素（PTH）\n・骨：同時釋出鈣與磷\n・腎：回收鈣、排出磷酸根\n血鈣太低 → 神經興奮性↑ → 手足抽搐、強直痙攣",
           "highlightNums": [
             "2",
             "3"
@@ -997,7 +997,7 @@ window.MaterialShellContent = {
           "btnText": "缺碘的甲狀腺腫",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
-          "caption": "碘攝取不足使甲狀腺激素（三碘甲狀腺素T3、甲狀腺素T4）合成下降，經負回饋使甲狀腺刺激素（TSH）分泌增加，過度刺激甲狀腺，使組織增生而腫大。",
+          "caption": "碘攝取不足\n→ 甲狀腺激素（三碘甲狀腺素T3、甲狀腺素T4）合成↓\n→ 負回饋：甲狀腺刺激素（TSH）↑\n→ 過度刺激甲狀腺 → 組織增生而腫大",
           "highlightNums": [
             "1",
             "2"
@@ -1015,7 +1015,7 @@ window.MaterialShellContent = {
           "btnText": "格雷氏病",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
-          "caption": "格雷氏病的自體抗體接上甲狀腺刺激素（TSH）接受器，刺激激素分泌與腺體增生。三碘甲狀腺素（T3）、甲狀腺素（T4）升高雖抑制TSH，卻壓不住抗體；可見怕熱、手顫、體重下降與突眼。",
+          "caption": "自體抗體接上甲狀腺刺激素（TSH）接受器\n→ 激素分泌↑、腺體增生\n三碘甲狀腺素（T3）、甲狀腺素（T4）↑ 雖抑制TSH，卻壓不住抗體\n症狀：怕熱、手顫、體重下降、突眼",
           "highlightNums": [
             "3",
             "4"
@@ -1033,7 +1033,7 @@ window.MaterialShellContent = {
           "btnText": "副甲狀腺素過多與不足",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
-          "caption": "副甲狀腺素（PTH）過多：高血鈣、低血磷、骨脫鈣；PTH不足：低血鈣、高血磷、低尿磷、強直。甲狀腺手術誤傷副甲狀腺可造成PTH不足。",
+          "caption": "副甲狀腺素（PTH）過多：高血鈣、低血磷、骨脫鈣\nPTH不足：低血鈣、高血磷、低尿磷、強直\n甲狀腺手術誤傷副甲狀腺 → 可造成PTH不足",
           "highlightNums": [
             "5",
             "6"
@@ -1051,7 +1051,7 @@ window.MaterialShellContent = {
           "btnText": "續發性副甲狀腺亢進",
           "img": "figures/thyroid-parathyroid-07.svg",
           "ratio": "4 / 3",
-          "caption": "維生素D攝取不足是低血鈣的可能原因之一。常年不照光所致的佝僂症或慢性腎臟發炎使血鈣下降，導致副甲狀腺素（PTH）分泌過多，稱為續發性副甲狀腺機能亢進。",
+          "caption": "維生素D攝取不足是低血鈣的可能原因之一。\n常年不照光所致的佝僂症、慢性腎臟發炎\n→ 血鈣↓ → 副甲狀腺素（PTH）分泌過多\n＝續發性副甲狀腺機能亢進",
           "highlightNums": [
             "5",
             "6"

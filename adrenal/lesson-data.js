@@ -464,7 +464,7 @@ window.MaterialShellContent = {
           "btnText": "三帶的產物",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
-          "caption": "絲球帶分泌礦皮素（鹽皮質激素），束狀帶分泌糖皮素（糖皮質激素），網狀帶以性激素為主，包括雄性激素（題庫稱雄激素）與動情激素。「主要」不等於「唯一」。",
+          "caption": "絲球帶 → 礦皮素（鹽皮質激素）\n束狀帶 → 糖皮素（糖皮質激素）\n網狀帶 → 性激素為主（雄性激素、動情激素）\n「主要」不等於「唯一」。",
           "highlightNums": [
             "3",
             "4",
@@ -514,7 +514,7 @@ window.MaterialShellContent = {
           "btnText": "醛固酮的調節",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
-          "caption": "血管收縮素II可作用於腎上腺皮質釋出醛固酮，使遠曲小管及集尿管再吸收Na⁺增加、尿量減少。醛固酮受促腎上腺皮質素（ACTH）與腎素—血管收縮素系統調節：低血壓刺激近腎絲球細胞分泌腎素，最後促進醛固酮分泌。",
+          "caption": "低血壓 → 近腎絲球細胞分泌腎素 → … → 血管收縮素II\n→ 腎上腺皮質釋出醛固酮\n→ 遠曲小管、集尿管再吸收Na⁺↑ → 尿量↓\n醛固酮另受促腎上腺皮質素（ACTH）調節。",
           "highlightNums": [
             "1"
           ],
@@ -562,7 +562,7 @@ window.MaterialShellContent = {
           "btnText": "ANP與醛固酮相反",
           "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
-          "caption": "心房利鈉尿肽（ANP）主要由心房分泌；回心血量增加、心房壁受牽張時分泌增加。它增加腎絲球過濾率、促進排鈉，並降低絲球帶釋放醛固酮、抑制腎素與抗利尿激素（ADH），作用與腎素—血管收縮素—醛固酮系統（RAAS）相反。",
+          "caption": "回心血量↑ → 心房壁受牽張 → 心房利鈉尿肽（ANP）↑\nANP：\n・腎絲球過濾率↑、排鈉↑\n・絲球帶釋放醛固酮↓\n・抑制腎素與抗利尿激素（ADH）\n作用與腎素—血管收縮素—醛固酮系統（RAAS）相反。",
           "highlightNums": [
             "1"
           ],
@@ -745,7 +745,7 @@ window.MaterialShellContent = {
           "btnText": "節前纖維直接刺激",
           "img": "figures/adrenal-03b.svg",
           "ratio": "4 / 3",
-          "caption": "嗜鉻細胞直接受交感節前纖維刺激，把腎上腺素與正腎上腺素釋放進血液。直接連到嗜鉻細胞的是節前纖維。",
+          "caption": "交感節前纖維 → 嗜鉻細胞 → 腎上腺素、正腎上腺素 → 血液\n直接連到嗜鉻細胞的是節前纖維。",
           "highlightNums": [
             "1",
             "2",
@@ -765,7 +765,7 @@ window.MaterialShellContent = {
           "btnText": "刺激分泌的情況",
           "img": "figures/adrenal-03b.svg",
           "ratio": "4 / 3",
-          "caption": "壓力、低血糖、低血壓與疼痛會促進髓質激素分泌。髓質分泌以腎上腺素為主，約占80%。",
+          "caption": "壓力、低血糖、低血壓、疼痛 → 髓質激素分泌↑\n髓質分泌以腎上腺素為主，約占80%。",
           "highlightNums": [
             "4",
             "5"
@@ -818,7 +818,7 @@ window.MaterialShellContent = {
           "btnText": "對呼吸與消化的作用",
           "img": "figures/adrenal-04.svg",
           "ratio": "4 / 3",
-          "caption": "兒茶酚胺擴張呼吸道、減慢胃排空，並使唾液腺和消化腺的分泌降低。不同器官的血管反應不同，不能說所有血管都收縮；激素作用也比單次神經刺激持久。",
+          "caption": "兒茶酚胺：\n・呼吸道擴張\n・胃排空減慢\n・唾液腺、消化腺分泌↓\n不同器官的血管反應不同，不能說所有血管都收縮。\n激素作用比單次神經刺激持久。",
           "highlightNums": [
             "4",
             "5",
@@ -972,7 +972,7 @@ window.MaterialShellContent = {
           "btnText": "腎上腺皮質軸",
           "img": "figures/adrenal-05.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘促腎上腺皮質素釋放因子（CRF）促前葉分泌促腎上腺皮質素（ACTH），ACTH刺激腎上腺皮質，糖皮素再回饋調節上游。CRF來自下視丘，ACTH來自前葉，不可互換。",
+          "caption": "下視丘 促腎上腺皮質素釋放因子（CRF）\n→ 前葉 促腎上腺皮質素（ACTH）\n→ 腎上腺皮質 → 糖皮素\n糖皮素再回饋調節上游。\nCRF來自下視丘，ACTH來自前葉，不可互換。",
           "highlightNums": [
             "1",
             "2",
@@ -1010,7 +1010,7 @@ window.MaterialShellContent = {
           "btnText": "糖皮素的作用",
           "img": "figures/adrenal-05.svg",
           "ratio": "4 / 3",
-          "caption": "糖皮素促進蛋白異化、肝糖質新生與脂解，使血糖升高；也抑制發炎介質、淋巴球增生與免疫功能。抗發炎不等於增強免疫。",
+          "caption": "糖皮素：\n・蛋白異化、肝糖質新生、脂解 → 血糖↑\n・抑制發炎介質、淋巴球增生與免疫功能\n抗發炎不等於增強免疫。",
           "highlightNums": [
             "6"
           ],
@@ -1099,7 +1099,7 @@ window.MaterialShellContent = {
           "btnText": "庫辛氏症候群",
           "img": "figures/adrenal-06.svg",
           "ratio": "4 / 3",
-          "caption": "庫辛氏症候群是糖皮素長期過量：皮膚薄、肌肉無力、傷口癒合差；月亮臉、水牛肩、軀幹肥胖，並有高血糖、高血壓、低血鉀與骨質流失。糖質新生使血糖升高，可誘發抗胰島素的糖尿病。",
+          "caption": "庫辛氏症候群＝糖皮素長期過量\n・皮膚薄、肌肉無力、傷口癒合差\n・月亮臉、水牛肩、軀幹肥胖\n・高血糖、高血壓、低血鉀、骨質流失\n糖質新生 → 血糖↑ → 可誘發抗胰島素的糖尿病",
           "highlightNums": [
             "1",
             "2"
@@ -1117,7 +1117,7 @@ window.MaterialShellContent = {
           "btnText": "愛迪生氏病",
           "img": "figures/adrenal-06.svg",
           "ratio": "4 / 3",
-          "caption": "皮質萎縮或受破壞造成功能不足（愛迪生氏病）時，糖皮素分泌不足，經負回饋使促腎上腺皮質素（ACTH）升高；可見低血糖、疲倦、低血壓與皮膚色素沈積。",
+          "caption": "皮質萎縮或受破壞 → 功能不足（愛迪生氏病）\n→ 糖皮素↓ → 負回饋使促腎上腺皮質素（ACTH）↑\n症狀：低血糖、疲倦、低血壓、皮膚色素沈積",
           "highlightNums": [
             "3",
             "4"
@@ -1135,7 +1135,7 @@ window.MaterialShellContent = {
           "btnText": "醛固酮過多",
           "img": "figures/adrenal-06.svg",
           "ratio": "4 / 3",
-          "caption": "醛固酮過多使腎臟保鈉、排鉀與排氫增加：鈉水滯留、高血壓，並出現低血鉀與代謝性鹼中毒。排氫增加是鹼中毒方向。",
+          "caption": "醛固酮過多，腎臟：\n・保鈉 → 鈉水滯留 → 高血壓\n・排鉀 → 低血鉀\n・排氫 → 代謝性鹼中毒\n排氫增加是鹼中毒方向。",
           "highlightNums": [
             "5",
             "6"

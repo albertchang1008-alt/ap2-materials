@@ -258,7 +258,7 @@ window.MaterialShellContent = {
           "btnText": "α細胞與β細胞",
           "img": "figures/pancreatic-islets-01.svg",
           "ratio": "4 / 3",
-          "caption": "α細胞分泌升糖素，使血糖上升；β細胞分泌胰島素，使血糖下降。兩者以相反方向調節血糖。",
+          "caption": "α細胞 → 升糖素 → 血糖↑\nβ細胞 → 胰島素 → 血糖↓\n兩者以相反方向調節血糖。",
           "highlightNums": [
             "1",
             "2"
@@ -307,7 +307,7 @@ window.MaterialShellContent = {
           "btnText": "δ細胞與F細胞",
           "img": "figures/pancreatic-islets-01.svg",
           "ratio": "4 / 3",
-          "caption": "δ細胞分泌體制素，可抑制胰島素與升糖素；F細胞分泌胰多肽，功能不完全明確。腺泡不是第五種胰島細胞。",
+          "caption": "δ細胞 → 體制素 → 抑制胰島素與升糖素\nF細胞 → 胰多肽（功能不完全明確）\n腺泡不是第五種胰島細胞。",
           "highlightNums": [
             "3",
             "4",
@@ -429,7 +429,7 @@ window.MaterialShellContent = {
           "btnText": "促進胰島素分泌的因素",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
-          "caption": "高血糖、胺基酸與腸胃激素都促進胰島素分泌：胃泌素、胃抑素、膽囊收縮素（CCK）、胰泌素把小腸接到食糜的訊息傳給胰島；副交感神經（乙醯膽鹼）也促進。腎上腺素、正腎上腺素則抑制胰島素分泌。",
+          "caption": "促進胰島素分泌：\n・高血糖、胺基酸\n・腸胃激素：胃泌素、胃抑素、膽囊收縮素（CCK）、胰泌素（把小腸接到食糜的訊息傳給胰島）\n・副交感神經（乙醯膽鹼）\n抑制：腎上腺素、正腎上腺素",
           "highlightNums": [
             "1",
             "2",
@@ -449,7 +449,7 @@ window.MaterialShellContent = {
           "btnText": "胰島素的四個作用",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
-          "caption": "胰島素增加細胞膜上的葡萄糖轉運體，促進肌肉與脂肪細胞攝糖；也促進肝糖、蛋白與脂肪合成，並抑制糖質新生與脂解，使血糖下降。攝糖與合成要分開看。",
+          "caption": "胰島素：\n・細胞膜葡萄糖轉運體↑ → 肌肉、脂肪細胞攝糖↑\n・肝糖、蛋白、脂肪合成↑\n・抑制糖質新生與脂解\n→ 血糖↓\n攝糖與合成要分開看。",
           "highlightNums": [
             "5",
             "6"
@@ -467,7 +467,7 @@ window.MaterialShellContent = {
           "btnText": "作用的快慢",
           "img": "figures/pancreatic-islets-02.svg",
           "ratio": "4 / 3",
-          "caption": "胰島素的作用有快慢：以秒計，增加葡萄糖運入細胞；以分計，促進蛋白質合成、肝糖生成並抑制糖質新生；以小時計，增加脂質合成。",
+          "caption": "以秒計：葡萄糖運入細胞↑\n以分計：蛋白質合成、肝糖生成↑，抑制糖質新生\n以小時計：脂質合成↑",
           "highlightNums": [
             "5",
             "6"
@@ -636,7 +636,7 @@ window.MaterialShellContent = {
           "btnText": "升糖素的分泌調節",
           "img": "figures/pancreatic-islets-03.svg",
           "ratio": "4 / 3",
-          "caption": "禁食、低血糖及胺基酸刺激α細胞分泌升糖素；高血糖、胰島素與體制素則抑制升糖素分泌。",
+          "caption": "促進：禁食、低血糖、胺基酸 → α細胞分泌升糖素\n抑制：高血糖、胰島素、體制素",
           "highlightNums": [
             "1",
             "5"
@@ -654,7 +654,7 @@ window.MaterialShellContent = {
           "btnText": "升糖素的作用",
           "img": "figures/pancreatic-islets-03.svg",
           "ratio": "4 / 3",
-          "caption": "升糖素促進肝糖分解及肝糖質新生，讓肝臟釋出葡萄糖、血糖上升，也促進脂解。",
+          "caption": "升糖素 → 肝糖分解、肝糖質新生 → 肝臟釋出葡萄糖 → 血糖↑\n也促進脂解。",
           "highlightNums": [
             "2",
             "5"
@@ -690,7 +690,7 @@ window.MaterialShellContent = {
           "btnText": "血糖的負回饋",
           "img": "figures/pancreatic-islets-04.svg",
           "ratio": "4 / 3",
-          "caption": "高血糖促胰島素，空腹或低血糖促升糖素，使血糖朝恆定方向回復，這是負回饋。肝糖生成和糖質新生名稱相近，是不同路徑。",
+          "caption": "高血糖 → 胰島素↑\n空腹、低血糖 → 升糖素↑\n→ 血糖朝恆定方向回復（負回饋）\n肝糖生成和糖質新生名稱相近，是不同路徑。",
           "highlightNums": [
             "1",
             "2",
@@ -729,7 +729,7 @@ window.MaterialShellContent = {
           "btnText": "反調節的路徑",
           "img": "figures/pancreatic-islets-04.svg",
           "ratio": "4 / 3",
-          "caption": "升糖素促肝糖分解與糖質新生；兒茶酚胺動員糖與脂肪；生長激素（GH）增加肝臟糖質新生，也減少攝糖、促脂解；糖皮素讓蛋白異化，供糖質新生。醛固酮則主要調節電解質與細胞外液。",
+          "caption": "升糖素：肝糖分解、糖質新生\n兒茶酚胺：動員糖與脂肪\n生長激素（GH）：肝臟糖質新生↑、攝糖↓、促脂解\n糖皮素：蛋白異化，供糖質新生\n醛固酮則主要調節電解質與細胞外液。",
           "highlightNums": [
             "2",
             "3",
@@ -981,7 +981,7 @@ window.MaterialShellContent = {
           "btnText": "光照抑制的路徑",
           "img": "figures/pancreatic-islets-05b.svg",
           "ratio": "4 / 3",
-          "caption": "光訊息經視網膜、視交叉上核、室旁核，再由交感纖維經上頸神經節到松果腺，產生抑制褪黑素的光照效應。",
+          "caption": "光 → 視網膜 → 視交叉上核 → 室旁核\n→ 交感纖維 → 上頸神經節 → 松果腺\n→ 褪黑素↓",
           "highlightNums": [
             "4",
             "3",
@@ -1092,7 +1092,7 @@ window.MaterialShellContent = {
           "btnText": "缺乏時的酮體",
           "img": "figures/pancreatic-islets-06.svg",
           "ratio": "4 / 3",
-          "caption": "胰島素缺乏時葡萄糖利用不足，脂解使游離脂肪酸增加，酮體生成增加，可形成代謝性酸中毒；蛋白質異化也增加，血中胺基酸上升。",
+          "caption": "胰島素缺乏 → 葡萄糖利用不足\n→ 脂解 → 游離脂肪酸↑ → 酮體↑ → 代謝性酸中毒\n蛋白質異化↑ → 血中胺基酸↑",
           "highlightNums": [
             "2",
             "3",
@@ -1111,7 +1111,7 @@ window.MaterialShellContent = {
           "btnText": "呼吸代償",
           "img": "figures/pancreatic-islets-06.svg",
           "ratio": "4 / 3",
-          "caption": "血液變酸會刺激呼吸，增加CO₂排出來代償。這是代謝性酸中毒，不能改叫呼吸性酸中毒；高血糖也不代表細胞有充分利用葡萄糖。",
+          "caption": "血液變酸 → 刺激呼吸 → CO₂排出↑（代償）\n這是代謝性酸中毒，不能改叫呼吸性酸中毒。\n高血糖也不代表細胞有充分利用葡萄糖。",
           "highlightNums": [
             "5",
             "6"
