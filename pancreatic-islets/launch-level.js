@@ -186,72 +186,72 @@
         "id": "pin-1",
         "num": 1,
         "tip": [
-          548,
-          238
+          489,
+          274
         ],
         "center": [
-          695,
-          95
+          698,
+          118
         ]
       },
       {
         "id": "pin-2",
         "num": 2,
         "tip": [
-          445,
-          235
+          458,
+          250
         ],
         "center": [
-          450,
-          82
+          458,
+          46
         ]
       },
       {
         "id": "pin-3",
         "num": 3,
         "tip": [
-          275,
-          325
+          352,
+          322
         ],
         "center": [
-          225,
-          465
+          168,
+          530
         ]
       },
       {
         "id": "pin-4",
         "num": 4,
         "tip": [
-          115,
-          310
+          204,
+          376
         ],
         "center": [
-          72,
-          175
+          82,
+          274
         ]
       },
       {
         "id": "pin-5",
         "num": 5,
         "tip": [
-          590,
-          490
+          432,
+          514
         ],
         "center": [
-          705,
-          516
+          332,
+          540
         ]
       },
       {
         "id": "pin-6",
         "num": 6,
         "tip": [
-          330,
-          245
+          370,
+          293
         ],
         "center": [
-          255,
-          110
+          126,
+          114
         ]
       }
     ]
@@ -593,9 +593,9 @@ addEventListener('load', () => {
     "modified": "由 pancreatic-islets-05.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
   },
   "figures/pancreatic-islets-05.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "source": "Henry Gray, Anatomy of the Human Body (1918), Fig. 715 https://commons.wikimedia.org/wiki/File:Gray715.png；Fig. 720 https://commons.wikimedia.org/wiki/File:Gray720.png；另參照 OpenStax / Rice University, Anatomy and Physiology (1e), 1310 Diencephalon https://commons.wikimedia.org/wiki/File:1310_Diencephalon.jpg",
+    "license": "Public Domain（Gray 1918 原版畫）；CC BY 4.0（OpenStax 1e 參考圖） https://creativecommons.org/licenses/by/4.0/",
+    "modified": "參照上述圖源重繪無字彩色腦矢狀切面插畫（Antigravity Hydrogen / Nano Banana 影像生成），並於 SVG 疊加低調光訊息路徑細線；編號與引線由外殼動態疊加。"
   },
   "figures/pancreatic-islets-05b.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

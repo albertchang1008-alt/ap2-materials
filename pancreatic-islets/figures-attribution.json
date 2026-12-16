@@ -25,9 +25,9 @@
     "modified": "由 pancreatic-islets-05.svg 複製，作答用移除連線與箭頭；構造與編號位置不變。"
   },
   "figures/pancreatic-islets-05.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "source": "Henry Gray, Anatomy of the Human Body (1918), Fig. 715 https://commons.wikimedia.org/wiki/File:Gray715.png；Fig. 720 https://commons.wikimedia.org/wiki/File:Gray720.png；另參照 OpenStax / Rice University, Anatomy and Physiology (1e), 1310 Diencephalon https://commons.wikimedia.org/wiki/File:1310_Diencephalon.jpg",
+    "license": "Public Domain（Gray 1918 原版畫）；CC BY 4.0（OpenStax 1e 參考圖） https://creativecommons.org/licenses/by/4.0/",
+    "modified": "參照上述圖源重繪無字彩色腦矢狀切面插畫（Antigravity Hydrogen / Nano Banana 影像生成），並於 SVG 疊加低調光訊息路徑細線；編號與引線由外殼動態疊加。"
   },
   "figures/pancreatic-islets-05b.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
