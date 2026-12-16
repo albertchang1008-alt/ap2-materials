@@ -3,9 +3,9 @@
   'use strict';
   // 說明框符號上色加粗：↑ 綠（促進／增加），↓ ⊣ 紅（抑制／減少），與圖上箭頭同色。
   const fmtSym = (s) => String(s == null ? '' : s)
-    .replace(/↑/g, '<b class="sym sym-up" style="color:#16a34a;font-weight:800">↑</b>')
-    .replace(/↓/g, '<b class="sym sym-down" style="color:#dc2626;font-weight:800">↓</b>')
-    .replace(/⊣/g, '<b class="sym sym-inh" style="color:#dc2626;font-weight:800">⊣</b>');
+    .replace(/↑/g, '<b class="sym sym-up" style="color:#15803d;font-weight:800">↑</b>')
+    .replace(/↓/g, '<b class="sym sym-down" style="color:#b91c1c;font-weight:800">↓</b>')
+    .replace(/⊣/g, '<b class="sym sym-inh" style="color:#b91c1c;font-weight:800">⊣</b>');
 /* Shared adapter installed by shell.js; this file is not shipped as a separate dependency. */
 function installFigureLevels(App) {
   let active = null;
