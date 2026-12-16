@@ -1,6 +1,11 @@
 /* Shared post-midterm shell. Content must be supplied separately. */
 (() => {
   'use strict';
+  // 說明框符號上色加粗：↑ 綠（促進／增加），↓ ⊣ 紅（抑制／減少），與圖上箭頭同色。
+  const fmtSym = (s) => String(s == null ? '' : s)
+    .replace(/↑/g, '<b class="sym sym-up" style="color:#16a34a;font-weight:800">↑</b>')
+    .replace(/↓/g, '<b class="sym sym-down" style="color:#dc2626;font-weight:800">↓</b>')
+    .replace(/⊣/g, '<b class="sym sym-inh" style="color:#dc2626;font-weight:800">⊣</b>');
 /* Shared adapter installed by shell.js; this file is not shipped as a separate dependency. */
 function installFigureLevels(App) {
   let active = null;
@@ -975,7 +980,7 @@ function installRequiredFigures(App) {
             noFigureHtml = `
               <div class="caption-box" style="margin-top: 16px;">
                 ${parts.map((p, idx) => `
-                  <p class="text-body" style="font-size: calc(18px * var(--font-scale, 1)); line-height: 1.6; white-space: pre-line; margin: 0; ${idx > 0 ? 'margin-top: 12px;' : ''}">${p}</p>
+                  <p class="text-body" style="font-size: calc(18px * var(--font-scale, 1)); line-height: 1.6; white-space: pre-line; margin: 0; ${idx > 0 ? 'margin-top: 12px;' : ''}">${fmtSym(p)}</p>
                 `).join('')}
               </div>
             `;
@@ -989,7 +994,7 @@ function installRequiredFigures(App) {
 
         const mechanism = guided && currentState.img && !legendsList.length;
         const guideText = mechanism
-          ? '沿箭頭看流程，藍框是本步重點。綠箭頭表示促進或增加，紅虛線表示抑制或減少。按圖下按鈕切換重點。'
+          ? '沿箭頭看流程，藍框是本步重點。綠箭頭表示促進或增加，紅虛線表示抑制或減少；說明框中 ↑ 增加、↓ 減少、⊣ 抑制。按圖下按鈕切換重點。'
           : (level.teachGuide || this.ui.teachGuide);
         const keyPointMode = currentState.keyPointDisplay !== undefined
           ? currentState.keyPointDisplay
@@ -1035,7 +1040,7 @@ function installRequiredFigures(App) {
 
           ${currentState.caption ? `
             <div class="caption-box">
-              <p class="text-body">${currentState.caption}</p>
+              <p class="text-body">${fmtSym(currentState.caption)}</p>
             </div>
           ` : ''}
 
@@ -1336,7 +1341,7 @@ function installRequiredFigures(App) {
             <div class="state-tray">${subBtns}</div>
             ${curSub.caption ? `
               <div class="caption-box">
-                <p class="text-body" style="white-space: pre-line;">${curSub.caption}</p>
+                <p class="text-body" style="white-space: pre-line;">${fmtSym(curSub.caption)}</p>
               </div>
             ` : ''}
             ${subStates.length > 1 && !allSubStatesSeen ? `
