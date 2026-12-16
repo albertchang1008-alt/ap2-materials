@@ -714,43 +714,23 @@ window.MaterialShellContent = {
         {
           "id": "p1",
           "btnText": "嗜鉻細胞",
-          "img": "figures/adrenal-02.svg",
+          "img": "figures/adrenal-03.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺髓質由嗜鉻細胞圍繞血竇組成。嗜鉻細胞和交感節後神經元同源，可以看成交感系統的一部分。",
           "highlightNums": [
             "2",
-            "6"
+            "3"
           ],
           "legends": [
             {
-              "num": "1",
-              "name": "皮質",
-              "func": "外層"
-            },
-            {
               "num": "2",
-              "name": "髓質",
-              "func": "內層"
+              "name": "嗜鉻細胞",
+              "func": "髓質細胞（染成棕色）"
             },
             {
               "num": "3",
-              "name": "絲球帶",
-              "func": "皮質最外"
-            },
-            {
-              "num": "4",
-              "name": "束狀帶",
-              "func": "皮質中間"
-            },
-            {
-              "num": "5",
-              "name": "網狀帶",
-              "func": "皮質最內"
-            },
-            {
-              "num": "6",
-              "name": "嗜鉻細胞",
-              "func": "髓質細胞"
+              "name": "血竇",
+              "func": "嗜鉻細胞圍繞"
             }
           ],
           "legendMode": "none",

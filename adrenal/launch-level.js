@@ -233,75 +233,27 @@
   ],
   "figures/adrenal-03.svg": [
     {
-      "id": "pin-1",
-      "num": 1,
-      "tip": [
-        240,
-        335
-      ],
-      "center": [
-        240,
-        465
-      ]
-    },
-    {
       "id": "pin-2",
       "num": 2,
       "tip": [
-        425,
-        295
+        446,
+        465
       ],
       "center": [
-        395,
-        180
+        690,
+        455
       ]
     },
     {
       "id": "pin-3",
       "num": 3,
       "tip": [
-        555,
-        355
+        312,
+        433
       ],
       "center": [
-        515,
-        495
-      ]
-    },
-    {
-      "id": "pin-4",
-      "num": 4,
-      "tip": [
-        635,
-        272
-      ],
-      "center": [
-        725,
-        185
-      ]
-    },
-    {
-      "id": "pin-5",
-      "num": 5,
-      "tip": [
-        648,
-        398
-      ],
-      "center": [
-        725,
-        485
-      ]
-    },
-    {
-      "id": "pin-6",
-      "num": 6,
-      "tip": [
-        320,
-        128
-      ],
-      "center": [
-        220,
-        75
+        92,
+        435
       ]
     }
   ],
@@ -685,9 +637,9 @@ addEventListener('load', () => {
     "modified": "已修改：由 adrenal-02.svg 同一構圖移除所有中英文標字與被膜括號，僅留編號 1–6 由外殼動態疊加供作答。"
   },
   "figures/adrenal-03.svg": {
-    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教案包圖稿說明製作純向量 SVG，編號與引線由外殼動態疊加。"
+    "source": "Human Protein Atlas（v24，CHGA 抗體 CAB040544，images.proteinatlas.org/40544/84847_B_4_5.jpg）， https://images.proteinatlas.org/40544/84847_B_4_5.jpg",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：未改視角與未硬裁，僅做一般裁邊與縮放嵌入，加上獨立中文編號層（#2 嗜鉻細胞、#3 血竇）與互動。"
   },
   "figures/adrenal-03b-quiz.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
