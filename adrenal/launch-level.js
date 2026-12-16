@@ -88,72 +88,146 @@
       "id": "pin-1",
       "num": 1,
       "tip": [
-        240,
-        210
+        86,
+        340
       ],
       "center": [
-        90,
-        210
+        56,
+        250
       ]
     },
     {
       "id": "pin-2",
       "num": 2,
       "tip": [
-        480,
-        455
+        128,
+        358
       ],
       "center": [
-        105,
-        455
+        254,
+        380
       ]
     },
     {
       "id": "pin-3",
       "num": 3,
       "tip": [
-        560,
-        96
+        540,
+        222
       ],
       "center": [
-        715,
-        92
+        615,
+        170
       ]
     },
     {
       "id": "pin-4",
       "num": 4,
       "tip": [
-        560,
-        195
+        540,
+        284
       ],
       "center": [
-        715,
-        210
+        615,
+        262
       ]
     },
     {
       "id": "pin-5",
       "num": 5,
       "tip": [
-        560,
-        345
+        540,
+        367
       ],
       "center": [
-        715,
-        345
+        615,
+        354
       ]
     },
     {
       "id": "pin-6",
       "num": 6,
       "tip": [
-        555,
-        450
+        540,
+        428
       ],
       "center": [
-        715,
-        470
+        615,
+        446
+      ]
+    }
+  ],
+  "figures/adrenal-02-quiz.svg": [
+    {
+      "id": "pin-1",
+      "num": 1,
+      "tip": [
+        86,
+        340
+      ],
+      "center": [
+        56,
+        250
+      ]
+    },
+    {
+      "id": "pin-2",
+      "num": 2,
+      "tip": [
+        128,
+        358
+      ],
+      "center": [
+        254,
+        380
+      ]
+    },
+    {
+      "id": "pin-3",
+      "num": 3,
+      "tip": [
+        540,
+        222
+      ],
+      "center": [
+        615,
+        170
+      ]
+    },
+    {
+      "id": "pin-4",
+      "num": 4,
+      "tip": [
+        540,
+        284
+      ],
+      "center": [
+        615,
+        262
+      ]
+    },
+    {
+      "id": "pin-5",
+      "num": 5,
+      "tip": [
+        540,
+        367
+      ],
+      "center": [
+        615,
+        354
+      ]
+    },
+    {
+      "id": "pin-6",
+      "num": 6,
+      "tip": [
+        540,
+        428
+      ],
+      "center": [
+        615,
+        446
       ]
     }
   ],
@@ -601,9 +675,14 @@ addEventListener('load', () => {
     "jpgSha256": "a402b12a5787681bd3540fe7355279d345e260ca85dac733371b24ab4e262420"
   },
   "figures/adrenal-02.svg": {
-    "source": "OpenStax College, 1818 The Adrenal Glands（皮質三帶與髓質 H&E 組織切片）, https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg",
+    "source": "OpenStax College, 1818 The Adrenal Glands, https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg；顯微照片：Micrograph provided by the Regents of University of Michigan Medical School © 2012（見 OpenStax Anatomy and Physiology 17.6 節圖 17.17 圖說 https://openstax.org/books/anatomy-and-physiology/pages/17-6-the-adrenal-glands）",
     "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
-    "modified": "已修改：裁取中央無字腎上腺皮質與髓質 H&E 組織切片，加上中文編號層與互動。"
+    "modified": "已修改：依教師 2026-12-16 指示保留原圖左側切面繪圖、灰色箭頭、H&E 切片與分帶括號，裁去右側激素說明欄；英文標字改以中英對照重排（中文為主），編號與引線由外殼動態疊加。"
+  },
+  "figures/adrenal-02-quiz.svg": {
+    "source": "OpenStax College, 1818 The Adrenal Glands, https://commons.wikimedia.org/wiki/File:1818_The_Adrenal_Glands.jpg；顯微照片：Micrograph provided by the Regents of University of Michigan Medical School © 2012（見 OpenStax Anatomy and Physiology 17.6 節圖 17.17 圖說 https://openstax.org/books/anatomy-and-physiology/pages/17-6-the-adrenal-glands）",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+    "modified": "已修改：由 adrenal-02.svg 同一構圖移除所有中英文標字與被膜括號，僅留編號 1–6 由外殼動態疊加供作答。"
   },
   "figures/adrenal-03.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

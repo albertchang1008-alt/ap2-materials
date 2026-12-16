@@ -637,7 +637,7 @@ window.MaterialShellContent = {
           "quizImgState": null,
           "id": "adrenal-level-3-1",
           "quizFigure": {
-            "img": "figures/adrenal-02.svg",
+            "img": "figures/adrenal-02-quiz.svg",
             "ratio": "4 / 3",
             "legendMode": "none"
           }
@@ -714,44 +714,43 @@ window.MaterialShellContent = {
         {
           "id": "p1",
           "btnText": "嗜鉻細胞",
-          "img": "figures/adrenal-03.svg",
+          "img": "figures/adrenal-02.svg",
           "ratio": "4 / 3",
           "caption": "腎上腺髓質由嗜鉻細胞圍繞血竇組成。嗜鉻細胞和交感節後神經元同源，可以看成交感系統的一部分。",
           "highlightNums": [
             "2",
-            "3",
             "6"
           ],
           "legends": [
             {
               "num": "1",
-              "name": "交感節前纖維",
-              "func": "交感神經纖維"
+              "name": "皮質",
+              "func": "外層"
             },
             {
               "num": "2",
-              "name": "嗜鉻細胞",
-              "func": "髓質細胞"
+              "name": "髓質",
+              "func": "內層"
             },
             {
               "num": "3",
-              "name": "血竇",
-              "func": "嗜鉻細胞圍繞"
+              "name": "絲球帶",
+              "func": "皮質最外"
             },
             {
               "num": "4",
-              "name": "腎上腺素",
-              "func": "進入血液"
+              "name": "束狀帶",
+              "func": "皮質中間"
             },
             {
               "num": "5",
-              "name": "正腎上腺素",
-              "func": "進入血液"
+              "name": "網狀帶",
+              "func": "皮質最內"
             },
             {
               "num": "6",
-              "name": "交感節後神經元",
-              "func": "對照用"
+              "name": "嗜鉻細胞",
+              "func": "髓質細胞"
             }
           ],
           "legendMode": "none",
@@ -1673,7 +1672,7 @@ window.MaterialShellContent = {
         "quizImgState": null,
         "id": "adrenal-case-q01",
         "quizFigure": {
-          "img": "figures/adrenal-02.svg",
+          "img": "figures/adrenal-02-quiz.svg",
           "ratio": "4 / 3",
           "legendMode": "none"
         },
