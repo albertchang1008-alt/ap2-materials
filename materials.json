@@ -152,11 +152,12 @@
   {
     "slug": "male-reproductive",
     "title": "男性生殖構造",
-    "nodeTotal": 0,
-    "questionTotal": 0,
-    "materialVersion": "male-reproductive-ag1-placeholder",
+    "nodeTotal": 21,
+    "questionTotal": 34,
+    "materialVersion": "male-reproductive-ag1",
     "figures": [
-      "待建置"
+      "CC BY 4.0",
+      "教案包教學用"
     ]
   },
   {

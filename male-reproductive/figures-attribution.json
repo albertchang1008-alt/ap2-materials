@@ -1,0 +1,42 @@
+{
+  "figures/male-reproductive-overview.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.2(c) Male Reproductive System: lateral view, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：裁切 (c) 側面觀，遮除原英文標字，補標直腸並改為中英並呈標示與外殼動態編號 1–9。"
+  },
+  "figures/male-reproductive-overview-quiz.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.2(c) Male Reproductive System: lateral view, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：同教學版構圖，僅遮除題目選項 2、4、6、7 名稱，保留 1、3、5、8、9 名稱作為定位線索，編號由外殼動態疊加。"
+  },
+  "figures/male-reproductive-testis.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.4 Anatomy of the Testis, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：保留頂端往腹股溝管箭頭與原結構繪圖，英文標字改為中英並呈並加入外殼動態編號 1–8。"
+  },
+  "figures/male-reproductive-testis-quiz.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.4 Anatomy of the Testis, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：同教學版構圖，僅遮除題目選項 3、4、5、6 名稱，保留 1、2、7、8 名稱作為定位線索，編號由外殼動態疊加。"
+  },
+  "figures/male-reproductive-urethra.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.2(c) Male Reproductive System: lateral view（尿道區放大）, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：自圖 27.2(c) 放大尿道與附屬腺區，英文標字改為中英並呈並加入外殼動態編號 1–7。"
+  },
+  "figures/male-reproductive-penis.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.7 Cross-Sectional Anatomy of the Penis, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：依教師選圖裁定保留上半部鬆弛側面觀與橫切面，英文改為中英並呈，補標 4 陰莖球與 5 龜頭。"
+  },
+  "figures/male-reproductive-scrotum.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.3 The Scrotum and Testes, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：保留由外到內三面板與箭頭，英文標字改為中英並呈，精索上方補箭頭標 7 往腹股溝管。"
+  },
+  "figures/male-reproductive-erection.svg": {
+    "source": "Antigravity（Hydrogen）依生殖教案包 R2 圖稿說明原創純向量 SVG 流程圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "原創純向量流程圖，以實線箭頭示促進、虛線加 ⊖ 示抑制，標示中英名稱與狀態高亮區。"
+  }
+}
