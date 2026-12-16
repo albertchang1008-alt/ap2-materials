@@ -478,8 +478,8 @@ window.MaterialShellContent = {
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是喉。",
-          "hint": "找兩葉中間、跨在氣管前方的部分。",
+          "feedbackWrong": "請回看「峽部的位置」：峽部把左右兩葉連起來。",
+          "hint": "回想峽部連接了哪兩個構造。",
           "feedbackCorrect": "峽部在氣管前方連接左右兩葉，圖中2是峽部；1是側葉，3是喉。",
           "bankEligible": false,
           "quizImgState": null,
@@ -555,37 +555,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號的細胞分泌降鈣素？",
+          "prompt": "甲狀腺中，分泌降鈣素的是哪一種細胞？",
           "options": [
             {
               "id": "o0",
-              "text": "3"
+              "text": "濾泡旁細胞（C 細胞）"
             },
             {
               "id": "o1",
-              "text": "2"
+              "text": "濾泡細胞"
             },
             {
               "id": "o2",
-              "text": "4"
+              "text": "主細胞"
             },
             {
               "id": "o3",
-              "text": "5"
+              "text": "嗜酸性細胞"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "濾泡旁細胞（C 細胞）（3）分泌降鈣素；濾泡細胞（2）做三碘甲狀腺素（T3）、甲狀腺素（T4），主細胞（4）合成副甲狀腺素（PTH）。",
-          "hint": "降鈣素來自甲狀腺，但不是組成濾泡壁的細胞。",
-          "feedbackCorrect": "濾泡旁細胞（C 細胞）（3）分泌降鈣素；濾泡細胞（2）做三碘甲狀腺素（T3）、甲狀腺素（T4），主細胞（4）合成副甲狀腺素（PTH）。",
+          "feedbackWrong": "請回看「三種激素的來源」，先分清哪些細胞在甲狀腺、哪些在副甲狀腺。",
+          "hint": "降鈣素來自甲狀腺還是副甲狀腺？先排除副甲狀腺的細胞。",
+          "feedbackCorrect": "濾泡旁細胞（C 細胞）分泌降鈣素；濾泡細胞製造三碘甲狀腺素（T3）、甲狀腺素（T4），主細胞合成副甲狀腺素（PTH）。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "thyroid-parathyroid-level-2-4",
-          "quizFigure": {
-            "img": "figures/thyroid-parathyroid-03.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         }
       ],
       "items": "甲狀腺兩側葉在喉下方、氣管兩側，峽部在氣管前方；副甲狀腺通常四顆在側葉後面。濾泡細胞做三碘甲狀腺素（T3）、甲狀腺素（T4），濾泡旁細胞（C 細胞）做降鈣素，副甲狀腺主細胞做副甲狀腺素（PTH）。"

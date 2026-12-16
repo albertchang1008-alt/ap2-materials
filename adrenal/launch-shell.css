@@ -257,13 +257,14 @@ dialog.modal-sheet.assessment-zoom {
 #app-view:has([data-assessment-figure]) .diagram-region.node-figure {
   padding: 2px;
 }
-#app-view:has([data-assessment-figure]) .assessment-image-layers {
-  width: min(100%, 280px);
-  max-height: 210px;
+/* K5：案例圖層與 img 共用 300×225 圖面（與關卡作答圖同寬），疊針不偏移 */
+#app-view:not(:has(#btn-start-quiz)):has([data-assessment-figure]) .assessment-image-layers {
+  width: min(100%, 300px);
+  max-height: 225px;
 }
 #app-view:has([data-assessment-figure]) .assessment-image-layers > img,
 #app-view:has([data-assessment-figure]) [data-assessment-figure] {
-  max-height: 210px;
+  max-height: 225px;
 }
 #app-view:has([data-assessment-figure]) .options-list {
   display: grid;

@@ -388,37 +388,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號的細胞分泌升糖素？",
+          "prompt": "胰島中，分泌升糖素的是哪一種細胞？",
           "options": [
             {
               "id": "o0",
-              "text": "1"
+              "text": "α細胞"
             },
             {
               "id": "o1",
-              "text": "2"
+              "text": "β細胞"
             },
             {
               "id": "o2",
-              "text": "3"
+              "text": "δ細胞"
             },
             {
               "id": "o3",
-              "text": "4"
+              "text": "F細胞"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "α細胞（1）分泌升糖素，β細胞（2）分泌胰島素，δ細胞（3）分泌體制素。",
+          "feedbackWrong": "請回看「α細胞與β細胞」，比較兩種細胞的產物。",
           "hint": "升糖素和胰島素來自不同細胞。",
-          "feedbackCorrect": "α細胞（1）分泌升糖素，β細胞（2）分泌胰島素，δ細胞（3）分泌體制素。",
+          "feedbackCorrect": "α細胞分泌升糖素，β細胞分泌胰島素，δ細胞分泌體制素。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "pancreatic-islets-level-2-2",
-          "quizFigure": {
-            "img": "figures/pancreatic-islets-01.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         }
       ]
     },
@@ -1037,37 +1033,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號是接收光訊息、再往松果腺傳的視交叉上核？",
+          "prompt": "調節晝夜節律時，光訊息經視網膜後，下一站先傳到哪裡？",
           "options": [
             {
               "id": "o0",
-              "text": "3"
+              "text": "視交叉上核"
             },
             {
               "id": "o1",
-              "text": "6"
+              "text": "室旁核"
             },
             {
               "id": "o2",
-              "text": "5"
+              "text": "上頸神經節"
             },
             {
               "id": "o3",
-              "text": "1"
+              "text": "松果腺"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "光訊息經視網膜（4）到視交叉上核（3），再經室旁核（6）與上頸神經節（5）到松果腺（1）。",
-          "hint": "它的名字和視交叉有關。",
-          "feedbackCorrect": "光訊息經視網膜（4）到視交叉上核（3），再經室旁核（6）與上頸神經節（5）到松果腺（1）。",
+          "feedbackWrong": "請回看「光照抑制的路徑」，依順序找視網膜之後的第一站。",
+          "hint": "回看光照調節晝夜節律的路徑，依傳遞順序找出視網膜的下一站。",
+          "feedbackCorrect": "光訊息經視網膜到視交叉上核，再經室旁核、交感纖維與上頸神經節到松果腺，抑制褪黑素分泌。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "pancreatic-islets-level-5-2",
-          "quizFigure": {
-            "img": "figures/pancreatic-islets-05-quiz.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         }
       ]
     },
@@ -1605,37 +1597,33 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "研究者在胰島中找到一種能同時抑制胰島素與升糖素分泌的細胞。它是圖中哪一個編號？",
+        "prompt": "研究者在胰島中找到一種能同時抑制胰島素與升糖素分泌的細胞。它最可能是哪一種細胞？",
         "options": [
           {
             "id": "o0",
-            "text": "3"
+            "text": "δ細胞"
           },
           {
             "id": "o1",
-            "text": "1"
+            "text": "α細胞"
           },
           {
             "id": "o2",
-            "text": "2"
+            "text": "β細胞"
           },
           {
             "id": "o3",
-            "text": "4"
+            "text": "F細胞"
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "δ細胞（3）分泌體制素，可抑制胰島素與升糖素。",
+        "feedbackWrong": "請回看「δ細胞與F細胞」，想想哪一種激素能同時抑制胰島素與升糖素。",
         "hint": "",
-        "feedbackCorrect": "δ細胞（3）分泌體制素，可抑制胰島素與升糖素。",
+        "feedbackCorrect": "δ細胞分泌體制素，可同時抑制胰島素與升糖素。",
         "bankEligible": false,
         "quizImgState": null,
         "id": "pancreatic-islets-case-q01",
-        "quizFigure": {
-          "img": "figures/pancreatic-islets-01.svg",
-          "ratio": "4 / 3",
-          "legendMode": "none"
-        },
+        "quizNoFigure": true,
         "revisitLevel": "L2",
         "timeLimit": 60
       },

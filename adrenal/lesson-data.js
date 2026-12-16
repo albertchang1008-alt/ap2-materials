@@ -630,8 +630,8 @@ window.MaterialShellContent = {
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "束狀帶（4）在皮質中間且最寬，分泌糖皮素；絲球帶（3）分泌礦皮素，網狀帶（5）分泌性激素。",
-          "hint": "找皮質中間、最寬的那一帶。",
+          "feedbackWrong": "請回看「三帶的產物」，對照三帶由外至內的順序。",
+          "hint": "回想三帶由外到內的順序，糖皮素來自哪一帶？",
           "feedbackCorrect": "束狀帶（4）在皮質中間且最寬，分泌糖皮素；絲球帶（3）分泌礦皮素，網狀帶（5）分泌性激素。",
           "bankEligible": false,
           "quizImgState": null,
@@ -868,37 +868,33 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "圖中哪一個編號是直接刺激嗜鉻細胞的神經纖維？",
+          "prompt": "哪一種神經纖維直接刺激腎上腺髓質的嗜鉻細胞？",
           "options": [
             {
               "id": "o0",
-              "text": "1"
+              "text": "交感節前纖維"
             },
             {
               "id": "o1",
-              "text": "6"
+              "text": "交感節後纖維"
             },
             {
               "id": "o2",
-              "text": "3"
+              "text": "副交感節前纖維"
             },
             {
               "id": "o3",
-              "text": "2"
+              "text": "副交感節後纖維"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "直接連到嗜鉻細胞的是交感節前纖維（1）；交感節後神經元（6）是與嗜鉻細胞同源的對照。",
-          "hint": "這條纖維不經過節後神經元。",
-          "feedbackCorrect": "直接連到嗜鉻細胞的是交感節前纖維（1）；交感節後神經元（6）是與嗜鉻細胞同源的對照。",
+          "feedbackWrong": "請回看「節前纖維直接刺激」，再比較嗜鉻細胞和交感節後神經元的位置。",
+          "hint": "想想嗜鉻細胞在這條傳導路徑中，相當於哪一類神經元。",
+          "feedbackCorrect": "交感節前纖維直接刺激嗜鉻細胞，使它們將腎上腺素和正腎上腺素釋放到血液中。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "adrenal-level-4-2",
-          "quizFigure": {
-            "img": "figures/adrenal-03b-quiz.svg",
-            "ratio": "4 / 3",
-            "legendMode": "none"
-          }
+          "quizNoFigure": true
         },
         {
           "template": "choice",
@@ -1625,7 +1621,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "病理報告指出病人皮質「中間且最寬」的一帶增生。這一帶是圖中哪一個編號？",
+        "prompt": "病人糖皮素分泌過多，病理報告指出是腎上腺皮質的某一帶增生。這一帶是圖中哪一個編號？",
         "options": [
           {
             "id": "o0",
@@ -1645,9 +1641,9 @@ window.MaterialShellContent = {
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "皮質中間且最寬的是束狀帶（4），分泌糖皮素。",
+        "feedbackWrong": "糖皮素由束狀帶分泌；請回看皮質三帶由外至內的位置。",
         "hint": "",
-        "feedbackCorrect": "皮質中間且最寬的是束狀帶（4），分泌糖皮素。",
+        "feedbackCorrect": "糖皮素由束狀帶（4）分泌，束狀帶在皮質中間且最寬。",
         "bankEligible": false,
         "quizImgState": null,
         "id": "adrenal-case-q01",
