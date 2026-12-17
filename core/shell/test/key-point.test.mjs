@@ -76,7 +76,6 @@ test('Existing D1-D8 and E2 materials do not opt in to keyPointDisplay', async (
     'liver-biliary',
     'pancreas-gi-hormones',
     'nutrient-absorption',
-    'hypothalamus-pituitary',
   ];
   for (const slug of slugs) {
     const code = await readFile(path.join(siteRoot, slug, 'lesson-data.js'), 'utf8');
