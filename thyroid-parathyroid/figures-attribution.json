@@ -1,0 +1,37 @@
+{
+  "figures/thyroid-parathyroid-01.svg": {
+    "source": "OpenStax College, 1811 The Thyroid Gland（panel a 前面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+    "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
+  },
+  "figures/thyroid-parathyroid-02.svg": {
+    "source": "OpenStax College, 1811 The Thyroid Gland（panel b 後面觀）, https://commons.wikimedia.org/wiki/File:1811_The_Thyroid_Gland.jpg",
+    "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+    "modified": "已修改：取單一分格、移除英文標示（保留原引線）、加中文編號層與互動"
+  },
+  "figures/thyroid-parathyroid-03.svg": {
+    "source": "左：Berkshire Community College Bioscience Image Library, Parafollicular Cells at the Periphery Human Thyroid Gland, https://commons.wikimedia.org/wiki/File:Parafollicular_Cells_at_the_Periphery_Human_Thyroid_Gland_(%33%32%35%34%36%37%33%34%32%31%37).jpg ；右：Berkshire Community College Bioscience Image Library, Chief and Oxyphilic Cells in Preadolescent Parathyroid Gland, https://commons.wikimedia.org/wiki/File:Cheif_and_Oxyphilic_Cells_in_Preadolescent_Parathyroid_Gland_(%34%37%34%38%33%39%36%39%39%38%32).jpg",
+    "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": "已修改：裁切雙側無標示 H&E 組織切片並排、加分圖標題與中文編號層互動。"
+  },
+  "figures/thyroid-parathyroid-04.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/thyroid-parathyroid-05.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/thyroid-parathyroid-06.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/thyroid-parathyroid-07.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  }
+}

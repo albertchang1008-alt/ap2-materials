@@ -92,7 +92,7 @@
     "title": "激素總論：分類、接受器與回饋",
     "nodeTotal": 18,
     "questionTotal": 29,
-    "materialVersion": "hormone-basics-ag1",
+    "materialVersion": "hormone-basics-ag2",
     "figures": [
       "教案包教學用"
     ]
@@ -102,7 +102,39 @@
     "title": "下視丘與腦下垂體",
     "nodeTotal": 18,
     "questionTotal": 29,
-    "materialVersion": "hypothalamus-pituitary-ag1",
+    "materialVersion": "hypothalamus-pituitary-ag2",
+    "figures": [
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "thyroid-parathyroid",
+    "title": "甲狀腺與副甲狀腺",
+    "nodeTotal": 21,
+    "questionTotal": 33,
+    "materialVersion": "thyroid-parathyroid-ag1",
+    "figures": [
+      "CC BY 3.0（候選原圖未匯入；待教師裁定）",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "adrenal",
+    "title": "腎上腺",
+    "nodeTotal": 20,
+    "questionTotal": 33,
+    "materialVersion": "adrenal-ag1",
+    "figures": [
+      "CC BY 3.0（候選原圖未匯入；待教師裁定）",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "pancreatic-islets",
+    "title": "胰島與血糖調節",
+    "nodeTotal": 20,
+    "questionTotal": 34,
+    "materialVersion": "pancreatic-islets-ag1",
     "figures": [
       "教案包教學用"
     ]

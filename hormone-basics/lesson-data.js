@@ -2,7 +2,7 @@ window.MaterialShellContent = {
   "title": "激素總論：分類、接受器與回饋",
   "slug": "hormone-basics",
   "activityId": "endo-hormone-basics-v1",
-  "materialVersion": "hormone-basics-ag1",
+  "materialVersion": "hormone-basics-ag2",
   "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
@@ -104,7 +104,7 @@ window.MaterialShellContent = {
           "btnText": "血液傳訊",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "內分泌腺把激素送進血液，靠血流帶往全身。只有帶專一接受器（能認出並接住那種激素）的細胞才收得到訊息，這就是標的細胞。",
+          "caption": "內分泌腺把激素送進血液帶往全身，只有帶專一接受器的標的細胞才收得到訊息。心臟、腎臟、胃腸及脂肪組織也有內分泌功能：心房分泌心房排鈉肽，腎臟分泌紅血球生成素及腎素，胃腺分泌胃泌素，脂肪組織分泌瘦體素。",
           "highlightNums": [
             "1",
             "2",

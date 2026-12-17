@@ -2,7 +2,7 @@ window.MaterialShellContent = {
   "title": "下視丘與腦下垂體",
   "slug": "hypothalamus-pituitary",
   "activityId": "endo-hypothalamus-pituitary-v1",
-  "materialVersion": "hypothalamus-pituitary-ag1",
+  "materialVersion": "hypothalamus-pituitary-ag2",
   "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
@@ -303,7 +303,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o3",
-              "text": "前葉次級微血管叢"
+              "text": "垂體莖"
             }
           ],
           "answer": "o0",
@@ -320,8 +320,8 @@ window.MaterialShellContent = {
     {
       "id": "L2",
       "title": "前葉與後葉的兩條路",
-      "summary": "下視丘調節因子經門脈到前葉；ADH與催產素沿神經纖維送後葉。",
-      "items": "下視丘調節因子經門脈到前葉；ADH與催產素沿神經纖維送後葉。",
+      "summary": "下視丘調節因子經門脈到前葉；抗利尿激素（ADH）與催產素沿神經纖維送後葉。",
+      "items": "下視丘調節因子經門脈到前葉；抗利尿激素（ADH）與催產素沿神經纖維送後葉。",
       "states": [
         {
           "id": "p1",
@@ -427,7 +427,7 @@ window.MaterialShellContent = {
           "btnText": "分工與標的",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體分前葉、中間部與後葉。前葉分泌生長激素（GH）、泌乳激素（PRL）、甲狀腺刺激素（TSH）、促腎上腺皮質素（ACTH，作用對象包含腎上腺皮質）、濾泡刺激素（FSH）及黃體生成素（LH）。後葉只儲存與放出下視丘做好的激素。",
+          "caption": "腦下垂體分前葉（腺性）、中間部與後葉（含神經成分）。前葉分泌生長激素、泌乳激素、甲狀腺刺激素、促腎上腺皮質素（作用於腎上腺皮質）、濾泡刺激素與黃體生成素。中間部的黑色素細胞刺激素受下視丘的釋放與抑制因子調節。後葉釋放下視丘合成的激素。",
           "highlightNums": [
             "4",
             "6"
@@ -487,11 +487,11 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "前葉自行製造的外分泌導管"
+              "text": "視交叉的神經纖維"
             },
             {
               "id": "o3",
-              "text": "後葉到腸道的導管"
+              "text": "鞍隔"
             }
           ],
           "answer": "o0",
@@ -506,7 +506,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "ADH與催產素的合成及釋放部位配對何者正確？",
+          "prompt": "抗利尿激素（ADH）與催產素的合成及釋放部位配對何者正確？",
           "options": [
             {
               "id": "o0",
@@ -539,8 +539,8 @@ window.MaterialShellContent = {
     {
       "id": "L3",
       "title": "前葉細胞的染色分工",
-      "summary": "前葉的染色分類可連到激素來源；GH與PRL配嗜酸性細胞。",
-      "items": "前葉的染色分類可連到激素來源；GH與PRL配嗜酸性細胞。",
+      "summary": "前葉的染色分類可連到激素來源；生長激素（GH）與泌乳激素（PRL）配嗜酸性細胞。",
+      "items": "前葉的染色分類可連到激素來源；生長激素（GH）與泌乳激素（PRL）配嗜酸性細胞。",
       "states": [
         {
           "id": "p1",
@@ -566,12 +566,12 @@ window.MaterialShellContent = {
             {
               "num": "3",
               "name": "嗜酸性細胞",
-              "func": "GH與PRL"
+              "func": "生長激素（GH）與泌乳激素（PRL）"
             },
             {
               "num": "4",
               "name": "嗜鹼性細胞",
-              "func": "TSH、FSH、LH等"
+              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
             }
           ],
           "legendMode": "none",
@@ -585,7 +585,7 @@ window.MaterialShellContent = {
           "btnText": "嗜酸與嗜鹼",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "容易染上酸性染料的「嗜酸性細胞」，負責分泌生長激素（GH）與泌乳激素（PRL）。染上鹼性染料的「嗜鹼性細胞」，則分泌 TSH、FSH、LH 與 ACTH。",
+          "caption": "容易染上酸性染料的「嗜酸性細胞」分泌生長激素（GH）與泌乳激素（PRL）。染上鹼性染料的「嗜鹼性細胞」分泌甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）與促腎上腺皮質素（ACTH）。",
           "highlightNums": [
             "3",
             "4"
@@ -604,12 +604,12 @@ window.MaterialShellContent = {
             {
               "num": "3",
               "name": "嗜酸性細胞",
-              "func": "GH與PRL"
+              "func": "生長激素（GH）與泌乳激素（PRL）"
             },
             {
               "num": "4",
               "name": "嗜鹼性細胞",
-              "func": "TSH、FSH、LH等"
+              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
             }
           ],
           "legendMode": "none",
@@ -620,10 +620,10 @@ window.MaterialShellContent = {
         },
         {
           "id": "p3",
-          "btnText": "ACTH的列法",
+          "btnText": "促腎上腺皮質素的列法",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡比較特別。它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不是只歸在單一類。",
+          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡比較特別：它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不屬於嗜酸性細胞。",
           "highlightNums": [
             "1",
             "4"
@@ -642,12 +642,12 @@ window.MaterialShellContent = {
             {
               "num": "3",
               "name": "嗜酸性細胞",
-              "func": "GH與PRL"
+              "func": "生長激素（GH）與泌乳激素（PRL）"
             },
             {
               "num": "4",
               "name": "嗜鹼性細胞",
-              "func": "TSH、FSH、LH等"
+              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
             }
           ],
           "legendMode": "none",
@@ -661,7 +661,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "GH與PRL與哪一類細胞相配？",
+          "prompt": "生長激素（GH）與泌乳激素（PRL）與哪一類細胞相配？",
           "options": [
             {
               "id": "o0",
@@ -696,25 +696,25 @@ window.MaterialShellContent = {
           "options": [
             {
               "id": "o0",
-              "text": "TSH、FSH、LH與ACTH"
+              "text": "甲狀腺刺激素、濾泡刺激素、黃體生成素與促腎上腺皮質素"
             },
             {
               "id": "o1",
-              "text": "ADH與催產素"
+              "text": "生長激素、泌乳激素、抗利尿激素與催產素"
             },
             {
               "id": "o2",
-              "text": "只有GH與PRL"
+              "text": "生長激素、泌乳激素、甲狀腺刺激素與濾泡刺激素"
             },
             {
               "id": "o3",
-              "text": "僅有下視丘的調節因子"
+              "text": "抗利尿激素、催產素、黃體生成素與促腎上腺皮質素"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "嗜鹼性細胞可分泌TSH、FSH、LH與ACTH；ACTH在染色分類中也列於難染細胞。",
+          "feedbackWrong": "嗜鹼性細胞可分泌甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）與促腎上腺皮質素（ACTH）；ACTH在染色分類中也列於難染細胞。",
           "hint": "先區分前葉細胞與後葉釋放。",
-          "feedbackCorrect": "嗜鹼性細胞可分泌TSH、FSH、LH與ACTH；ACTH在染色分類中也列於難染細胞。",
+          "feedbackCorrect": "嗜鹼性細胞可分泌甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）與促腎上腺皮質素（ACTH）；ACTH在染色分類中也列於難染細胞。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hypothalamus-pituitary-level-3-2",
@@ -724,16 +724,16 @@ window.MaterialShellContent = {
     },
     {
       "id": "L4",
-      "title": "GH的正常作用與調節",
-      "summary": "GH促生長，促蛋白同化與脂肪異化，並受促進與抑制因子調節。",
-      "items": "GH促生長，促蛋白同化與脂肪異化，並受促進與抑制因子調節。",
+      "title": "生長激素的正常作用與調節",
+      "summary": "生長激素（GH）促生長，促蛋白同化與脂肪異化，並受促進與抑制因子調節。",
+      "items": "生長激素（GH）促生長，促蛋白同化與脂肪異化，並受促進與抑制因子調節。",
       "states": [
         {
           "id": "p1",
           "btnText": "生長作用",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "生長激素（GH）由前葉分泌，能促進骨骼和骨骼肌生長，其中一部分要靠肝臟等器官分泌的生長介質素（IGF）接手幫忙。圖中右下白框是肝臟，釋出紫色點 IGF；藍實線是 GH 直接作用，紫虛線是 IGF 間接路徑。",
+          "caption": "生長激素（GH）由前葉的促生長細胞分泌，促進骨骼和骨骼肌生長，部分作用要靠肝臟等器官分泌的生長介質素（IGF）接手。圖中右下白框是肝臟，釋出紫色點 IGF；藍實線是 GH 直接作用，紫虛線是 IGF 間接路徑。",
           "highlightNums": [
             "1",
             "2",
@@ -743,7 +743,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "前葉促生長細胞",
-              "func": "分泌GH"
+              "func": "分泌生長激素（GH）"
             },
             {
               "num": "2",
@@ -752,12 +752,12 @@ window.MaterialShellContent = {
             },
             {
               "num": "3",
-              "name": "IGF",
+              "name": "生長介質素（IGF）",
               "func": "部分作用的中介"
             },
             {
               "num": "4",
-              "name": "GHRF與GHIF",
+              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
               "func": "促進與抑制分泌"
             }
           ],
@@ -772,7 +772,7 @@ window.MaterialShellContent = {
           "btnText": "代謝方向",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "GH 對不同營養物的方向不一樣：它會促進製造蛋白質、加速分解脂肪（脂肪異化）來供能，同時減少細胞吸收血糖，因此帶有抗胰島素作用。",
+          "caption": "生長激素（GH）對不同營養物的方向不一樣：促進製造蛋白質、加速分解脂肪（脂肪異化），並減少細胞膜上胰島素接受器的數目、降低細胞攝糖，因此有抗胰島素作用。",
           "highlightNums": [
             "1",
             "2"
@@ -781,7 +781,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "前葉促生長細胞",
-              "func": "分泌GH"
+              "func": "分泌生長激素（GH）"
             },
             {
               "num": "2",
@@ -790,12 +790,12 @@ window.MaterialShellContent = {
             },
             {
               "num": "3",
-              "name": "IGF",
+              "name": "生長介質素（IGF）",
               "func": "部分作用的中介"
             },
             {
               "num": "4",
-              "name": "GHRF與GHIF",
+              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
               "func": "促進與抑制分泌"
             }
           ],
@@ -810,7 +810,7 @@ window.MaterialShellContent = {
           "btnText": "分泌調節",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘用兩種訊號管生長激素（GH）：GHRF 叫腦下垂體多放一點，GHIF（又叫體制素）叫它少放一點。肚子餓血糖低、有壓力、睡得很熟的時候，GH 會分泌得比較多。圖上綠色箭頭是「促進」，紅色箭頭是「抑制」。",
+          "caption": "生長激素釋放因子（GHRF）促進生長激素（GH）分泌，生長激素釋放抑制因子（GHIF，即體制素）則抑制。低血糖、運動、禁食、壓力與熟睡會刺激GH分泌；皮質醇與生長介質素則抑制，後者屬負回饋。圖上綠色箭頭是促進，紅色是抑制。",
           "highlightNums": [
             "1",
             "4"
@@ -819,7 +819,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "前葉促生長細胞",
-              "func": "分泌GH"
+              "func": "分泌生長激素（GH）"
             },
             {
               "num": "2",
@@ -828,12 +828,12 @@ window.MaterialShellContent = {
             },
             {
               "num": "3",
-              "name": "IGF",
+              "name": "生長介質素（IGF）",
               "func": "部分作用的中介"
             },
             {
               "num": "4",
-              "name": "GHRF與GHIF",
+              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
               "func": "促進與抑制分泌"
             }
           ],
@@ -848,7 +848,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "GH對蛋白質與脂肪的作用配對何者正確？",
+          "prompt": "生長激素（GH）對蛋白質與脂肪的作用配對何者正確？",
           "options": [
             {
               "id": "o0",
@@ -879,29 +879,29 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "哪一個因子會抑制GH分泌？",
+          "prompt": "下列哪一項會抑制生長激素（GH）分泌？",
           "options": [
             {
               "id": "o0",
-              "text": "GHIF"
+              "text": "皮質醇"
             },
             {
               "id": "o1",
-              "text": "GHRF"
+              "text": "低血糖"
             },
             {
               "id": "o2",
-              "text": "低血糖條件"
+              "text": "運動"
             },
             {
               "id": "o3",
-              "text": "熟睡條件"
+              "text": "熟睡"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "GHRF促進，GHIF抑制；低血糖、壓力與熟睡可刺激。",
-          "hint": "比較兩個調節因子的方向。",
-          "feedbackCorrect": "GHRF促進，GHIF抑制；低血糖、壓力與熟睡可刺激。",
+          "feedbackWrong": "皮質醇與生長介質素抑制生長激素（GH）分泌；低血糖、運動、禁食、壓力與熟睡則刺激分泌。",
+          "hint": "找出方向和其他三項相反的一項。",
+          "feedbackCorrect": "皮質醇與生長介質素抑制生長激素（GH）分泌；低血糖、運動、禁食、壓力與熟睡則刺激分泌。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hypothalamus-pituitary-level-4-2",
@@ -912,15 +912,15 @@ window.MaterialShellContent = {
     {
       "id": "L5",
       "title": "製乳、射乳與後葉作用",
-      "summary": "PRL促乳汁製造，催產素參與射乳；ADH的詳細保水機制另接體液教材。",
-      "items": "PRL促乳汁製造，催產素參與射乳；ADH的詳細保水機制另接體液教材。",
+      "summary": "泌乳激素（PRL）促乳汁製造，催產素參與射乳；抗利尿激素（ADH）的詳細保水機制另接體液教材。",
+      "items": "泌乳激素（PRL）促乳汁製造，催產素參與射乳；抗利尿激素（ADH）的詳細保水機制另接體液教材。",
       "states": [
         {
           "id": "p1",
           "btnText": "製乳與抑制",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "前葉分泌的泌乳激素（PRL）負責讓乳腺做出乳汁。平時下視丘會放出多巴胺（扮演 PIF，泌乳激素抑制因子）踩住煞車；嬰兒吸吮時煞車一鬆，PRL 就會放出更多。",
+          "caption": "前葉分泌的泌乳激素（PRL）負責讓乳腺做出乳汁。平時下視丘放出泌乳激素抑制因子（PIF，就是多巴胺）踩住煞車；嬰兒吸吮時煞車一鬆，PRL 就會放出更多。",
           "highlightNums": [
             "1",
             "2"
@@ -928,13 +928,13 @@ window.MaterialShellContent = {
           "legends": [
             {
               "num": "1",
-              "name": "PRL",
+              "name": "泌乳激素（PRL）",
               "func": "前葉分泌、促製乳"
             },
             {
               "num": "2",
-              "name": "PIF／多巴胺",
-              "func": "平時抑制PRL"
+              "name": "泌乳激素抑制因子（PIF）／多巴胺",
+              "func": "平時抑制泌乳激素（PRL）"
             },
             {
               "num": "3",
@@ -943,7 +943,7 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "ADH",
+              "name": "抗利尿激素（ADH）",
               "func": "後葉釋放；保水另見體液教材"
             }
           ],
@@ -966,13 +966,13 @@ window.MaterialShellContent = {
           "legends": [
             {
               "num": "1",
-              "name": "PRL",
+              "name": "泌乳激素（PRL）",
               "func": "前葉分泌、促製乳"
             },
             {
               "num": "2",
-              "name": "PIF／多巴胺",
-              "func": "平時抑制PRL"
+              "name": "泌乳激素抑制因子（PIF）／多巴胺",
+              "func": "平時抑制泌乳激素（PRL）"
             },
             {
               "num": "3",
@@ -981,7 +981,7 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "ADH",
+              "name": "抗利尿激素（ADH）",
               "func": "後葉釋放；保水另見體液教材"
             }
           ],
@@ -993,23 +993,23 @@ window.MaterialShellContent = {
         },
         {
           "id": "p3",
-          "btnText": "ADH接到體液教材",
+          "btnText": "抗利尿激素接到體液教材",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "失血時，抗利尿激素（ADH）能讓小動脈收縮。它也會讓腎臟集尿管對水的通透性變大（更容易把水留住），詳細的保水機制在「腎小管再吸收、分泌與排泄」單元。",
+          "caption": "失血時抗利尿激素（ADH）能讓小動脈收縮，也讓腎臟集尿管對水的通透性變大、把水留住。ADH分泌不足會造成尿崩症：多尿、口渴、喝水過多。保水機制請接到體液教材複習。",
           "highlightNums": [
             "4"
           ],
           "legends": [
             {
               "num": "1",
-              "name": "PRL",
+              "name": "泌乳激素（PRL）",
               "func": "前葉分泌、促製乳"
             },
             {
               "num": "2",
-              "name": "PIF／多巴胺",
-              "func": "平時抑制PRL"
+              "name": "泌乳激素抑制因子（PIF）／多巴胺",
+              "func": "平時抑制泌乳激素（PRL）"
             },
             {
               "num": "3",
@@ -1018,7 +1018,7 @@ window.MaterialShellContent = {
             },
             {
               "num": "4",
-              "name": "ADH",
+              "name": "抗利尿激素（ADH）",
               "func": "後葉釋放；保水另見體液教材"
             }
           ],
@@ -1033,7 +1033,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "平時對PRL分泌具有主要抑制作用的PIF是何者？",
+          "prompt": "平時對泌乳激素（PRL）分泌具有主要抑制作用的泌乳激素抑制因子（PIF）是何者？",
           "options": [
             {
               "id": "o0",
@@ -1041,15 +1041,15 @@ window.MaterialShellContent = {
             },
             {
               "id": "o1",
-              "text": "GH"
+              "text": "生長激素（GH）"
             },
             {
               "id": "o2",
-              "text": "ACTH"
+              "text": "促腎上腺皮質素（ACTH）"
             },
             {
               "id": "o3",
-              "text": "ADH"
+              "text": "抗利尿激素（ADH）"
             }
           ],
           "answer": "o0",
@@ -1068,25 +1068,25 @@ window.MaterialShellContent = {
           "options": [
             {
               "id": "o0",
-              "text": "PRL製乳，催產素參與射乳"
+              "text": "泌乳激素（PRL）製乳，催產素參與射乳"
             },
             {
               "id": "o1",
-              "text": "催產素製乳，PRL只負責射乳"
+              "text": "催產素製乳，泌乳激素（PRL）只負責射乳"
             },
             {
               "id": "o2",
-              "text": "兩者都由前葉製造並沿胰管輸送"
+              "text": "兩者都由前葉製造"
             },
             {
               "id": "o3",
-              "text": "ADH製乳，ACTH射乳"
+              "text": "抗利尿激素（ADH）製乳，促腎上腺皮質素（ACTH）射乳"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "PRL促製乳，催產素參與射乳。",
+          "feedbackWrong": "泌乳激素（PRL）促製乳，催產素參與射乳。",
           "hint": "先把製造與排出的動作分開。",
-          "feedbackCorrect": "PRL促製乳，催產素參與射乳。",
+          "feedbackCorrect": "泌乳激素（PRL）促製乳，催產素參與射乳。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hypothalamus-pituitary-level-5-2",
@@ -1096,9 +1096,9 @@ window.MaterialShellContent = {
     },
     {
       "id": "L6",
-      "title": "第六關：GH分泌過多的對照",
-      "summary": "依成長階段區分兒童GH過多的巨人症與成人GH過多的肢端肥大症。",
-      "items": "依成長階段區分兒童GH過多的巨人症與成人GH過多的肢端肥大症。",
+      "title": "第六關：生長激素分泌過多的對照",
+      "summary": "依成長階段區分兒童生長激素（GH）過多的巨人症與成人GH過多的肢端肥大症。",
+      "items": "依成長階段區分兒童生長激素（GH）過多的巨人症與成人GH過多的肢端肥大症。",
       "states": [
         {
           "id": "p1",
@@ -1113,7 +1113,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "正常生長作用",
-              "func": "GH促骨骼與骨骼肌生長"
+              "func": "生長激素（GH）促骨骼與骨骼肌生長"
             },
             {
               "num": "2",
@@ -1145,7 +1145,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "正常生長作用",
-              "func": "GH促骨骼與骨骼肌生長"
+              "func": "生長激素（GH）促骨骼與骨骼肌生長"
             },
             {
               "num": "2",
@@ -1169,7 +1169,7 @@ window.MaterialShellContent = {
           "btnText": "成人期過多",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果 GH 太多，手、腳、臉頰和顎部的骨頭會變厚，這叫做「肢端肥大症」。",
+          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果生長激素（GH）太多，手、腳、臉頰和顎部的骨頭會變厚，這叫做「肢端肥大症」。",
           "highlightNums": [
             "3"
           ],
@@ -1177,7 +1177,7 @@ window.MaterialShellContent = {
             {
               "num": "1",
               "name": "正常生長作用",
-              "func": "GH促骨骼與骨骼肌生長"
+              "func": "生長激素（GH）促骨骼與骨骼肌生長"
             },
             {
               "num": "2",
@@ -1201,7 +1201,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "兒童GH過多可出現何者？",
+          "prompt": "兒童生長激素（GH）過多可出現何者？",
           "options": [
             {
               "id": "o0",
@@ -1213,11 +1213,11 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "只改變PRL來源"
+              "text": "只改變泌乳激素（PRL）來源"
             },
             {
               "id": "o3",
-              "text": "使後葉改成GH的合成處"
+              "text": "使後葉改成生長激素（GH）的合成處"
             }
           ],
           "answer": "o0",
@@ -1232,7 +1232,7 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "成人GH過多可出現何者？",
+          "prompt": "成人生長激素（GH）過多可出現何者？",
           "options": [
             {
               "id": "o0",
@@ -1244,7 +1244,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "使GH改由後葉合成"
+              "text": "使生長激素（GH）改由後葉合成"
             },
             {
               "id": "o3",
@@ -1310,15 +1310,15 @@ window.MaterialShellContent = {
           },
           {
             "id": "o1",
-            "text": "胰管"
+            "text": "視交叉"
           },
           {
             "id": "o2",
-            "text": "總膽管"
+            "text": "蝶鞍"
           },
           {
             "id": "o3",
-            "text": "腸繫膜"
+            "text": "鞍隔"
           }
         ],
         "answer": "o0",
@@ -1341,15 +1341,15 @@ window.MaterialShellContent = {
           },
           {
             "id": "o1",
-            "text": "肝門靜脈循環"
+            "text": "下視丘到後葉的軸突"
           },
           {
             "id": "o2",
-            "text": "乳糜管"
+            "text": "視交叉"
           },
           {
             "id": "o3",
-            "text": "外分泌導管"
+            "text": "蝶鞍"
           }
         ],
         "answer": "o0",
@@ -1368,11 +1368,11 @@ window.MaterialShellContent = {
         "options": [
           {
             "id": "o0",
-            "text": "PRL"
+            "text": "泌乳激素（PRL）"
           },
           {
             "id": "o1",
-            "text": "ADH"
+            "text": "抗利尿激素（ADH）"
           },
           {
             "id": "o2",
@@ -1380,13 +1380,13 @@ window.MaterialShellContent = {
           },
           {
             "id": "o3",
-            "text": "ACTH"
+            "text": "促腎上腺皮質素（ACTH）"
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "PRL由前葉分泌，促乳汁製造。",
+        "feedbackWrong": "泌乳激素（PRL）由前葉分泌，促乳汁製造。",
         "hint": "",
-        "feedbackCorrect": "PRL由前葉分泌，促乳汁製造。",
+        "feedbackCorrect": "泌乳激素（PRL）由前葉分泌，促乳汁製造。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hypothalamus-pituitary-ending-3",
@@ -1398,12 +1398,12 @@ window.MaterialShellContent = {
   "truefalse": [
     {
       "id": "hypothalamus-pituitary-tf-1",
-      "statement": "腦下垂體後葉自行合成ADH與催產素。",
+      "statement": "腦下垂體後葉自行合成抗利尿激素（ADH）與催產素。",
       "answer": false,
       "feedback": "ADH與催產素由下視丘合成，後葉儲存與釋放。",
       "template": "choice",
       "mode": "single",
-      "prompt": "腦下垂體後葉自行合成ADH與催產素。",
+      "prompt": "腦下垂體後葉自行合成抗利尿激素（ADH）與催產素。",
       "feedbackWrong": "ADH與催產素由下視丘合成，後葉儲存與釋放。",
       "feedbackCorrect": "ADH與催產素由下視丘合成，後葉儲存與釋放。",
       "options": [
@@ -1420,11 +1420,11 @@ window.MaterialShellContent = {
     },
     {
       "id": "hypothalamus-pituitary-tf-2",
-      "statement": "前葉嗜酸性細胞可分泌GH與PRL。",
+      "statement": "前葉嗜酸性細胞可分泌生長激素（GH）與泌乳激素（PRL）。",
       "answer": true,
       "template": "choice",
       "mode": "single",
-      "prompt": "前葉嗜酸性細胞可分泌GH與PRL。",
+      "prompt": "前葉嗜酸性細胞可分泌生長激素（GH）與泌乳激素（PRL）。",
       "feedbackWrong": "腦下垂體前葉嗜酸性細胞可分泌GH與PRL。",
       "feedbackCorrect": "腦下垂體前葉嗜酸性細胞可分泌GH與PRL。",
       "options": [
@@ -1441,12 +1441,12 @@ window.MaterialShellContent = {
     },
     {
       "id": "hypothalamus-pituitary-tf-3",
-      "statement": "有生長作用就表示GH對蛋白質與脂肪都促同化。",
+      "statement": "有生長作用就表示生長激素（GH）對蛋白質與脂肪都促同化。",
       "answer": false,
       "feedback": "GH促蛋白同化而促脂肪異化，方向不同。",
       "template": "choice",
       "mode": "single",
-      "prompt": "有生長作用就表示GH對蛋白質與脂肪都促同化。",
+      "prompt": "有生長作用就表示生長激素（GH）對蛋白質與脂肪都促同化。",
       "feedbackWrong": "GH促蛋白同化而促脂肪異化，方向不同。",
       "feedbackCorrect": "GH促蛋白同化而促脂肪異化，方向不同。",
       "options": [
@@ -1480,11 +1480,11 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "前葉次級微血管叢外就是腸道"
+            "text": "視交叉的前方"
           },
           {
             "id": "o3",
-            "text": "肝門內"
+            "text": "垂體莖的上方"
           }
         ],
         "answer": "o0",
@@ -1501,7 +1501,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "ADH從下視丘送到後葉，主要沿哪一條路？",
+        "prompt": "抗利尿激素（ADH）從下視丘送到後葉，主要沿哪一條路？",
         "options": [
           {
             "id": "o0",
@@ -1513,11 +1513,11 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "胰管"
+            "text": "視交叉"
           },
           {
             "id": "o3",
-            "text": "膽囊管"
+            "text": "鞍隔"
           }
         ],
         "answer": "o0",
@@ -1567,19 +1567,19 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "GH的部分生長作用經由哪一個中介達成？",
+        "prompt": "生長激素（GH）的部分生長作用經由哪一個中介達成？",
         "options": [
           {
             "id": "o0",
-            "text": "生長介質素IGF"
+            "text": "生長介質素（IGF）"
           },
           {
             "id": "o1",
-            "text": "PIF只作生長中介"
+            "text": "泌乳激素抑制因子（PIF）只作生長中介"
           },
           {
             "id": "o2",
-            "text": "ADH只作生長中介"
+            "text": "抗利尿激素（ADH）只作生長中介"
           },
           {
             "id": "o3",
@@ -1587,9 +1587,9 @@ window.MaterialShellContent = {
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "GH部分作用經肝等器官的IGF達成。",
+        "feedbackWrong": "GH部分作用經肝等器官的生長介質素（IGF）達成。",
         "hint": "",
-        "feedbackCorrect": "GH部分作用經肝等器官的IGF達成。",
+        "feedbackCorrect": "GH部分作用經肝等器官的生長介質素（IGF）達成。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hypothalamus-pituitary-foundation-q04",
@@ -1600,7 +1600,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "吸吮時，哪個調節變化可促PRL釋放？",
+        "prompt": "吸吮時，哪個調節變化可促泌乳激素（PRL）釋放？",
         "options": [
           {
             "id": "o0",
@@ -1608,15 +1608,15 @@ window.MaterialShellContent = {
           },
           {
             "id": "o1",
-            "text": "PIF抑制一律增加"
+            "text": "泌乳激素抑制因子（PIF）抑制一律增加"
           },
           {
             "id": "o2",
-            "text": "前葉變成外分泌腺"
+            "text": "前葉改由神經纖維釋放泌乳激素（PRL）"
           },
           {
             "id": "o3",
-            "text": "後葉開始合成PRL"
+            "text": "後葉開始合成泌乳激素（PRL）"
           }
         ],
         "answer": "o0",
@@ -1637,11 +1637,11 @@ window.MaterialShellContent = {
         "options": [
           {
             "id": "o0",
-            "text": "ACTH"
+            "text": "促腎上腺皮質素（ACTH）"
           },
           {
             "id": "o1",
-            "text": "ADH"
+            "text": "抗利尿激素（ADH）"
           },
           {
             "id": "o2",
@@ -1653,9 +1653,9 @@ window.MaterialShellContent = {
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "前葉分泌ACTH；ADH與催產素由下視丘合成，後葉釋放；多巴胺是抑制PRL的下視丘調節因子。",
+        "feedbackWrong": "前葉分泌促腎上腺皮質素（ACTH）；抗利尿激素（ADH）與催產素由下視丘合成，後葉釋放；多巴胺是抑制泌乳激素（PRL）的下視丘調節因子。",
         "hint": "",
-        "feedbackCorrect": "前葉分泌ACTH；ADH與催產素由下視丘合成，後葉釋放；多巴胺是抑制PRL的下視丘調節因子。",
+        "feedbackCorrect": "前葉分泌促腎上腺皮質素（ACTH）；抗利尿激素（ADH）與催產素由下視丘合成，後葉釋放；多巴胺是抑制泌乳激素（PRL）的下視丘調節因子。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hypothalamus-pituitary-foundation-q06",
@@ -1717,11 +1717,11 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "胰臟外分泌導管"
+            "text": "視交叉"
           },
           {
             "id": "o3",
-            "text": "膽汁回流支線"
+            "text": "鞍隔"
           }
         ],
         "answer": "o0",
@@ -1738,7 +1738,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "有人把GH的生長作用解釋成「蛋白質與脂肪都儲存」。應如何修正？",
+        "prompt": "有人把生長激素（GH）的生長作用解釋成「蛋白質與脂肪都儲存」。應如何修正？",
         "options": [
           {
             "id": "o0",
@@ -1750,11 +1750,11 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "只要GH增加就等於胰島素作用"
+            "text": "只要生長激素（GH）增加就等於胰島素作用"
           },
           {
             "id": "o3",
-            "text": "GH只能改變乳汁製造"
+            "text": "生長激素（GH）只能改變乳汁製造"
           }
         ],
         "answer": "o0",
@@ -1775,25 +1775,25 @@ window.MaterialShellContent = {
         "options": [
           {
             "id": "o0",
-            "text": "前葉PRL促製乳，催產素參與射乳"
+            "text": "前葉泌乳激素（PRL）促製乳，催產素參與射乳"
           },
           {
             "id": "o1",
-            "text": "後葉PRL促製乳，ACTH射乳"
+            "text": "後葉泌乳激素（PRL）促製乳，促腎上腺皮質素（ACTH）射乳"
           },
           {
             "id": "o2",
-            "text": "下視丘只合成PRL，前葉只儲存ADH"
+            "text": "下視丘只合成泌乳激素（PRL），前葉只儲存抗利尿激素（ADH）"
           },
           {
             "id": "o3",
-            "text": "GH直接取代兩種激素的全部作用"
+            "text": "生長激素（GH）直接取代兩種激素的全部作用"
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "PRL與催產素的製乳／射乳分工不同。",
+        "feedbackWrong": "泌乳激素（PRL）與催產素的製乳／射乳分工不同。",
         "hint": "",
-        "feedbackCorrect": "PRL與催產素的製乳／射乳分工不同。",
+        "feedbackCorrect": "泌乳激素（PRL）與催產素的製乳／射乳分工不同。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hypothalamus-pituitary-case-q04",
@@ -1804,7 +1804,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "辨認某前葉細胞時，同時找到GH與PRL的分泌線索，最符合哪一類？",
+        "prompt": "辨認某前葉細胞時，同時找到生長激素（GH）與泌乳激素（PRL）的分泌線索，最符合哪一類？",
         "options": [
           {
             "id": "o0",

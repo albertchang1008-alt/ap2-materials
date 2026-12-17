@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <marker id="arr-pos" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-neg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <style>
+      .mech-box { transition: opacity 0.18s ease; }
+      .mech-box rect.card { stroke-width: 3; }
+      svg[data-has-hl="1"] .mech-box:not(.is-hl) { opacity: 0.30; }
+      svg[data-has-hl="1"] .mech-box.is-hl rect.card { stroke: #0369a1; stroke-width: 6; }
+    </style>
+  </defs>
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g class="mech-box">
+    <rect class="card" x="14" y="210" width="92" height="170" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+  <path d="M 108 248 L 130 248 L 130 101 L 154 101" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box">
+    <rect class="card" x="158" y="34" width="166" height="134" rx="16" fill="#ffffff" stroke="#64748b" stroke-dasharray="8 5"/>
+  </g>
+  <path d="M 326 101 L 348 101" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box" data-box="6">
+    <rect class="card" x="352" y="34" width="236" height="134" rx="16" fill="#ffffff" stroke="#64748b" stroke-dasharray="8 5"/>
+  </g>
+  <path d="M 590 101 L 610 101" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box">
+    <rect class="card" x="614" y="34" width="172" height="134" rx="16" fill="#ffffff" stroke="#64748b" stroke-dasharray="8 5"/>
+  </g>
+  <path d="M 108 326 L 130 326 L 130 378 L 154 378" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box" data-box="1">
+    <rect class="card" x="158" y="304" width="180" height="148" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+  <path d="M 340 378 L 362 378" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box" data-box="2">
+    <rect class="card" x="366" y="304" width="180" height="148" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+  <path d="M 548 348 L 576 276" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <path d="M 548 408 L 576 420" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box" data-box="4">
+    <rect class="card" x="580" y="194" width="190" height="152" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+  <g class="mech-box" data-box="5">
+    <rect class="card" x="580" y="362" width="190" height="96" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+  <path d="M 772 270 L 788 270 L 788 532 L 774 532" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <path d="M 675 460 L 675 476" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <g class="mech-box" data-box="3">
+    <rect class="card" x="580" y="480" width="190" height="102" rx="16" fill="#ffffff" stroke="#64748b"/>
+  </g>
+</svg>

@@ -1,6 +1,11 @@
 /* Shared post-midterm shell. Content must be supplied separately. */
 (() => {
   'use strict';
+  // 說明框符號上色加粗：↑ 綠（促進／增加），↓ ⊣ 紅（抑制／減少），與圖上箭頭同色。
+  const fmtSym = (s) => String(s == null ? '' : s)
+    .replace(/↑/g, '<b class="sym sym-up" style="color:#15803d;font-weight:800">↑</b>')
+    .replace(/↓/g, '<b class="sym sym-down" style="color:#b91c1c;font-weight:800">↓</b>')
+    .replace(/⊣/g, '<b class="sym sym-inh" style="color:#b91c1c;font-weight:800">⊣</b>');
 /* Shared adapter installed by shell.js; this file is not shipped as a separate dependency. */
 function installFigureLevels(App) {
   let active = null;
@@ -214,7 +219,33 @@ function installRequiredFigures(App) {
   };
 }
 
+  // Use the live header, figure and action heights, including after a font change.
+  function positionGuide(view, target) {
+    const header = document.getElementById('app-header').getBoundingClientRect().bottom;
+    const bar = view.querySelector('#btn-start-quiz')?.parentElement;
+    if (!bar) return;
+    const figure = view.querySelector('.diagram-region');
+    const point = view.querySelector('.key-point-box');
+    if (!figure || !point) return;
+    const room = innerHeight - header - bar.offsetHeight;
+    // Only numbered artwork can reflow. Its overlay keeps a fixed screen font.
+    const highlights = view.querySelectorAll('.legend-row.highlight');
+    if (highlights.length) {
+      const list = highlights[0].parentElement;
+      const rows = highlights[highlights.length - 1].getBoundingClientRect().bottom -
+        list.getBoundingClientRect().top;
+      // Reserve padding, borders, gaps and the sticky shadow outside the artwork.
+      const height = Math.max(150, room - point.offsetHeight - rows - 48);
+      figure.style.setProperty('--guide-art-width', Math.floor(height * 4 / 3) + 'px');
+    }
+    if (!target) return;
+    const y = target === point ? header + 5 :
+      header + figure.offsetHeight + Math.max(10, (room - figure.offsetHeight - target.offsetHeight) / 2);
+    window.scrollBy({top: target.getBoundingClientRect().top - y, behavior: 'instant'});
+  }
+
   function mount(DATA) {
+    const guided = document.documentElement.hasAttribute('data-guided-figures');
     if (window.App) throw new Error('MaterialShell supports one mount per document');
     document.body.insertAdjacentHTML('afterbegin', "\n  <div class=\"app-shell\" id=\"app\">\n    <!-- Header -->\n    <header class=\"header-bar\" id=\"app-header\">\n      <div class=\"header-top\">\n        <span class=\"header-label\" id=\"hdr-stage\">載入中</span>\n        <span class=\"header-step\" id=\"hdr-step\"></span>\n      </div>\n      <div class=\"progress-track\">\n        <div class=\"progress-fill\" id=\"hdr-progress\"></div>\n      </div>\n      <div class=\"timer-wrap\" id=\"timer-box\" style=\"display: none;\">\n        <div class=\"timer-track\">\n          <div class=\"timer-fill\" id=\"timer-fill\"></div>\n        </div>\n        <div class=\"timer-text\" id=\"timer-text\">剩下 0 秒</div>\n      </div>\n    </header>\n\n    <!-- Main View Area -->\n    <main class=\"main-content\" id=\"app-view\">\n      <!-- Dynamic views will render here -->\n    </main>\n\n    <!-- Legend Sample Dialog -->\n    <dialog class=\"modal-sheet\" id=\"legend-dialog\">\n      <div class=\"modal-body\">\n        <h3 class=\"title-stem\" id=\"legend-dlg-title\">放大圖例</h3>\n        <p class=\"text-sm text-muted\" id=\"legend-dlg-hint\">請查看全部圖例，再按「圖例看完了」。</p>\n        <div class=\"modal-samples-list\" id=\"legend-dlg-list\"></div>\n        <button class=\"btn btn-primary btn-block\" type=\"button\" id=\"btn-legend-confirm\">圖例看完了</button>\n      </div>\n    </dialog>\n\n    <!-- Fail / Message Dialog -->\n    <dialog class=\"modal-sheet\" id=\"msg-dialog\">\n      <div class=\"modal-body\">\n        <h3 class=\"title-stem\" id=\"msg-dlg-title\">提示</h3>\n        <p class=\"text-body\" id=\"msg-dlg-content\"></p>\n        <button class=\"btn btn-primary btn-block\" type=\"button\" id=\"btn-msg-confirm\">確定</button>\n      </div>\n    </dialog>\n  </div>");
 
@@ -479,6 +510,45 @@ function installRequiredFigures(App) {
         this.setPhase('TEACH');
       },
 
+      isRevisitRetry() {
+        return this.data.quizRetryMode === 'revisit';
+      },
+
+      wrongFeedbackText(item) {
+        if (!this.isRevisitRetry()) return item?.feedbackWrong || this.ui.retry;
+        return item?.hint
+          ? `${this.ui.hintLabel || '提示：'} ${item.hint}`
+          : '答錯了，請回到本關複習圖示與重點，再從本關第 1 題重新作答。';
+      },
+
+      restartQuizLevelForRevisit() {
+        if (this.state.retryTimer) {
+          clearInterval(this.state.retryTimer);
+          this.state.retryTimer = null;
+        }
+        this.state.retryDwellSec = 0;
+        this.state.quizAnswerLocked = false;
+        this.state.selectedOptId = null;
+        this.state.selectedTfVal = null;
+        this.state.selectedEndOptId = null;
+        this.state.quizSubStateIdx = 0;
+        this.state.matchAnswers = {};
+        this.state.matchLockedRows = new Set();
+        this.state.multiSelections = new Set();
+        this.state.orderPicks = [];
+        this.state.currentOptions = [];
+        this.state.feedback = null;
+
+        const idx = this.state.levelIdx;
+        const lvl = this.data.levels[idx];
+        if (this.state.globalSeenTeach && lvl && Array.isArray(lvl.states)) {
+          lvl.states.forEach((_, sIdx) => {
+            this.state.globalSeenTeach.delete(`${idx}_${sIdx}`);
+          });
+        }
+        this.startLevel(idx);
+      },
+
       isTeachSeen(levelIdx, stateIdx) {
         const key = `${levelIdx}_${stateIdx}`;
         return !!(this.state.globalSeenTeach && this.state.globalSeenTeach.has(key));
@@ -720,13 +790,14 @@ function installRequiredFigures(App) {
           locked: !allStatesSeen,
           hint: `還有 ${remainingStates} 張圖沒看`,
           onLockedTap: () => {
-            this.showToast(`還有 ${remainingStates} 張圖沒看`);
+            if (!guided) this.showToast(`還有 ${remainingStates} 張圖沒看`);
             if (firstUnseenIdx >= 0) {
               this.state.guideTargetStateIdx = firstUnseenIdx;
               this.render();
               const targetEl = document.querySelector(`[data-state-idx="${firstUnseenIdx}"]`);
               if (targetEl) {
-                targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                if (guided) positionGuide(view, targetEl);
+                else targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                 this.triggerGateWiggle(targetEl);
               }
             }
@@ -909,7 +980,7 @@ function installRequiredFigures(App) {
             noFigureHtml = `
               <div class="caption-box" style="margin-top: 16px;">
                 ${parts.map((p, idx) => `
-                  <p class="text-body" style="font-size: calc(18px * var(--font-scale, 1)); line-height: 1.6; white-space: pre-line; margin: 0; ${idx > 0 ? 'margin-top: 12px;' : ''}">${p}</p>
+                  <p class="text-body" style="font-size: calc(18px * var(--font-scale, 1)); line-height: 1.6; white-space: pre-line; margin: 0; ${idx > 0 ? 'margin-top: 12px;' : ''}">${fmtSym(p)}</p>
                 `).join('')}
               </div>
             `;
@@ -921,15 +992,30 @@ function installRequiredFigures(App) {
           <div class="gate-notice" id="gate-target-notice">👉 先按黃框的「${targetStateForNotice.btnText}」，才能開始作答。</div>
         ` : '';
 
+        const mechanism = guided && currentState.img && !legendsList.length;
+        const guideText = mechanism
+          ? '沿箭頭看流程，藍框是本步重點。綠箭頭表示促進或增加，紅虛線表示抑制或減少；說明框中 ↑ 增加、↓ 減少、⊣ 抑制。按圖下按鈕切換重點。'
+          : (level.teachGuide || this.ui.teachGuide);
+        const keyPointMode = currentState.keyPointDisplay !== undefined
+          ? currentState.keyPointDisplay
+          : (level.keyPointDisplay !== undefined ? level.keyPointDisplay : this.data.keyPointDisplay);
+        const keyPointText = (keyPointMode === 'top' || keyPointMode === true) && currentState.keyPoint
+          ? String(currentState.keyPoint).trim()
+          : '';
+        const keyPointHtml = keyPointText ? `
+            <div class="key-point-box" role="note">
+              <p class="key-point-text">${keyPointText}</p>
+            </div>` : '';
+
         view.innerHTML = `
           <div>
             <h2 class="title-lg">${level.title}</h2>
             <p class="text-sm text-muted" style="margin-top: 4px;">
-              ${level.noFigure ? this.ui.textGuide : (level.teachGuide || this.ui.teachGuide)}
+              ${level.noFigure ? this.ui.textGuide : guideText}
             </p>
           </div>
 
-          ${noFigureHtml}
+          ${noFigureHtml}${keyPointHtml}
 
           ${!level.noFigure && currentState.img ? `
             <div class="diagram-region node-figure">
@@ -954,7 +1040,7 @@ function installRequiredFigures(App) {
 
           ${currentState.caption ? `
             <div class="caption-box">
-              <p class="text-body">${currentState.caption}</p>
+              <p class="text-body">${fmtSym(currentState.caption)}</p>
             </div>
           ` : ''}
 
@@ -971,6 +1057,8 @@ function installRequiredFigures(App) {
           </div>
         `;
 
+        if (guided) positionGuide(view);
+
         // Bind events
         view.querySelectorAll('[data-state-idx]').forEach(btn => {
           btn.onclick = () => {
@@ -979,9 +1067,8 @@ function installRequiredFigures(App) {
               legendGate.check();
               return;
             }
-            if (this.state.guideTargetStateIdx === idx) {
-              this.state.guideTargetStateIdx = null;
-            }
+            const wasTarget = this.state.guideTargetStateIdx === idx;
+            if (wasTarget || guided) this.state.guideTargetStateIdx = null;
             if (this.state.stateIdx !== idx) {
               this.state.stateIdx = idx;
               this.state.isZoomed = false;
@@ -993,7 +1080,10 @@ function installRequiredFigures(App) {
                 this.startTeachReading(idx, states[idx].caption || '');
               }
               this.render();
+            } else if (guided && wasTarget) {
+              this.render();
             }
+            if (guided) positionGuide(view, view.querySelector('.key-point-box'));
           };
         });
 
@@ -1251,7 +1341,7 @@ function installRequiredFigures(App) {
             <div class="state-tray">${subBtns}</div>
             ${curSub.caption ? `
               <div class="caption-box">
-                <p class="text-body" style="white-space: pre-line;">${curSub.caption}</p>
+                <p class="text-body" style="white-space: pre-line;">${fmtSym(curSub.caption)}</p>
               </div>
             ` : ''}
             ${subStates.length > 1 && !allSubStatesSeen ? `
@@ -1367,12 +1457,13 @@ function installRequiredFigures(App) {
         } else if (q.mode === 'multi') {
           // Multi choice
           const needed = q.selectCount || 2;
+          const revealAnswer = !this.isRevisitRetry() || (this.state.feedback && this.state.feedback.type === 'correct');
           const optionsHtml = (q.options || []).map(opt => {
             const isSel = this.state.multiSelections.has(opt.id);
             let stateCls = isSel ? 'selected' : '';
             if (this.state.quizAnswerLocked) {
-              if (Array.isArray(q.answer) && q.answer.includes(opt.id)) stateCls = 'correct';
-              else if (isSel) stateCls = 'wrong';
+              if (revealAnswer && Array.isArray(q.answer) && q.answer.includes(opt.id)) stateCls = 'correct';
+              else if (isSel && (!revealAnswer || !(Array.isArray(q.answer) && q.answer.includes(opt.id)))) stateCls = 'wrong';
             }
             return `
               <button class="btn btn-option ${stateCls}" type="button" data-opt-id="${opt.id}" ${this.state.quizAnswerLocked ? 'disabled' : ''}>
@@ -1397,10 +1488,11 @@ function installRequiredFigures(App) {
             this.state.currentOptions.qid = q.id;
           }
 
+          const revealAnswer = !this.isRevisitRetry() || (this.state.feedback && this.state.feedback.type === 'correct');
           const optionsHtml = this.state.currentOptions.map(opt => {
             let stateCls = '';
             if (this.state.quizAnswerLocked) {
-              if (opt.id === q.answer) stateCls = 'correct';
+              if (revealAnswer && opt.id === q.answer) stateCls = 'correct';
               else if (opt.id === this.state.selectedOptId) stateCls = 'wrong';
             } else if (this.state.selectedOptId === opt.id) {
               stateCls = 'selected';
@@ -1458,6 +1550,8 @@ function installRequiredFigures(App) {
             ${this.state.quizAnswerLocked ? `
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-q">${this.ui.next}</button>
+              ` : this.isRevisitRetry() ? `
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry">回到本關複習（從第 1 題重考）</button>
               ` : `
                 <div class="actions-row">
                   ${q.hint ? `<button class="btn" type="button" id="btn-hint">${this.ui.hint}</button>` : ''}
@@ -1542,13 +1636,17 @@ function installRequiredFigures(App) {
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !this.isRevisitRetry()) {
           this.startRetryCountdown('btn-retry', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (this.isRevisitRetry()) {
+              this.restartQuizLevelForRevisit();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
@@ -1599,7 +1697,9 @@ function installRequiredFigures(App) {
           }
           this.state.feedback = { type: 'correct', text: correctText };
         } else {
-          const wrongText = (q.byOption && q.byOption[selectedOptId]) || q.feedbackWrong || this.ui.retry;
+          const wrongText = this.isRevisitRetry()
+            ? this.wrongFeedbackText(q)
+            : ((q.byOption && q.byOption[selectedOptId]) || q.feedbackWrong || this.ui.retry);
           this.state.feedback = { type: 'wrong', text: wrongText };
         }
         this.render();
@@ -1616,7 +1716,7 @@ function installRequiredFigures(App) {
         if (isCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: q.feedbackWrong || this.ui.retry };
+          this.state.feedback = { type: 'wrong', text: this.wrongFeedbackText(q) };
         }
         this.render();
       },
@@ -1632,7 +1732,7 @@ function installRequiredFigures(App) {
         if (isCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: q.feedbackWrong || this.ui.retry };
+          this.state.feedback = { type: 'wrong', text: this.wrongFeedbackText(q) };
         }
         this.render();
       },
@@ -1645,7 +1745,7 @@ function installRequiredFigures(App) {
           const expected = q.answer[it.id];
           const actual = this.state.matchAnswers[it.id];
           if (expected === actual) {
-            this.state.matchLockedRows.add(it.id);
+            if (!this.isRevisitRetry()) this.state.matchLockedRows.add(it.id);
           } else {
             allCorrect = false;
             if (q.byItem && q.byItem[it.id]) wrongFeedback = q.byItem[it.id];
@@ -1658,7 +1758,7 @@ function installRequiredFigures(App) {
         if (allCorrect) {
           this.state.feedback = { type: 'correct', text: q.feedbackCorrect || this.ui.correct };
         } else {
-          this.state.feedback = { type: 'wrong', text: wrongFeedback };
+          this.state.feedback = { type: 'wrong', text: this.isRevisitRetry() ? this.wrongFeedbackText(q) : wrongFeedback };
         }
         this.render();
       },
@@ -1755,10 +1855,21 @@ function installRequiredFigures(App) {
           return;
         }
 
-        const optionsHtml = (step.options || []).map(opt => {
+        const revisit = this.isRevisitRetry();
+        let endingOpts = step.options || [];
+        if (revisit) {
+          const key = `ending_${this.state.endingStepIdx}`;
+          if (!this.state.currentOptions || this.state.currentOptions.qid !== key) {
+            this.state.currentOptions = [...endingOpts].sort(() => Math.random() - 0.5);
+            this.state.currentOptions.qid = key;
+          }
+          endingOpts = this.state.currentOptions;
+        }
+        const revealEnd = !revisit || (this.state.feedback && this.state.feedback.type === 'correct');
+        const optionsHtml = endingOpts.map(opt => {
           let cls = '';
           if (this.state.quizAnswerLocked) {
-            if (opt.id === step.answer) cls = 'correct';
+            if (revealEnd && opt.id === step.answer) cls = 'correct';
             else if (opt.id === this.state.selectedEndOptId) cls = 'wrong';
           } else if (this.state.selectedEndOptId === opt.id) {
             cls = 'selected';
@@ -1795,7 +1906,7 @@ function installRequiredFigures(App) {
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-ending">${this.ui.next}</button>
               ` : `
-                <button class="btn btn-primary btn-block" type="button" id="btn-retry-ending">${this.ui.retry}</button>
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry-ending">${revisit ? '回到第 1 題重答' : this.ui.retry}</button>
               `}
             ` : ''}
           </div>
@@ -1819,19 +1930,30 @@ function installRequiredFigures(App) {
             window.CourseLearning.answer(step.id, ok);
             this.state.feedback = {
               type: ok ? 'correct' : 'wrong',
-              text: ok ? (step.feedbackCorrect || this.ui.correct) : (step.feedbackWrong || this.ui.retry)
+              text: ok ? (step.feedbackCorrect || this.ui.correct) : (revisit ? '答錯了，請回到本階段第 1 題重新作答。' : (step.feedbackWrong || this.ui.retry))
             };
             this.render();
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !revisit) {
           this.startRetryCountdown('btn-retry-ending', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry-ending');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (revisit) {
+              if (this.state.retryTimer) clearInterval(this.state.retryTimer);
+              this.state.retryDwellSec = 0;
+              this.state.endingStepIdx = 0;
+              this.state.quizAnswerLocked = false;
+              this.state.selectedEndOptId = null;
+              this.state.currentOptions = [];
+              this.state.feedback = null;
+              this.render();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
@@ -1856,6 +1978,7 @@ function installRequiredFigures(App) {
             this.state.endingStepIdx++;
             this.state.quizAnswerLocked = false;
             this.state.selectedEndOptId = null;
+            this.state.currentOptions = [];
             this.state.feedback = null;
             this.render();
           };
@@ -1891,11 +2014,13 @@ function installRequiredFigures(App) {
         let trueCls = isTrueSelected ? 'selected' : '';
         let falseCls = isFalseSelected ? 'selected' : '';
 
+        const revisit = this.isRevisitRetry();
+        const revealTf = !revisit || (this.state.feedback && this.state.feedback.type === 'correct');
         if (this.state.quizAnswerLocked) {
-          if (tf.answer === true) trueCls = 'correct';
+          if (revealTf && tf.answer === true) trueCls = 'correct';
           else if (isTrueSelected) trueCls = 'wrong';
 
-          if (tf.answer === false) falseCls = 'correct';
+          if (revealTf && tf.answer === false) falseCls = 'correct';
           else if (isFalseSelected) falseCls = 'wrong';
         }
 
@@ -1931,7 +2056,7 @@ function installRequiredFigures(App) {
               ${this.state.feedback && this.state.feedback.type === 'correct' ? `
                 <button class="btn btn-primary btn-block" type="button" id="btn-next-tf">${this.ui.next}</button>
               ` : `
-                <button class="btn btn-primary btn-block" type="button" id="btn-retry-tf">${this.ui.retry}</button>
+                <button class="btn btn-primary btn-block" type="button" id="btn-retry-tf">${revisit ? '回到第 1 題重答' : this.ui.retry}</button>
               `}
             ` : ''}
           </div>
@@ -1955,19 +2080,29 @@ function installRequiredFigures(App) {
             window.CourseLearning.answer(tf.id, ok);
             this.state.feedback = {
               type: ok ? 'correct' : 'wrong',
-              text: ok ? (tf.feedbackCorrect || this.ui.correct) : (tf.feedbackWrong || this.ui.retry)
+              text: ok ? (tf.feedbackCorrect || this.ui.correct) : (revisit ? '答錯了，請回到是非題第 1 題重新作答。' : (tf.feedbackWrong || this.ui.retry))
             };
             this.render();
           };
         }
 
-        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong') {
+        if (this.state.quizAnswerLocked && this.state.feedback && this.state.feedback.type === 'wrong' && !revisit) {
           this.startRetryCountdown('btn-retry-tf', this.state.feedback.text);
         }
 
         const retryBtn = document.getElementById('btn-retry-tf');
         if (retryBtn) {
           retryBtn.onclick = () => {
+            if (revisit) {
+              if (this.state.retryTimer) clearInterval(this.state.retryTimer);
+              this.state.retryDwellSec = 0;
+              this.state.tfIdx = 0;
+              this.state.quizAnswerLocked = false;
+              this.state.selectedTfVal = null;
+              this.state.feedback = null;
+              this.render();
+              return;
+            }
             const retryGate = gate({
               locked: retryBtn.getAttribute('aria-disabled') === 'true',
               hint: () => `再 ${this.state.retryDwellSec || 1} 秒就能按`,
@@ -2187,6 +2322,12 @@ function installRequiredFigures(App) {
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) { App.clearActiveReading(); App.render(); }
     });
+    if (guided) {
+      const view = document.getElementById('app-view');
+      const fit = () => positionGuide(view);
+      window.addEventListener('resize', fit);
+      new ResizeObserver(fit).observe(document.getElementById('app-header'));
+    }
     App.init();
     return App;
   }
