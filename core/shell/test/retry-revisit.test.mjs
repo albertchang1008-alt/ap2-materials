@@ -123,7 +123,7 @@ function makeLesson(extra = {}) {
   };
 }
 
-test('Existing D1-D8 and E1-E2 materials do not opt in to quizRetryMode', async () => {
+test('Existing D1-D8 and E2 materials do not opt in to quizRetryMode', async () => {
   const slugs = [
     'gi-wall-overview',
     'oral-cavity',
@@ -133,7 +133,6 @@ test('Existing D1-D8 and E1-E2 materials do not opt in to quizRetryMode', async 
     'liver-biliary',
     'pancreas-gi-hormones',
     'nutrient-absorption',
-    'hormone-basics',
     'hypothalamus-pituitary',
   ];
   for (const slug of slugs) {
