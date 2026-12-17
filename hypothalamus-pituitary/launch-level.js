@@ -38,72 +38,72 @@
       "id": "pin-1",
       "num": 1,
       "tip": [
-        520,
-        150
+        450,
+        185
       ],
       "center": [
-        635,
-        115
+        670,
+        155
       ]
     },
     {
       "id": "pin-2",
       "num": 2,
       "tip": [
-        413,
-        290
+        427,
+        298
       ],
       "center": [
-        585,
-        255
+        670,
+        265
       ]
     },
     {
       "id": "pin-3",
       "num": 3,
       "tip": [
-        360,
-        430
+        362,
+        402
       ],
       "center": [
-        210,
-        430
+        145,
+        405
       ]
     },
     {
       "id": "pin-4",
       "num": 4,
       "tip": [
-        480,
-        430
+        452,
+        405
       ],
       "center": [
-        595,
-        395
+        670,
+        385
       ]
     },
     {
       "id": "pin-5",
       "num": 5,
       "tip": [
-        200,
-        262
+        340,
+        268
       ],
       "center": [
-        115,
-        175
+        145,
+        250
       ]
     },
     {
       "id": "pin-6",
       "num": 6,
       "tip": [
-        560,
-        440
+        485,
+        478
       ],
       "center": [
-        680,
-        495
+        665,
+        505
       ]
     }
   ]
@@ -422,9 +422,9 @@ addEventListener('load', () => {
   'use strict';
   const FIGURE_ATTRIBUTIONS = {
   "figures/hypothalamus-pituitary-01.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "source": "參照重繪：Henry Gray, Anatomy of the Human Body (1918), Fig. 1180 https://commons.wikimedia.org/wiki/File:Gray1180.png；Fig. 715 https://commons.wikimedia.org/wiki/File:Gray715.png；OpenStax / Connexions, Anatomy and Physiology (1e), 1806 The Hypothalamus-Pituitary Complex https://commons.wikimedia.org/wiki/File:1806_The_Hypothalamus-Pituitary_Complex.jpg",
+    "license": "Public Domain（Gray 1918 原版畫）；CC BY 3.0（OpenStax 1e 參考圖） https://creativecommons.org/licenses/by/3.0/",
+    "modified": "參照上述圖源重繪無字彩色正中矢狀切面特寫插畫（Antigravity Hydrogen / Nano Banana 影像生成並局部重繪右側腦幹前緣，1152×864 JPEG 品質 90 嵌入 SVG）；編號與引線由外殼動態疊加。"
   },
   "figures/hypothalamus-pituitary-02.svg": {
     "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",

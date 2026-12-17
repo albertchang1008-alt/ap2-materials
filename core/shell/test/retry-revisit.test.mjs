@@ -123,7 +123,7 @@ function makeLesson(extra = {}) {
   };
 }
 
-test('Existing D1-D8 and E2 materials do not opt in to quizRetryMode', async () => {
+test('Existing D1-D8 materials do not opt in to quizRetryMode', async () => {
   const slugs = [
     'gi-wall-overview',
     'oral-cavity',

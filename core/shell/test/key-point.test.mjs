@@ -66,7 +66,7 @@ function makeContent(extra = {}) {
 
 const SVG_DATA = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#f8fafc"/></svg>';
 
-test('Existing D1-D8 and E2 materials do not opt in to keyPointDisplay', async () => {
+test('Existing D1-D8 materials do not opt in to keyPointDisplay', async () => {
   const slugs = [
     'gi-wall-overview',
     'oral-cavity',
