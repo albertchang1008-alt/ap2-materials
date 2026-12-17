@@ -1,32 +1,57 @@
 {
   "figures/hypothalamus-pituitary-01.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
-    "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "source": "參照重繪：Henry Gray, Anatomy of the Human Body (1918), Fig. 1180 https://commons.wikimedia.org/wiki/File:Gray1180.png；Fig. 715 https://commons.wikimedia.org/wiki/File:Gray715.png；OpenStax / Connexions, Anatomy and Physiology (1e), 1806 The Hypothalamus-Pituitary Complex https://commons.wikimedia.org/wiki/File:1806_The_Hypothalamus-Pituitary_Complex.jpg",
+    "license": "Public Domain（Gray 1918 原版畫）；CC BY 3.0（OpenStax 1e 參考圖） https://creativecommons.org/licenses/by/3.0/",
+    "modified": "參照上述圖源重繪無字彩色正中矢狀切面特寫插畫（Antigravity Hydrogen / Nano Banana 影像生成並局部重繪右側腦幹前緣，1152×864 JPEG 品質 90 嵌入 SVG）；編號與引線由外殼動態疊加。"
   },
   "figures/hypothalamus-pituitary-02.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/hypothalamus-pituitary-02b.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/hypothalamus-pituitary-03.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/hypothalamus-pituitary-04.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/hypothalamus-pituitary-04b.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/hypothalamus-pituitary-04c.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/hypothalamus-pituitary-05.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依教師 2026-12-03 校正端點移除圖內固定編號改由外殼疊加，原圖構造未改。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/hypothalamus-pituitary-05b.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
+  },
+  "figures/hypothalamus-pituitary-05c.svg": {
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
+    "license": "教案包教學用",
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   },
   "figures/hypothalamus-pituitary-06.svg": {
-    "source": "Antigravity 內分泌教案包｜原創教學示意圖（教案用途）",
+    "source": "Antigravity 內分泌教案包｜原創純向量教學示意圖（教案用途）",
     "license": "教案包教學用",
-    "modified": "依 2026-11-29 教師裁定加粗方框 stroke-width（2/2.5→3.5/4），並依 2026-12-03 校正端點移除圖內固定編號改由外殼疊加。"
+    "modified": "依教案包改版重繪純向量機制方框與箭頭流程 SVG，名稱與方向直接標示於圖上。"
   }
 }

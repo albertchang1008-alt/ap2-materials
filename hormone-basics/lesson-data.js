@@ -2,7 +2,7 @@ window.MaterialShellContent = {
   "title": "激素總論：分類、接受器與回饋",
   "slug": "hormone-basics",
   "activityId": "endo-hormone-basics-v1",
-  "materialVersion": "hormone-basics-ag2",
+  "materialVersion": "hormone-basics-ag3",
   "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
@@ -101,118 +101,63 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "血液傳訊",
+          "btnText": "激素怎麼送到標的細胞",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "內分泌腺把激素送進血液帶往全身，只有帶專一接受器的標的細胞才收得到訊息。心臟、腎臟、胃腸及脂肪組織也有內分泌功能：心房分泌心房排鈉肽，腎臟分泌紅血球生成素及腎素，胃腺分泌胃泌素，脂肪組織分泌瘦體素。",
+          "caption": "內分泌腺 → 血液 → 全身\n只有帶專一接受器的標的細胞才收得到訊息\n這些器官也有內分泌功能：\n・心房：心房排鈉肽\n・腎臟：紅血球生成素、腎素\n・胃腺：胃泌素\n・脂肪組織：瘦體素",
           "highlightNums": [
             "1",
             "2",
-            "3"
+            "3",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "內分泌腺",
-              "func": "激素釋入血液"
-            },
-            {
-              "num": "2",
-              "name": "血液",
-              "func": "輸送訊息"
-            },
-            {
-              "num": "3",
-              "name": "標的細胞",
-              "func": "具有專一接受器"
-            },
-            {
-              "num": "4",
-              "name": "外分泌導管",
-              "func": "把分泌物送到出口"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L1-p1"
+          "nodeId": "hormone-basics-node-L1-p1",
+          "keyPoint": "內分泌腺→血液→有專一接受器的標的細胞"
         },
         {
           "id": "p2",
-          "btnText": "有管與無管",
+          "btnText": "內分泌與外分泌的差別",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "內分泌腺沒有導管，把激素放進血液送出去，例如升糖素隨血送到肝臟。外分泌腺有導管，像汗腺直接用導管把汗送到皮膚表面。",
+          "caption": "內分泌腺：沒有導管 → 激素進血液（例：升糖素隨血送到肝臟）\n外分泌腺：有導管 → 送到出口（例：汗腺把汗送到皮膚表面）",
           "highlightNums": [
             "1",
-            "4"
+            "2",
+            "4",
+            "6",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "內分泌腺",
-              "func": "激素釋入血液"
-            },
-            {
-              "num": "2",
-              "name": "血液",
-              "func": "輸送訊息"
-            },
-            {
-              "num": "3",
-              "name": "標的細胞",
-              "func": "具有專一接受器"
-            },
-            {
-              "num": "4",
-              "name": "外分泌導管",
-              "func": "把分泌物送到出口"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L1-p2"
+          "nodeId": "hormone-basics-node-L1-p2",
+          "keyPoint": "內分泌：沒有導管，進血液；外分泌：有導管，送到出口"
         },
         {
           "id": "p3",
-          "btnText": "少量也有反應",
+          "btnText": "量少也能起反應",
           "img": "figures/hormone-basics-01.svg",
           "ratio": "4 / 3",
-          "caption": "激素只要一點點量，就能讓細胞起反應。雖然血液會把激素帶到全身，但細胞有沒有對應的接受器、接到後做什麼反應，還是看各細胞自己。",
+          "caption": "激素只要一點點量，就能讓細胞起反應\n血液會把激素帶到全身，但各細胞不同：\n・有沒有對應的接受器\n・接到後做什麼反應",
           "highlightNums": [
             "2",
-            "3"
+            "3",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "內分泌腺",
-              "func": "激素釋入血液"
-            },
-            {
-              "num": "2",
-              "name": "血液",
-              "func": "輸送訊息"
-            },
-            {
-              "num": "3",
-              "name": "標的細胞",
-              "func": "具有專一接受器"
-            },
-            {
-              "num": "4",
-              "name": "外分泌導管",
-              "func": "把分泌物送到出口"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L1-p3"
+          "nodeId": "hormone-basics-node-L1-p3",
+          "keyPoint": "激素量很少就能作用；有沒有反應看細胞的接受器"
         }
       ],
       "questions": [
@@ -231,7 +176,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "僅由細胞內DNA直接運送"
+              "text": "僅由細胞核直接運送"
             },
             {
               "id": "o3",
@@ -262,7 +207,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "是否把所有激素都轉成cAMP"
+              "text": "是否把所有激素都分解掉"
             },
             {
               "id": "o3",
@@ -288,119 +233,64 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "化學分類",
+          "btnText": "化學分類與溶解性",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "激素依化學結構分三類：胺類、胜肽與蛋白質類，以及類固醇類；前列腺素屬二十碳不飽和脂肪酸系列，作局部激素。化學結構跟「溶在水或脂肪裡」是兩種不同分法。圖中藍框是水溶性、黃框是脂溶性，編號 4 是兩者的分界。",
+          "caption": "依化學結構分三類：\n・胺類\n・胜肽與蛋白質類\n・類固醇類\n溶在水或脂肪裡，是另一種分法\n前列腺素：二十碳不飽和脂肪酸系列，作局部激素",
           "highlightNums": [
             "1",
             "2",
-            "3"
+            "3",
+            "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胺類",
-              "func": "含兒茶酚胺與甲狀腺素"
-            },
-            {
-              "num": "2",
-              "name": "胜肽與蛋白質類",
-              "func": "如GH與胰島素"
-            },
-            {
-              "num": "3",
-              "name": "類固醇類",
-              "func": "膽固醇衍生"
-            },
-            {
-              "num": "4",
-              "name": "水溶／脂溶分界",
-              "func": "藍框水溶性、黃框脂溶性"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L2-p1"
+          "nodeId": "hormone-basics-node-L2-p1",
+          "keyPoint": "化學分類看結構，水溶或脂溶是另一種分法"
         },
         {
           "id": "p2",
-          "btnText": "各類的例子",
+          "btnText": "三類激素的例子",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "胺類包含兒茶酚胺和甲狀腺素。生長激素（GH，促進身體生長）和胰島素由胺基酸串成，屬胜肽與蛋白質類。醛固酮與性激素用膽固醇做成，屬類固醇類。",
+          "caption": "胺類：兒茶酚胺、甲狀腺素\n胜肽與蛋白質類：生長激素（GH，促進身體生長）、胰島素，由胺基酸串成\n類固醇類：醛固酮、性激素，用膽固醇做成",
           "highlightNums": [
             "1",
             "2",
-            "3"
+            "3",
+            "5",
+            "6",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胺類",
-              "func": "含兒茶酚胺與甲狀腺素"
-            },
-            {
-              "num": "2",
-              "name": "胜肽與蛋白質類",
-              "func": "如GH與胰島素"
-            },
-            {
-              "num": "3",
-              "name": "類固醇類",
-              "func": "膽固醇衍生"
-            },
-            {
-              "num": "4",
-              "name": "水溶／脂溶分界",
-              "func": "藍框水溶性、黃框脂溶性"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L2-p2"
+          "nodeId": "hormone-basics-node-L2-p2",
+          "keyPoint": "胺類：兒茶酚胺、甲狀腺素；胜肽類：胰島素；類固醇：醛固酮、性激素"
         },
         {
           "id": "p3",
-          "btnText": "甲狀腺素的例子",
+          "btnText": "甲狀腺素：脂溶性的胺類",
           "img": "figures/hormone-basics-02.svg",
           "ratio": "4 / 3",
-          "caption": "同一種化學分類裡，溶解性不一定相同，例如胺類裡既有水溶性的兒茶酚胺，也有脂溶性的甲狀腺素。甲狀腺素雖然溶於脂肪，依結構仍屬胺類，不是類固醇。",
+          "caption": "同樣是胺類，溶解性不一定相同：\n・兒茶酚胺：水溶性\n・甲狀腺素：脂溶性\n甲狀腺素雖然溶於脂肪，依結構仍屬胺類，不是類固醇",
           "highlightNums": [
             "1",
-            "4"
+            "4",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "胺類",
-              "func": "含兒茶酚胺與甲狀腺素"
-            },
-            {
-              "num": "2",
-              "name": "胜肽與蛋白質類",
-              "func": "如GH與胰島素"
-            },
-            {
-              "num": "3",
-              "name": "類固醇類",
-              "func": "膽固醇衍生"
-            },
-            {
-              "num": "4",
-              "name": "水溶／脂溶分界",
-              "func": "藍框水溶性、黃框脂溶性"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L2-p3"
+          "nodeId": "hormone-basics-node-L2-p3",
+          "keyPoint": "甲狀腺素是胺類，但溶於脂肪；不是類固醇"
         }
       ],
       "questions": [
@@ -442,7 +332,7 @@ window.MaterialShellContent = {
           "options": [
             {
               "id": "o0",
-              "text": "GH與胰島素"
+              "text": "生長激素（GH）與胰島素"
             },
             {
               "id": "o1",
@@ -470,155 +360,81 @@ window.MaterialShellContent = {
     },
     {
       "id": "L3",
-      "title": "膜外到膜內：cAMP",
-      "summary": "水溶性激素結合膜接受器，環腺苷酶把ATP轉成cAMP，再調節PKA。",
-      "items": "水溶性激素結合膜接受器，環腺苷酶把ATP轉成cAMP，再調節PKA。",
+      "title": "膜外到膜內：環腺苷酸（cAMP）",
+      "summary": "水溶性激素結合膜接受器，環腺苷酶把腺嘌呤核苷三磷酸（ATP）轉成環腺苷酸（cAMP），再調節蛋白質激酶 A（PKA）。",
+      "items": "水溶性激素結合膜接受器，環腺苷酶把腺嘌呤核苷三磷酸（ATP）轉成環腺苷酸（cAMP），再調節蛋白質激酶 A（PKA）。",
       "states": [
         {
           "id": "p1",
-          "btnText": "膜接受器",
+          "btnText": "水溶性激素與膜接受器",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "水溶性激素進不去細胞膜，只能在細胞外接上膜表面的接受器。接到後，由細胞內另一群分子當「第二傳訊者」，幫它把消息往內傳。",
+          "caption": "水溶性激素進不去細胞膜\n→ 在細胞外接上膜表面的接受器\n→ 細胞內的「第二傳訊者」接手，把消息往內傳",
           "highlightNums": [
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "激素",
-              "func": "第一傳訊者"
-            },
-            {
-              "num": "2",
-              "name": "膜接受器",
-              "func": "接收細胞外訊息"
-            },
-            {
-              "num": "3",
-              "name": "ATP",
-              "func": "形成cAMP的原料"
-            },
-            {
-              "num": "4",
-              "name": "cAMP",
-              "func": "細胞內第二傳訊者"
-            },
-            {
-              "num": "5",
-              "name": "PKA",
-              "func": "受cAMP路徑調節"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L3-p1"
+          "nodeId": "hormone-basics-node-L3-p1",
+          "keyPoint": "水溶性激素進不去細胞，要接上膜接受器傳訊息"
         },
         {
           "id": "p2",
-          "btnText": "cAMP路徑",
+          "btnText": "環腺苷酸（cAMP）路徑",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "膜上的環腺苷酶把 ATP（能量分子）變成 cAMP（環腺苷酸），再去調節 PKA（蛋白質激酶 A）。cAMP 是細胞內的傳訊者，不是腺體分泌的激素。圖中膜上藍色方塊為環腺苷酶，透過綠色膜蛋白傳訊。",
+          "caption": "膜上的環腺苷酶開始作用\n→ 腺嘌呤核苷三磷酸（ATP，能量分子）變成環腺苷酸（cAMP）\n→ 調節蛋白質激酶 A（PKA）\ncAMP 是細胞內的傳訊者，不是腺體分泌的激素。",
           "highlightNums": [
             "3",
             "4",
-            "5"
+            "5",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "激素",
-              "func": "第一傳訊者"
-            },
-            {
-              "num": "2",
-              "name": "膜接受器",
-              "func": "接收細胞外訊息"
-            },
-            {
-              "num": "3",
-              "name": "ATP",
-              "func": "形成cAMP的原料"
-            },
-            {
-              "num": "4",
-              "name": "cAMP",
-              "func": "細胞內第二傳訊者"
-            },
-            {
-              "num": "5",
-              "name": "PKA",
-              "func": "受cAMP路徑調節"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L3-p2"
+          "nodeId": "hormone-basics-node-L3-p2",
+          "keyPoint": "腺嘌呤核苷三磷酸（ATP）→環腺苷酸（cAMP）→蛋白質激酶 A（PKA）"
         },
         {
           "id": "p3",
-          "btnText": "第一與第二",
+          "btnText": "第一與第二傳訊者",
           "img": "figures/hormone-basics-03.svg",
           "ratio": "4 / 3",
-          "caption": "停在膜外的激素是先到場的「第一傳訊者」，細胞內接手的 cAMP 等則是「第二傳訊者」。這套傳訊能改變細胞內的酶、分泌與肌肉活動。",
+          "caption": "第一傳訊者：激素，停在膜外\n第二傳訊者：環腺苷酸（cAMP）等，在細胞內接手\n→ 改變細胞內的酶、分泌與肌肉活動",
           "highlightNums": [
             "1",
             "4",
-            "5"
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "激素",
-              "func": "第一傳訊者"
-            },
-            {
-              "num": "2",
-              "name": "膜接受器",
-              "func": "接收細胞外訊息"
-            },
-            {
-              "num": "3",
-              "name": "ATP",
-              "func": "形成cAMP的原料"
-            },
-            {
-              "num": "4",
-              "name": "cAMP",
-              "func": "細胞內第二傳訊者"
-            },
-            {
-              "num": "5",
-              "name": "PKA",
-              "func": "受cAMP路徑調節"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L3-p3"
+          "nodeId": "hormone-basics-node-L3-p3",
+          "keyPoint": "激素是第一傳訊者；環腺苷酸（cAMP）等是第二傳訊者"
         }
       ],
       "questions": [
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "水溶性激素結合膜接受器後，環腺苷酶將ATP轉成哪種細胞內第二傳訊者？",
+          "prompt": "水溶性激素結合膜接受器後，細胞內接手傳訊的第二傳訊者是哪一項？",
           "options": [
             {
               "id": "o0",
-              "text": "cAMP"
+              "text": "環腺苷酸（cAMP）"
             },
             {
               "id": "o1",
-              "text": "細胞外激素"
+              "text": "停在膜外的激素本身"
             },
             {
               "id": "o2",
@@ -626,7 +442,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o3",
-              "text": "標的細胞本身"
+              "text": "膜上的接受器本身"
             }
           ],
           "answer": "o0",
@@ -641,19 +457,19 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "在cAMP第二傳訊者路徑中，環腺苷酶把哪一項轉成cAMP？",
+          "prompt": "水溶性激素結合膜接受器後，膜上的酶用哪一項當原料，做出細胞內的第二傳訊者？",
           "options": [
             {
               "id": "o0",
-              "text": "ATP"
+              "text": "腺嘌呤核苷三磷酸（ATP）"
             },
             {
               "id": "o1",
-              "text": "DNA"
+              "text": "去氧核糖核酸（DNA）"
             },
             {
               "id": "o2",
-              "text": "mRNA"
+              "text": "傳訊核糖核酸（mRNA）"
             },
             {
               "id": "o3",
@@ -661,9 +477,9 @@ window.MaterialShellContent = {
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "環腺苷酶將ATP轉成cAMP，接著調節PKA。",
-          "hint": "回看cAMP的形成步驟。",
-          "feedbackCorrect": "環腺苷酶將ATP轉成cAMP，接著調節PKA。",
+          "feedbackWrong": "環腺苷酶將ATP轉成環腺苷酸（cAMP），接著調節蛋白質激酶 A（PKA）。",
+          "hint": "回看第二傳訊者的形成步驟。",
+          "feedbackCorrect": "環腺苷酶將ATP轉成環腺苷酸（cAMP），接著調節蛋白質激酶 A（PKA）。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hormone-basics-level-3-2",
@@ -674,141 +490,86 @@ window.MaterialShellContent = {
     {
       "id": "L4",
       "title": "另一條膜傳訊路徑",
-      "summary": "PLC路徑形成IP3與DAG，分別促鈣動員及活化PKC。",
-      "items": "PLC路徑形成IP3與DAG，分別促鈣動員及活化PKC。",
+      "summary": "磷脂酶 C（PLC）路徑形成纖維醇三磷酸（IP3）與二乙醯甘油（DAG），分別促鈣動員及活化蛋白質激酶 C（PKC）。",
+      "items": "磷脂酶 C（PLC）路徑形成纖維醇三磷酸（IP3）與二乙醯甘油（DAG），分別促鈣動員及活化蛋白質激酶 C（PKC）。",
       "states": [
         {
           "id": "p1",
-          "btnText": "PLC與分支",
+          "btnText": "磷脂酶 C（PLC）的兩個分支",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "水溶性激素還有另一條膜上路徑，由磷脂酶 C（PLC，切開膜上分子的酶）啟動。它會做出 IP3 與 DAG 兩個傳訊分子，分兩路影響細胞反應。",
+          "caption": "水溶性激素的另一條膜上路徑：\n磷脂酶 C（PLC，切開膜上分子的酶）\n→ 做出兩個傳訊分子：\n・纖維醇三磷酸（IP3）\n・二乙醯甘油（DAG）\n兩個分子分兩路影響細胞反應",
           "highlightNums": [
+            "6",
+            "8",
             "1",
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "PLC路徑",
-              "func": "產生兩類訊息"
-            },
-            {
-              "num": "2",
-              "name": "IP3",
-              "func": "促鈣動員"
-            },
-            {
-              "num": "3",
-              "name": "DAG",
-              "func": "活化PKC"
-            },
-            {
-              "num": "4",
-              "name": "PKC",
-              "func": "DAG路徑的作用對象"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L4-p1"
+          "nodeId": "hormone-basics-node-L4-p1",
+          "keyPoint": "磷脂酶 C（PLC）→纖維醇三磷酸（IP3）＋二乙醯甘油（DAG）"
         },
         {
           "id": "p2",
-          "btnText": "IP3與鈣",
+          "btnText": "纖維醇三磷酸（IP3）與鈣",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "在 PLC 路徑中，IP3（纖維醇三磷酸）這一支負責促鈣動員，讓細胞內可用鈣離子增加。它和另一支 DAG 各管不同工作。",
+          "caption": "磷脂酶 C（PLC）→ 纖維醇三磷酸（IP3）→ 促鈣動員\n→ 細胞內可用的鈣離子增加\n另一支二乙醯甘油（DAG）管不同的工作",
           "highlightNums": [
-            "2"
+            "1",
+            "2",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "PLC路徑",
-              "func": "產生兩類訊息"
-            },
-            {
-              "num": "2",
-              "name": "IP3",
-              "func": "促鈣動員"
-            },
-            {
-              "num": "3",
-              "name": "DAG",
-              "func": "活化PKC"
-            },
-            {
-              "num": "4",
-              "name": "PKC",
-              "func": "DAG路徑的作用對象"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L4-p2"
+          "nodeId": "hormone-basics-node-L4-p2",
+          "keyPoint": "纖維醇三磷酸（IP3）→促鈣動員，細胞內可用鈣↑"
         },
         {
           "id": "p3",
-          "btnText": "DAG與PKC",
+          "btnText": "二乙醯甘油（DAG）的作用",
           "img": "figures/hormone-basics-04.svg",
           "ratio": "4 / 3",
-          "caption": "PLC 路徑的另一支 DAG 會活化蛋白質激酶 C（PKC），讓細胞起反應。相對地，cAMP 路徑調節的是蛋白質激酶 A（PKA）。",
+          "caption": "磷脂酶 C（PLC）→ 二乙醯甘油（DAG）→ 活化蛋白質激酶 C（PKC）→ 細胞起反應\n別和另一條路徑弄混：\n環腺苷酸（cAMP）→ 調節蛋白質激酶 A（PKA）",
           "highlightNums": [
+            "1",
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "PLC路徑",
-              "func": "產生兩類訊息"
-            },
-            {
-              "num": "2",
-              "name": "IP3",
-              "func": "促鈣動員"
-            },
-            {
-              "num": "3",
-              "name": "DAG",
-              "func": "活化PKC"
-            },
-            {
-              "num": "4",
-              "name": "PKC",
-              "func": "DAG路徑的作用對象"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L4-p3"
+          "nodeId": "hormone-basics-node-L4-p3",
+          "keyPoint": "二乙醯甘油（DAG）→活化蛋白質激酶 C（PKC）"
         }
       ],
       "questions": [
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "PLC路徑中，促進鈣動員的是哪一項？",
+          "prompt": "磷脂酶 C（PLC）路徑中，促進鈣動員的是哪一項？",
           "options": [
             {
               "id": "o0",
-              "text": "IP3"
+              "text": "纖維醇三磷酸（IP3）"
             },
             {
               "id": "o1",
-              "text": "DAG"
+              "text": "二乙醯甘油（DAG）"
             },
             {
               "id": "o2",
-              "text": "細胞外DNA"
+              "text": "細胞外去氧核糖核酸（DNA）"
             },
             {
               "id": "o3",
@@ -827,19 +588,19 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "在PLC的IP3與DAG傳訊路徑中，DAG活化何者？",
+          "prompt": "膜接受器啟動的兩個分支中，二乙醯甘油（DAG）這一支會活化何者？",
           "options": [
             {
               "id": "o0",
-              "text": "PKC"
+              "text": "蛋白質激酶 C（PKC）"
             },
             {
               "id": "o1",
-              "text": "PKA"
+              "text": "蛋白質激酶 A（PKA）"
             },
             {
               "id": "o2",
-              "text": "DNA轉錄本身"
+              "text": "去氧核糖核酸（DNA）轉錄本身"
             },
             {
               "id": "o3",
@@ -847,9 +608,9 @@ window.MaterialShellContent = {
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "DAG活化PKC；cAMP路徑則調節PKA。",
-          "hint": "回想磷脂酶C路徑的分支與下游激酶。",
-          "feedbackCorrect": "DAG活化PKC；cAMP路徑則調節PKA。",
+          "feedbackWrong": "DAG活化PKC；環腺苷酸（cAMP）路徑則調節PKA。",
+          "hint": "回想兩個分支各自接到哪個下游。",
+          "feedbackCorrect": "DAG活化PKC；環腺苷酸（cAMP）路徑則調節PKA。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hormone-basics-level-4-2",
@@ -860,123 +621,66 @@ window.MaterialShellContent = {
     {
       "id": "L5",
       "title": "細胞內接受器與基因作用",
-      "summary": "類固醇與甲狀腺激素可經細胞內接受器調節DNA轉錄、新蛋白形成。",
-      "items": "類固醇與甲狀腺激素可經細胞內接受器調節DNA轉錄、新蛋白形成。",
+      "summary": "類固醇與甲狀腺激素可經細胞內接受器調節去氧核糖核酸（DNA）轉錄、新蛋白形成。",
+      "items": "類固醇與甲狀腺激素可經細胞內接受器調節去氧核糖核酸（DNA）轉錄、新蛋白形成。",
       "states": [
         {
           "id": "p1",
-          "btnText": "進入細胞",
+          "btnText": "脂溶性激素進入細胞",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "類固醇與甲狀腺激素能穿過細胞膜進到細胞裡，接上細胞內接受器。它們會影響基因表現（決定細胞做哪些蛋白質），走法跟膜接受器不同。",
+          "caption": "類固醇、甲狀腺激素\n→ 穿過細胞膜\n→ 接上細胞內接受器\n→ 影響基因表現（決定細胞做哪些蛋白質）\n走法和膜接受器不同",
           "highlightNums": [
             "1",
             "2"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "脂溶性激素",
-              "func": "可通過細胞膜"
-            },
-            {
-              "num": "2",
-              "name": "細胞內接受器",
-              "func": "接受訊息"
-            },
-            {
-              "num": "3",
-              "name": "DNA轉錄",
-              "func": "形成mRNA"
-            },
-            {
-              "num": "4",
-              "name": "新蛋白質",
-              "func": "改變細胞功能"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L5-p1"
+          "nodeId": "hormone-basics-node-L5-p1",
+          "keyPoint": "類固醇與甲狀腺激素可穿過細胞膜，接上細胞內接受器"
         },
         {
           "id": "p2",
-          "btnText": "轉錄與蛋白質",
+          "btnText": "從基因轉錄到新蛋白質",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "激素接上細胞內接受器後，會調節 DNA 轉錄（把基因抄成 mRNA 藍圖），再做出新蛋白質來改變細胞功能。圖中虛線圓是含 DNA 的細胞核，橘色波浪線是 mRNA，會到核外接上棕色核糖體。",
+          "caption": "激素接上細胞內接受器\n→ 調節去氧核糖核酸（DNA）轉錄\n→ 抄成傳訊核糖核酸（mRNA）藍圖\n→ 做出新蛋白質\n→ 改變細胞功能",
           "highlightNums": [
             "2",
             "3",
-            "4"
+            "4",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "脂溶性激素",
-              "func": "可通過細胞膜"
-            },
-            {
-              "num": "2",
-              "name": "細胞內接受器",
-              "func": "接受訊息"
-            },
-            {
-              "num": "3",
-              "name": "DNA轉錄",
-              "func": "形成mRNA"
-            },
-            {
-              "num": "4",
-              "name": "新蛋白質",
-              "func": "改變細胞功能"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L5-p2"
+          "nodeId": "hormone-basics-node-L5-p2",
+          "keyPoint": "去氧核糖核酸（DNA）轉錄→傳訊核糖核酸（mRNA）→新蛋白質"
         },
         {
           "id": "p3",
-          "btnText": "不是所有胺類都相同",
+          "btnText": "同是胺類，入口不同",
           "img": "figures/hormone-basics-05.svg",
           "ratio": "4 / 3",
-          "caption": "類固醇和甲狀腺激素都能進細胞影響基因；同樣屬胺類的兒茶酚胺卻進不去，必須走膜表面接受器。化學分類同一類，不代表進入細胞的方式相同。",
+          "caption": "能進細胞影響基因：類固醇、甲狀腺激素\n進不去，走膜表面接受器：兒茶酚胺\n甲狀腺激素和兒茶酚胺都是胺類，但進入細胞的方式不同",
           "highlightNums": [
             "1",
-            "2"
+            "2",
+            "5",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "脂溶性激素",
-              "func": "可通過細胞膜"
-            },
-            {
-              "num": "2",
-              "name": "細胞內接受器",
-              "func": "接受訊息"
-            },
-            {
-              "num": "3",
-              "name": "DNA轉錄",
-              "func": "形成mRNA"
-            },
-            {
-              "num": "4",
-              "name": "新蛋白質",
-              "func": "改變細胞功能"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L5-p3"
+          "nodeId": "hormone-basics-node-L5-p3",
+          "keyPoint": "甲狀腺激素進細胞；兒茶酚胺走膜表面接受器"
         }
       ],
       "questions": [
@@ -995,11 +699,11 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "所有細胞外的cAMP"
+              "text": "所有細胞外的環腺苷酸（cAMP）"
             },
             {
               "id": "o3",
-              "text": "僅由DAG替代全部接受器"
+              "text": "僅由二乙醯甘油（DAG）替代全部接受器"
             }
           ],
           "answer": "o0",
@@ -1014,11 +718,11 @@ window.MaterialShellContent = {
         {
           "template": "choice",
           "mode": "single",
-          "prompt": "在細胞內接受器調節基因表現的路徑中，DNA轉錄之後會形成哪一項？",
+          "prompt": "激素接上細胞內接受器、調節基因表現後，會形成哪一項？",
           "options": [
             {
               "id": "o0",
-              "text": "mRNA與新蛋白質"
+              "text": "傳訊核糖核酸（mRNA）與新蛋白質"
             },
             {
               "id": "o1",
@@ -1026,17 +730,17 @@ window.MaterialShellContent = {
             },
             {
               "id": "o2",
-              "text": "所有激素共同的細胞外cAMP"
+              "text": "所有激素共同的細胞外環腺苷酸（cAMP）"
             },
             {
               "id": "o3",
-              "text": "只產生DAG而不改變蛋白質"
+              "text": "只產生二乙醯甘油（DAG）而不改變蛋白質"
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "激素作用後可調節DNA轉錄，形成mRNA及新蛋白質。",
+          "feedbackWrong": "激素作用後可調節去氧核糖核酸（DNA）轉錄，形成mRNA及新蛋白質。",
           "hint": "把轉錄接到細胞功能。",
-          "feedbackCorrect": "激素作用後可調節DNA轉錄，形成mRNA及新蛋白質。",
+          "feedbackCorrect": "激素作用後可調節去氧核糖核酸（DNA）轉錄，形成mRNA及新蛋白質。",
           "bankEligible": true,
           "quizImgState": null,
           "id": "hormone-basics-level-5-2",
@@ -1052,119 +756,62 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "負回饋",
+          "btnText": "負回饋：減弱原刺激",
           "img": "figures/hormone-basics-06.svg",
           "ratio": "4 / 3",
-          "caption": "大多數維持身體穩定的調節屬負回饋：做出反應後，會回頭減弱原本的刺激。例如血糖太高時胰島素分泌增加，把血糖降回正常範圍。圖中上方紅色虛線為負回饋，減號代表抑制。",
+          "caption": "反應會回頭減弱原本的刺激\n例：血糖太高 → 胰島素分泌增加 → 血糖降回正常範圍\n大多數維持身體穩定的調節屬負回饋",
           "highlightNums": [
             "1",
             "2",
             "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "原刺激",
-              "func": "回饋比較的起點"
-            },
-            {
-              "num": "2",
-              "name": "反應",
-              "func": "觀察作用結果"
-            },
-            {
-              "num": "3",
-              "name": "負回饋",
-              "func": "減弱原刺激"
-            },
-            {
-              "num": "4",
-              "name": "正回饋",
-              "func": "加強原刺激"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L6-p1"
+          "nodeId": "hormone-basics-node-L6-p1",
+          "keyPoint": "負回饋減弱原刺激，例：血糖太高→胰島素↑→血糖下降"
         },
         {
           "id": "p2",
-          "btnText": "正回饋",
+          "btnText": "正回饋：加強原刺激",
           "img": "figures/hormone-basics-06.svg",
           "ratio": "4 / 3",
-          "caption": "正回饋的反應會讓原刺激越來越強，例如分娩時催產素讓收縮更強。這裡的「正」和「負」只代表作用方向，不是好壞評價。圖中下方綠色虛線為正回饋，加號代表加強。",
+          "caption": "反應讓原刺激越來越強\n例：分娩 → 催產素 → 收縮更強\n「正」和「負」只代表作用方向，不是好壞評價",
           "highlightNums": [
-            "1",
-            "2",
-            "4"
+            "4",
+            "5",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "原刺激",
-              "func": "回饋比較的起點"
-            },
-            {
-              "num": "2",
-              "name": "反應",
-              "func": "觀察作用結果"
-            },
-            {
-              "num": "3",
-              "name": "負回饋",
-              "func": "減弱原刺激"
-            },
-            {
-              "num": "4",
-              "name": "正回饋",
-              "func": "加強原刺激"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L6-p2"
+          "nodeId": "hormone-basics-node-L6-p2",
+          "keyPoint": "正回饋加強原刺激，例：分娩時催產素讓收縮更強"
         },
         {
           "id": "p3",
-          "btnText": "長路徑與短路徑",
-          "img": "figures/hormone-basics-06.svg",
+          "btnText": "長路徑與短路徑回饋",
+          "img": "figures/hormone-basics-06b.svg",
           "ratio": "4 / 3",
-          "caption": "回饋路徑依訊號從哪裡回頭，分成長短兩種。下游周邊腺體的激素回頭作用到腦下垂體或下視丘，叫長路徑；腦下垂體的激素回頭作用到下視丘，叫短路徑。",
+          "caption": "看訊號從哪裡回頭：\n長路徑：周邊腺體的激素 → 腦下垂體或下視丘\n短路徑：腦下垂體的激素 → 下視丘",
           "highlightNums": [
             "1",
-            "2"
+            "2",
+            "3",
+            "4",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "原刺激",
-              "func": "回饋比較的起點"
-            },
-            {
-              "num": "2",
-              "name": "反應",
-              "func": "觀察作用結果"
-            },
-            {
-              "num": "3",
-              "name": "負回饋",
-              "func": "減弱原刺激"
-            },
-            {
-              "num": "4",
-              "name": "正回饋",
-              "func": "加強原刺激"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hormone-basics-node-L6-p3"
+          "nodeId": "hormone-basics-node-L6-p3",
+          "keyPoint": "周邊激素回上游是長路徑；垂體激素回下視丘是短路徑"
         }
       ],
       "questions": [
@@ -1218,7 +865,7 @@ window.MaterialShellContent = {
             },
             {
               "id": "o3",
-              "text": "PLC形成DAG的步驟"
+              "text": "磷脂酶 C（PLC）形成二乙醯甘油（DAG）的步驟"
             }
           ],
           "answer": "o0",
@@ -1303,15 +950,15 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "激素與cAMP的角色配對何者正確？",
+        "prompt": "激素與環腺苷酸（cAMP）的傳訊者角色配對，何者正確？",
         "options": [
           {
             "id": "o0",
-            "text": "激素第一、cAMP第二"
+            "text": "激素第一、環腺苷酸（cAMP）第二"
           },
           {
             "id": "o1",
-            "text": "激素第二、cAMP第一"
+            "text": "激素第二、環腺苷酸（cAMP）第一"
           },
           {
             "id": "o2",
@@ -1451,7 +1098,7 @@ window.MaterialShellContent = {
           },
           {
             "id": "o2",
-            "text": "cAMP取代血液輸送所有激素"
+            "text": "環腺苷酸（cAMP）取代血液輸送所有激素"
           },
           {
             "id": "o3",
@@ -1505,15 +1152,15 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "cAMP路徑的激酶調節對象是何者？",
+        "prompt": "環腺苷酸（cAMP）路徑會調節下列何者？",
         "options": [
           {
             "id": "o0",
-            "text": "PKA"
+            "text": "蛋白質激酶 A（PKA）"
           },
           {
             "id": "o1",
-            "text": "PKC"
+            "text": "蛋白質激酶 C（PKC）"
           },
           {
             "id": "o2",
@@ -1521,7 +1168,7 @@ window.MaterialShellContent = {
           },
           {
             "id": "o3",
-            "text": "DNA本身就是膜接受器"
+            "text": "去氧核糖核酸（DNA）本身就是膜接受器"
           }
         ],
         "answer": "o0",
@@ -1538,23 +1185,23 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "PLC路徑形成的兩個分支為何？",
+        "prompt": "磷脂酶 C（PLC）路徑形成的兩個分支為何？",
         "options": [
           {
             "id": "o0",
-            "text": "IP3與DAG"
+            "text": "纖維醇三磷酸（IP3）與二乙醯甘油（DAG）"
           },
           {
             "id": "o1",
-            "text": "ATP與外分泌導管"
+            "text": "腺嘌呤核苷三磷酸（ATP）與傳訊核糖核酸（mRNA）"
           },
           {
             "id": "o2",
-            "text": "DNA與類固醇"
+            "text": "去氧核糖核酸（DNA）與環腺苷酸（cAMP）"
           },
           {
             "id": "o3",
-            "text": "cAMP與甲狀腺素"
+            "text": "環腺苷酸（cAMP）與蛋白質激酶 A（PKA）"
           }
         ],
         "answer": "o0",
@@ -1575,7 +1222,7 @@ window.MaterialShellContent = {
         "options": [
           {
             "id": "o0",
-            "text": "DNA轉錄與新蛋白質形成"
+            "text": "基因轉錄與新蛋白質形成"
           },
           {
             "id": "o1",
@@ -1591,9 +1238,9 @@ window.MaterialShellContent = {
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "激素經接受器可調節DNA轉錄與新蛋白質形成。",
+        "feedbackWrong": "激素經接受器可調節去氧核糖核酸（DNA）轉錄與新蛋白質形成。",
         "hint": "",
-        "feedbackCorrect": "激素經接受器可調節DNA轉錄與新蛋白質形成。",
+        "feedbackCorrect": "激素經接受器可調節去氧核糖核酸（DNA）轉錄與新蛋白質形成。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hormone-basics-foundation-q05",
@@ -1620,7 +1267,7 @@ window.MaterialShellContent = {
           },
           {
             "id": "o3",
-            "text": "細胞內PLC分支"
+            "text": "細胞內磷脂酶 C（PLC）分支"
           }
         ],
         "answer": "o0",
@@ -1688,7 +1335,7 @@ window.MaterialShellContent = {
           },
           {
             "id": "o3",
-            "text": "所有胺類都只走cAMP"
+            "text": "所有胺類都只走環腺苷酸（cAMP）路徑"
           }
         ],
         "answer": "o0",
@@ -1705,7 +1352,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "一條路徑把ATP變成細胞內的cAMP，再調節激酶。這裡cAMP扮演什麼角色？",
+        "prompt": "一條路徑把腺嘌呤核苷三磷酸（ATP）變成細胞內的環腺苷酸（cAMP），再調節激酶。這裡cAMP扮演什麼角色？",
         "options": [
           {
             "id": "o0",
@@ -1738,7 +1385,7 @@ window.MaterialShellContent = {
       {
         "template": "choice",
         "mode": "single",
-        "prompt": "觀察到激素作用後出現mRNA與新蛋白質，應先連結到哪種已學路徑？",
+        "prompt": "觀察到激素作用後出現傳訊核糖核酸（mRNA）與新蛋白質，應先連結到哪種已學路徑？",
         "options": [
           {
             "id": "o0",
@@ -1746,7 +1393,7 @@ window.MaterialShellContent = {
           },
           {
             "id": "o1",
-            "text": "激素只在血液中充當DAG"
+            "text": "激素只在血液中充當二乙醯甘油（DAG）"
           },
           {
             "id": "o2",
@@ -1754,13 +1401,13 @@ window.MaterialShellContent = {
           },
           {
             "id": "o3",
-            "text": "所有激素只調節PKC"
+            "text": "所有激素只調節蛋白質激酶 C（PKC）"
           }
         ],
         "answer": "o0",
-        "feedbackWrong": "細胞內接受器途徑可調節DNA轉錄，形成mRNA及新蛋白質。",
+        "feedbackWrong": "細胞內接受器途徑可調節去氧核糖核酸（DNA）轉錄，形成mRNA及新蛋白質。",
         "hint": "",
-        "feedbackCorrect": "細胞內接受器途徑可調節DNA轉錄，形成mRNA及新蛋白質。",
+        "feedbackCorrect": "細胞內接受器途徑可調節去氧核糖核酸（DNA）轉錄，形成mRNA及新蛋白質。",
         "bankEligible": true,
         "quizImgState": null,
         "id": "hormone-basics-case-q04",
@@ -1882,5 +1529,7 @@ window.MaterialShellContent = {
     },
     "nodeTotal": 18,
     "questionTotal": 29
-  }
+  },
+  "keyPointDisplay": "top",
+  "quizRetryMode": "revisit"
 };

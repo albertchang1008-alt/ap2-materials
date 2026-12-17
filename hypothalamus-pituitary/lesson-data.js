@@ -2,8 +2,10 @@ window.MaterialShellContent = {
   "title": "下視丘與腦下垂體",
   "slug": "hypothalamus-pituitary",
   "activityId": "endo-hypothalamus-pituitary-v1",
-  "materialVersion": "hypothalamus-pituitary-ag2",
+  "materialVersion": "hypothalamus-pituitary-ag3",
   "legendDisplay": "compact",
+  "keyPointDisplay": "top",
+  "quizRetryMode": "revisit",
   "ui": {
     "opening": "準備開始",
     "start": "開始",
@@ -101,7 +103,7 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "由莖部向上",
+          "btnText": "垂體莖連到下視丘",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
           "caption": "腦下垂體上方連著一段細柄叫「垂體莖」，向上穿過鞍隔連到下視丘。垂體莖就是連接這兩個部位的橋樑，從它就能把上下兩處分開認出。",
@@ -145,11 +147,12 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L1-p1"
+          "nodeId": "hypothalamus-pituitary-node-L1-p1",
+          "keyPoint": "垂體莖向上穿過鞍隔，把腦下垂體連到下視丘"
         },
         {
           "id": "p2",
-          "btnText": "蝶鞍與前方",
+          "btnText": "蝶鞍與視交叉",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
           "caption": "腦下垂體住在腦底蝶骨上的小凹窩，叫做「蝶鞍」。它的正前方緊鄰兩條視神經交會的「視交叉」，視交叉是旁邊的鄰居，不是垂體的一部分。",
@@ -195,14 +198,15 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L1-p2"
+          "nodeId": "hypothalamus-pituitary-node-L1-p2",
+          "keyPoint": "腦下垂體在蝶鞍內，前方鄰視交叉"
         },
         {
           "id": "p3",
-          "btnText": "位置接到通路",
+          "btnText": "下視丘管兩葉的兩條路",
           "img": "figures/hypothalamus-pituitary-01.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘用兩條路管腦下垂體：對前葉走門脈血流送調節訊號，對後葉則直接沿神經纖維送激素。圖中左側粉色是前葉、右側黃色是後葉，虛線代表這兩條聯絡路徑。",
+          "caption": "下視丘用兩條路管腦下垂體：對前葉走門脈血流送調節訊號，對後葉則直接沿神經纖維送激素。圖中左側是前葉、右側是後葉。",
           "highlightNums": [
             "1",
             "2",
@@ -245,7 +249,8 @@ window.MaterialShellContent = {
           "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L1-p3"
+          "nodeId": "hypothalamus-pituitary-node-L1-p3",
+          "keyPoint": "下視丘對前葉走門脈血流，對後葉走神經纖維"
         }
       ],
       "questions": [
@@ -272,9 +277,9 @@ window.MaterialShellContent = {
             }
           ],
           "answer": "o0",
-          "feedbackWrong": "沿垂體莖向上連到下視丘，預定編號1為下視丘。",
+          "feedbackWrong": "沿垂體莖向上連到下視丘，圖中1是下視丘。",
           "hint": "先找連到腦下垂體的莖部，再向上看。",
-          "feedbackCorrect": "沿垂體莖向上連到下視丘，預定編號1為下視丘。",
+          "feedbackCorrect": "沿垂體莖向上連到下視丘，圖中1是下視丘。",
           "bankEligible": false,
           "quizImgState": null,
           "id": "hypothalamus-pituitary-level-1-1",
@@ -325,150 +330,63 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "前葉門脈",
+          "btnText": "前葉：垂體門脈",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "下視丘把釋放或抑制因子（控制前葉多放或少放激素的訊號）送進初級微血管叢，經垂體門靜脈流到前葉次級微血管叢，再作用於前葉細胞。圖中紅色血管網示意門脈血流。",
+          "caption": "下視丘的釋放或抑制因子（控制前葉多放或少放激素的訊號）\n→ 初級微血管叢\n→ 垂體門靜脈\n→ 前葉次級微血管叢\n→ 作用於前葉細胞",
           "highlightNums": [
             "1",
             "2",
             "3",
-            "4"
+            "4",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "上游調控"
-            },
-            {
-              "num": "2",
-              "name": "初級微血管叢",
-              "func": "接收調節因子"
-            },
-            {
-              "num": "3",
-              "name": "垂體門靜脈",
-              "func": "把因子送向前葉"
-            },
-            {
-              "num": "4",
-              "name": "前葉次級微血管叢",
-              "func": "作用於腺性細胞"
-            },
-            {
-              "num": "5",
-              "name": "神經纖維",
-              "func": "送激素到後葉"
-            },
-            {
-              "num": "6",
-              "name": "後葉",
-              "func": "儲存與釋放"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L2-p1"
+          "nodeId": "hypothalamus-pituitary-node-L2-p1",
+          "keyPoint": "下視丘調節因子→垂體門靜脈→前葉腺性細胞"
         },
         {
           "id": "p2",
-          "btnText": "後葉神經通路",
+          "btnText": "後葉：神經纖維",
           "img": "figures/hypothalamus-pituitary-02.svg",
           "ratio": "4 / 3",
-          "caption": "抗利尿激素（ADH）與催產素其實在下視丘（視上核與室旁核）做好，再沿神經細胞的長枝「軸突」送到後葉存起來，後葉只負責儲存與放出。圖中黃色神經細胞與虛線示意軸突路徑。",
+          "caption": "抗利尿激素（ADH）與催產素：\n在下視丘（視上核與室旁核）做好\n→ 沿神經細胞的長枝「軸突」送到後葉\n→ 存在後葉，需要時放出\n後葉只負責儲存與放出",
           "highlightNums": [
             "1",
+            "8",
             "5",
             "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "上游調控"
-            },
-            {
-              "num": "2",
-              "name": "初級微血管叢",
-              "func": "接收調節因子"
-            },
-            {
-              "num": "3",
-              "name": "垂體門靜脈",
-              "func": "把因子送向前葉"
-            },
-            {
-              "num": "4",
-              "name": "前葉次級微血管叢",
-              "func": "作用於腺性細胞"
-            },
-            {
-              "num": "5",
-              "name": "神經纖維",
-              "func": "送激素到後葉"
-            },
-            {
-              "num": "6",
-              "name": "後葉",
-              "func": "儲存與釋放"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L2-p2"
+          "nodeId": "hypothalamus-pituitary-node-L2-p2",
+          "keyPoint": "下視丘合成、後葉儲存與釋放抗利尿激素（ADH）、催產素"
         },
         {
           "id": "p3",
-          "btnText": "分工與標的",
-          "img": "figures/hypothalamus-pituitary-02.svg",
+          "btnText": "前葉、中間部與後葉的激素",
+          "img": "figures/hypothalamus-pituitary-02b.svg",
           "ratio": "4 / 3",
-          "caption": "腦下垂體分前葉（腺性）、中間部與後葉（含神經成分）。前葉分泌生長激素、泌乳激素、甲狀腺刺激素、促腎上腺皮質素（作用於腎上腺皮質）、濾泡刺激素與黃體生成素。中間部的黑色素細胞刺激素受下視丘的釋放與抑制因子調節。後葉釋放下視丘合成的激素。",
+          "caption": "前葉（腺性）：生長激素、泌乳激素、甲狀腺刺激素、促腎上腺皮質素（作用於腎上腺皮質）、濾泡刺激素、黃體生成素\n中間部：黑色素細胞刺激素，受下視丘的釋放與抑制因子調節\n後葉（含神經成分）：釋放下視丘合成的激素",
           "highlightNums": [
-            "4",
-            "6"
+            "1",
+            "2",
+            "3"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "下視丘",
-              "func": "上游調控"
-            },
-            {
-              "num": "2",
-              "name": "初級微血管叢",
-              "func": "接收調節因子"
-            },
-            {
-              "num": "3",
-              "name": "垂體門靜脈",
-              "func": "把因子送向前葉"
-            },
-            {
-              "num": "4",
-              "name": "前葉次級微血管叢",
-              "func": "作用於腺性細胞"
-            },
-            {
-              "num": "5",
-              "name": "神經纖維",
-              "func": "送激素到後葉"
-            },
-            {
-              "num": "6",
-              "name": "後葉",
-              "func": "儲存與釋放"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L2-p3"
+          "nodeId": "hypothalamus-pituitary-node-L2-p3",
+          "keyPoint": "前葉自己分泌六種激素；後葉釋放下視丘合成的激素"
         }
       ],
       "questions": [
@@ -544,117 +462,63 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "先分大類",
+          "btnText": "前葉細胞怎麼分類",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "前葉細胞依對染料的反應分兩類：容易染色的叫嗜染細胞（又稱嗜色細胞），不容易染色的叫難染細胞（又稱厭色細胞）。嗜染細胞再分嗜酸性與嗜鹼性。圖中粉紅、藍紫與淡灰點分別對應這三種。",
+          "caption": "依對染料的反應分兩類：\n・容易染色：嗜染細胞（又稱嗜色細胞）→ 再分嗜酸性與嗜鹼性\n・不容易染色：難染細胞（又稱厭色細胞）",
           "highlightNums": [
             "1",
-            "2"
-          ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "難染細胞",
-              "func": "染色分類之一"
-            },
-            {
-              "num": "2",
-              "name": "嗜染細胞",
-              "func": "再分嗜酸與嗜鹼"
-            },
-            {
-              "num": "3",
-              "name": "嗜酸性細胞",
-              "func": "生長激素（GH）與泌乳激素（PRL）"
-            },
-            {
-              "num": "4",
-              "name": "嗜鹼性細胞",
-              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
-            }
-          ],
-          "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
-          "focusSource": "pin",
-          "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L3-p1"
-        },
-        {
-          "id": "p2",
-          "btnText": "嗜酸與嗜鹼",
-          "img": "figures/hypothalamus-pituitary-03.svg",
-          "ratio": "4 / 3",
-          "caption": "容易染上酸性染料的「嗜酸性細胞」分泌生長激素（GH）與泌乳激素（PRL）。染上鹼性染料的「嗜鹼性細胞」分泌甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）與促腎上腺皮質素（ACTH）。",
-          "highlightNums": [
+            "2",
             "3",
             "4"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "難染細胞",
-              "func": "染色分類之一"
-            },
-            {
-              "num": "2",
-              "name": "嗜染細胞",
-              "func": "再分嗜酸與嗜鹼"
-            },
-            {
-              "num": "3",
-              "name": "嗜酸性細胞",
-              "func": "生長激素（GH）與泌乳激素（PRL）"
-            },
-            {
-              "num": "4",
-              "name": "嗜鹼性細胞",
-              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L3-p2"
+          "nodeId": "hypothalamus-pituitary-node-L3-p1",
+          "keyPoint": "依染色反應：難染細胞、嗜染細胞；嗜染再分嗜酸與嗜鹼"
+        },
+        {
+          "id": "p2",
+          "btnText": "嗜酸與嗜鹼細胞的激素",
+          "img": "figures/hypothalamus-pituitary-03.svg",
+          "ratio": "4 / 3",
+          "caption": "嗜酸性細胞（染上酸性染料）：\n・生長激素（GH）、泌乳激素（PRL）\n嗜鹼性細胞（染上鹼性染料）：\n・甲狀腺刺激素（TSH）、濾泡刺激素（FSH）\n・黃體生成素（LH）、促腎上腺皮質素（ACTH）",
+          "highlightNums": [
+            "3",
+            "4",
+            "6",
+            "7"
+          ],
+          "legends": [],
+          "legendMode": "none",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
+          "focusSource": "pin",
+          "focus": null,
+          "nodeId": "hypothalamus-pituitary-node-L3-p2",
+          "keyPoint": "嗜酸性：生長激素（GH）、泌乳激素（PRL）；嗜鹼性：其他四種"
         },
         {
           "id": "p3",
-          "btnText": "促腎上腺皮質素的列法",
+          "btnText": "促腎上腺皮質素（ACTH）列兩類",
           "img": "figures/hypothalamus-pituitary-03.svg",
           "ratio": "4 / 3",
-          "caption": "促腎上腺皮質素（ACTH）在細胞染色分類裡比較特別：它同時被列在嗜鹼性細胞與難染細胞（又稱厭色細胞）兩類中，不屬於嗜酸性細胞。",
+          "caption": "促腎上腺皮質素（ACTH）比較特別，同時列在兩類：\n・嗜鹼性細胞\n・難染細胞（又稱厭色細胞）\n不屬於嗜酸性細胞",
           "highlightNums": [
             "1",
-            "4"
+            "4",
+            "7",
+            "8"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "難染細胞",
-              "func": "染色分類之一"
-            },
-            {
-              "num": "2",
-              "name": "嗜染細胞",
-              "func": "再分嗜酸與嗜鹼"
-            },
-            {
-              "num": "3",
-              "name": "嗜酸性細胞",
-              "func": "生長激素（GH）與泌乳激素（PRL）"
-            },
-            {
-              "num": "4",
-              "name": "嗜鹼性細胞",
-              "func": "甲狀腺刺激素（TSH）、濾泡刺激素（FSH）、黃體生成素（LH）等"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L3-p3"
+          "nodeId": "hypothalamus-pituitary-node-L3-p3",
+          "keyPoint": "促腎上腺皮質素（ACTH）同時列在嗜鹼性與難染細胞"
         }
       ],
       "questions": [
@@ -730,118 +594,67 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "生長作用",
+          "btnText": "生長激素（GH）怎麼促進生長",
           "img": "figures/hypothalamus-pituitary-04.svg",
           "ratio": "4 / 3",
-          "caption": "生長激素（GH）由前葉的促生長細胞分泌，促進骨骼和骨骼肌生長，部分作用要靠肝臟等器官分泌的生長介質素（IGF）接手。圖中右下白框是肝臟，釋出紫色點 IGF；藍實線是 GH 直接作用，紫虛線是 IGF 間接路徑。",
+          "caption": "前葉促生長細胞 → 生長激素（GH）→ 骨骼和骨骼肌生長\n部分作用要靠接手：\n生長激素（GH）→ 肝臟等器官 → 生長介質素（IGF）→ 生長",
           "highlightNums": [
             "1",
             "2",
-            "3"
+            "3",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "前葉促生長細胞",
-              "func": "分泌生長激素（GH）"
-            },
-            {
-              "num": "2",
-              "name": "骨骼與骨骼肌",
-              "func": "生長作用"
-            },
-            {
-              "num": "3",
-              "name": "生長介質素（IGF）",
-              "func": "部分作用的中介"
-            },
-            {
-              "num": "4",
-              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
-              "func": "促進與抑制分泌"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L4-p1"
+          "nodeId": "hypothalamus-pituitary-node-L4-p1",
+          "keyPoint": "生長激素（GH）促骨骼與骨骼肌生長，部分靠生長介質素（IGF）"
         },
         {
           "id": "p2",
-          "btnText": "代謝方向",
-          "img": "figures/hypothalamus-pituitary-04.svg",
+          "btnText": "生長激素（GH）的代謝作用",
+          "img": "figures/hypothalamus-pituitary-04b.svg",
           "ratio": "4 / 3",
-          "caption": "生長激素（GH）對不同營養物的方向不一樣：促進製造蛋白質、加速分解脂肪（脂肪異化），並減少細胞膜上胰島素接受器的數目、降低細胞攝糖，因此有抗胰島素作用。",
+          "caption": "生長激素（GH）對不同營養物的方向不一樣：\n・蛋白質：合成↑\n・脂肪：分解↑（脂肪異化）\n・細胞膜上胰島素接受器↓ → 細胞攝糖↓ → 抗胰島素作用",
           "highlightNums": [
             "1",
-            "2"
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "前葉促生長細胞",
-              "func": "分泌生長激素（GH）"
-            },
-            {
-              "num": "2",
-              "name": "骨骼與骨骼肌",
-              "func": "生長作用"
-            },
-            {
-              "num": "3",
-              "name": "生長介質素（IGF）",
-              "func": "部分作用的中介"
-            },
-            {
-              "num": "4",
-              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
-              "func": "促進與抑制分泌"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L4-p2"
+          "nodeId": "hypothalamus-pituitary-node-L4-p2",
+          "keyPoint": "生長激素（GH）：蛋白質合成↑、脂肪分解↑、細胞攝糖↓"
         },
         {
           "id": "p3",
-          "btnText": "分泌調節",
-          "img": "figures/hypothalamus-pituitary-04.svg",
+          "btnText": "生長激素（GH）的分泌調節",
+          "img": "figures/hypothalamus-pituitary-04c.svg",
           "ratio": "4 / 3",
-          "caption": "生長激素釋放因子（GHRF）促進生長激素（GH）分泌，生長激素釋放抑制因子（GHIF，即體制素）則抑制。低血糖、運動、禁食、壓力與熟睡會刺激GH分泌；皮質醇與生長介質素則抑制，後者屬負回饋。圖上綠色箭頭是促進，紅色是抑制。",
+          "caption": "促進生長激素（GH）分泌：\n・生長激素釋放因子（GHRF）\n・低血糖、運動、禁食、壓力、熟睡\n抑制生長激素（GH）分泌：\n・生長激素釋放抑制因子（GHIF，即體制素）\n・皮質醇\n・生長介質素（負回饋）",
           "highlightNums": [
             "1",
-            "4"
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "前葉促生長細胞",
-              "func": "分泌生長激素（GH）"
-            },
-            {
-              "num": "2",
-              "name": "骨骼與骨骼肌",
-              "func": "生長作用"
-            },
-            {
-              "num": "3",
-              "name": "生長介質素（IGF）",
-              "func": "部分作用的中介"
-            },
-            {
-              "num": "4",
-              "name": "生長激素釋放因子（GHRF）與生長激素釋放抑制因子（GHIF）",
-              "func": "促進與抑制分泌"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L4-p3"
+          "nodeId": "hypothalamus-pituitary-node-L4-p3",
+          "keyPoint": "低血糖、運動、禁食、壓力、熟睡促進；皮質醇與生長介質素抑制"
         }
       ],
       "questions": [
@@ -917,116 +730,70 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "製乳與抑制",
+          "btnText": "泌乳激素（PRL）與多巴胺",
           "img": "figures/hypothalamus-pituitary-05.svg",
           "ratio": "4 / 3",
-          "caption": "前葉分泌的泌乳激素（PRL）負責讓乳腺做出乳汁。平時下視丘放出泌乳激素抑制因子（PIF，就是多巴胺）踩住煞車；嬰兒吸吮時煞車一鬆，PRL 就會放出更多。",
+          "caption": "泌乳激素（PRL）由前葉分泌，讓乳腺做出乳汁\n平時：下視丘的泌乳激素抑制因子（PIF，就是多巴胺）⊣ PRL\n嬰兒吸吮 → 多巴胺的抑制減少 → PRL↑",
           "highlightNums": [
             "1",
-            "2"
+            "2",
+            "3",
+            "4",
+            "6"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "泌乳激素（PRL）",
-              "func": "前葉分泌、促製乳"
-            },
-            {
-              "num": "2",
-              "name": "泌乳激素抑制因子（PIF）／多巴胺",
-              "func": "平時抑制泌乳激素（PRL）"
-            },
-            {
-              "num": "3",
-              "name": "催產素",
-              "func": "參與射乳與子宮收縮"
-            },
-            {
-              "num": "4",
-              "name": "抗利尿激素（ADH）",
-              "func": "後葉釋放；保水另見體液教材"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L5-p1"
+          "nodeId": "hypothalamus-pituitary-node-L5-p1",
+          "keyPoint": "平時多巴胺抑制泌乳激素（PRL）；吸吮使抑制減少、分泌增加"
         },
         {
           "id": "p2",
-          "btnText": "製乳不是射乳",
-          "img": "figures/hypothalamus-pituitary-05.svg",
+          "btnText": "製乳與射乳的分工",
+          "img": "figures/hypothalamus-pituitary-05b.svg",
           "ratio": "4 / 3",
-          "caption": "泌乳激素（PRL）管的是「做乳汁」，後葉放出的催產素才負責把乳汁推出去的「射乳」，兩者分工不同。懷孕時 PRL 雖會增加，但高濃度的動情激素與黃體激素會先壓住它泌乳。",
+          "caption": "泌乳激素（PRL，前葉）→ 製乳：做出乳汁\n催產素（後葉放出）→ 射乳：把乳汁推出去\n懷孕時 PRL 雖會增加，但高濃度的動情激素與黃體激素先壓住泌乳",
           "highlightNums": [
             "1",
-            "3"
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "泌乳激素（PRL）",
-              "func": "前葉分泌、促製乳"
-            },
-            {
-              "num": "2",
-              "name": "泌乳激素抑制因子（PIF）／多巴胺",
-              "func": "平時抑制泌乳激素（PRL）"
-            },
-            {
-              "num": "3",
-              "name": "催產素",
-              "func": "參與射乳與子宮收縮"
-            },
-            {
-              "num": "4",
-              "name": "抗利尿激素（ADH）",
-              "func": "後葉釋放；保水另見體液教材"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L5-p2"
+          "nodeId": "hypothalamus-pituitary-node-L5-p2",
+          "keyPoint": "泌乳激素（PRL）製乳；催產素射乳"
         },
         {
           "id": "p3",
-          "btnText": "抗利尿激素接到體液教材",
-          "img": "figures/hypothalamus-pituitary-05.svg",
+          "btnText": "抗利尿激素（ADH）的作用",
+          "img": "figures/hypothalamus-pituitary-05c.svg",
           "ratio": "4 / 3",
-          "caption": "失血時抗利尿激素（ADH）能讓小動脈收縮，也讓腎臟集尿管對水的通透性變大、把水留住。ADH分泌不足會造成尿崩症：多尿、口渴、喝水過多。保水機制請接到體液教材複習。",
+          "caption": "失血時，抗利尿激素（ADH）：\n・讓小動脈收縮\n・讓腎臟集尿管對水的通透性變大 → 把水留住\nADH 不足 → 尿崩症：多尿、口渴、喝水過多\n保水機制請接到體液教材複習",
           "highlightNums": [
-            "4"
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "泌乳激素（PRL）",
-              "func": "前葉分泌、促製乳"
-            },
-            {
-              "num": "2",
-              "name": "泌乳激素抑制因子（PIF）／多巴胺",
-              "func": "平時抑制泌乳激素（PRL）"
-            },
-            {
-              "num": "3",
-              "name": "催產素",
-              "func": "參與射乳與子宮收縮"
-            },
-            {
-              "num": "4",
-              "name": "抗利尿激素（ADH）",
-              "func": "後葉釋放；保水另見體液教材"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L5-p3"
+          "nodeId": "hypothalamus-pituitary-node-L5-p3",
+          "keyPoint": "抗利尿激素（ADH）：小動脈收縮、腎臟留水；不足→尿崩症"
         }
       ],
       "questions": [
@@ -1102,99 +869,58 @@ window.MaterialShellContent = {
       "states": [
         {
           "id": "p1",
-          "btnText": "先認生長作用",
+          "btnText": "生長激素（GH）過多：先看正常",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "正常的生長激素（GH）會促進骨骼和骨骼肌生長。如果分泌太多，兒童和成人因為骨骼發育階段不同，表現也會不一樣。",
+          "caption": "正常：生長激素（GH）→ 骨骼和骨骼肌生長\n分泌太多時，兒童和成人的骨骼發育階段不同，表現也不一樣",
           "highlightNums": [
             "1"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "正常生長作用",
-              "func": "生長激素（GH）促骨骼與骨骼肌生長"
-            },
-            {
-              "num": "2",
-              "name": "兒童期過多",
-              "func": "可致巨人症"
-            },
-            {
-              "num": "3",
-              "name": "成人期過多",
-              "func": "可致肢端肥大症"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L6-p1"
+          "nodeId": "hypothalamus-pituitary-node-L6-p1",
+          "keyPoint": "生長激素（GH）過多時，兒童和成人的表現不同"
         },
         {
           "id": "p2",
-          "btnText": "兒童期過多",
+          "btnText": "兒童期過多：巨人症",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "兒童的骨骺板還沒閉合，長骨還能繼續變長。如果這時生長激素（GH）太多，長骨就會長得特別長，出現「巨人症」。",
+          "caption": "兒童：骨骺板還沒閉合，長骨還能變長\n→ 生長激素（GH）太多\n→ 長骨特別長\n→ 巨人症",
           "highlightNums": [
-            "2"
+            "2",
+            "4",
+            "5"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "正常生長作用",
-              "func": "生長激素（GH）促骨骼與骨骼肌生長"
-            },
-            {
-              "num": "2",
-              "name": "兒童期過多",
-              "func": "可致巨人症"
-            },
-            {
-              "num": "3",
-              "name": "成人期過多",
-              "func": "可致肢端肥大症"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L6-p2"
+          "nodeId": "hypothalamus-pituitary-node-L6-p2",
+          "keyPoint": "兒童骨骺板未閉合→長骨變長→巨人症"
         },
         {
           "id": "p3",
-          "btnText": "成人期過多",
+          "btnText": "成人期過多：肢端肥大症",
           "img": "figures/hypothalamus-pituitary-06.svg",
           "ratio": "4 / 3",
-          "caption": "成人的骨骺板已經閉合，長骨不能再變長。這時如果生長激素（GH）太多，手、腳、臉頰和顎部的骨頭會變厚，這叫做「肢端肥大症」。",
+          "caption": "成人：骨骺板已閉合，長骨不能再變長\n→ 生長激素（GH）太多\n→ 手、腳、臉頰和顎部的骨頭變厚\n→ 肢端肥大症",
           "highlightNums": [
-            "3"
+            "3",
+            "6",
+            "7"
           ],
-          "legends": [
-            {
-              "num": "1",
-              "name": "正常生長作用",
-              "func": "生長激素（GH）促骨骼與骨骼肌生長"
-            },
-            {
-              "num": "2",
-              "name": "兒童期過多",
-              "func": "可致巨人症"
-            },
-            {
-              "num": "3",
-              "name": "成人期過多",
-              "func": "可致肢端肥大症"
-            }
-          ],
+          "legends": [],
           "legendMode": "none",
-          "legendReason": "編號構造與流程示意；名稱在圖例列。請逐一看圖下按鈕，全部已看後才能開始作答。",
+          "legendReason": "圖上已標示名稱與方向；藍框＝本按鈕重點。",
           "focusSource": "pin",
           "focus": null,
-          "nodeId": "hypothalamus-pituitary-node-L6-p3"
+          "nodeId": "hypothalamus-pituitary-node-L6-p3",
+          "keyPoint": "成人骨骺板已閉合→手腳臉顎骨頭變厚→肢端肥大症"
         }
       ],
       "questions": [
