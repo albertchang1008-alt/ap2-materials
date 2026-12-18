@@ -1,0 +1,32 @@
+{
+  "figures/female-reproductive-internal.svg": {
+    "source": "Antigravity（Hydrogen）以 Nano Banana 參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.14（https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system ，CC BY 4.0）重繪前面觀；旁附 Codex 以 OpenAI ImageGen 參考 Fig. 27.12(a) 與 Gray's Anatomy (1918) Plate 1163（https://commons.wikimedia.org/wiki/File:Gray1163.png ，Public Domain）重繪之卵巢切面補充圖",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "依審查修訂並裁除四周留白後重製前面觀（1070×728 JPEG 90）放大主圖，清楚呈現子宮底、子宮體壁、子宮頸本體、輸卵管峽部／壺腹部／漏斗部與繖及陰道；旁附採用版卵巢切面補充圖，加中英雙語標示與動態號圈 1–10。"
+  },
+  "figures/female-reproductive-internal-quiz.svg": {
+    "source": "同上",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "同教學版構圖，僅遮除選項 1、2、3、8 名稱，保留 4、5、6、7、9、10 名稱作為定位線索。"
+  },
+  "figures/female-reproductive-ligaments.svg": {
+    "source": "Codex · OpenAI ImageGen 重繪，SVG 排版標示；參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.14 Ovaries, Uterine Tubes, and Uterus, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system 及 Henry Gray, Anatomy of the Human Body (1918), Henry Vandyke Carter, Plates 1161／1165（https://commons.wikimedia.org/wiki/File:Gray1161.png ，https://commons.wikimedia.org/wiki/File:Gray1165.png ，Public Domain）；原圖切片未轉載（Micrograph provided by the Regents of University of Michigan Medical School © 2012）",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：重組為後上方視角，補足主韌帶及其他附著，七色區分並附中英雙語標示與編號 1–8；嵌入點陣影像轉存 JPEG 90（保留 1536×1024 原寬），其餘號圈與向量未動。"
+  },
+  "figures/female-reproductive-wall.svg": {
+    "source": "Antigravity（Hydrogen）以 Nano Banana 參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.14 與解剖教科書重繪子宮壁與血管切面（1152×864 JPEG 90，與 R5 共用無字底圖）",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "依教師核可畫風移除左側低解析切片，將基底層內一條止於基底層之短直基底動脈加粗至 390 寬清晰可辨，6 號直指該動脈、5 號指螺旋動脈捲曲段；無字底圖另存為 r4-3-nolabel-shared-r5.jpg 留供後續 R5 共用。"
+  },
+  "figures/female-reproductive-vulva.svg": {
+    "source": "Antigravity（Hydrogen）以程式化多層漸層解剖圖譜繪製中性外觀局部圖（1440×1080 JPEG 90），參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.10 The Vulva（CC BY 4.0）與 Gray's Anatomy (1918) Plate 1229（Public Domain）；註：Nano Banana 後端阻擋生成外生殖器圖故採高解析程式圖譜式繪製",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "依教師裁定改為單張中性解剖圖譜式外觀局部圖（不畫手、無深部右側面板），小陰唇自然微開以呈現尿道外口、陰道口、前庭與後外側前庭大腺開口，加中英雙語標示與動態號圈 1–8。"
+  },
+  "figures/r4-3-nolabel-shared-r5.jpg": {
+    "source": "Antigravity（Hydrogen）以 Nano Banana 參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.14 與解剖教科書重繪子宮壁與血管切面（1152×864 JPEG 90，與 R5 共用無字底圖）",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "無字共用底圖（1152×864 JPEG 90），由 female-reproductive-wall.svg 去標保留完整子宮壁與血管切面，另存留供後續 R5 教材共用。"
+  }
+}
