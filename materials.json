@@ -138,5 +138,28 @@
     "figures": [
       "教案包教學用"
     ]
+  },
+  {
+    "slug": "male-reproductive",
+    "title": "男性生殖構造",
+    "nodeTotal": 21,
+    "questionTotal": 34,
+    "materialVersion": "male-reproductive-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "female-reproductive",
+    "title": "女性生殖構造",
+    "nodeTotal": 21,
+    "questionTotal": 36,
+    "materialVersion": "female-reproductive-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "公有領域",
+      "教案包教學用"
+    ]
   }
 ]
