@@ -161,5 +161,49 @@
       "公有領域",
       "教案包教學用"
     ]
+  },
+  {
+    "slug": "sex-differentiation",
+    "title": "性分化與配子的減數分裂",
+    "nodeTotal": 22,
+    "questionTotal": 36,
+    "materialVersion": "sex-differentiation-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "spermatogenesis-testosterone",
+    "title": "精子生成與男性內分泌",
+    "nodeTotal": 20,
+    "questionTotal": 36,
+    "materialVersion": "spermatogenesis-testosterone-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "ovarian-uterine-cycle",
+    "title": "卵巢週期、子宮週期與激素",
+    "nodeTotal": 21,
+    "questionTotal": 34,
+    "materialVersion": "ovarian-uterine-cycle-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "教案包教學用"
+    ]
+  },
+  {
+    "slug": "pregnancy-lactation",
+    "title": "受精、懷孕、分娩與泌乳",
+    "nodeTotal": 21,
+    "questionTotal": 34,
+    "materialVersion": "pregnancy-lactation-ag1",
+    "figures": [
+      "CC BY 4.0",
+      "教案包教學用"
+    ]
   }
 ]
