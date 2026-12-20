@@ -1,13 +1,13 @@
 {
   "figures/ovarian-uterine-cycle-ovary.svg": {
-    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.12(a) Folliculogenesis, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system；右側整顆卵巢切面為 Claude 原創示意圖",
-    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（左）＋ 教案包教學用（右）",
-    "modified": "已修改：只取六期繪圖並移除原圖英文標字與引線（原寬 JPEG 90），改中文期名＋英文原名；右側補畫皮質、髓質、白體示意圖，號圈 1–8。"
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.12(a) Folliculogenesis, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system；右側整顆卵巢切面為 Codex 以 OpenAI ImageGen 參考同圖與 Henry Gray, Anatomy of the Human Body (1918) Fig. 1163（https://commons.wikimedia.org/wiki/File:Gray1163.png ，Public Domain）重繪（與 R4 共用 ovary-B 底圖）",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（左）＋ 教案包教學用重繪圖（右）",
+    "modified": "已修改：左側只取六期繪圖並移除原圖英文標字與引線（原寬 JPEG 90），改中文期名＋英文原名；右側卵巢切面 1536×1024 轉 JPEG 90 原寬嵌入，虛線內為髓質；號圈 1–8。"
   },
   "figures/ovarian-uterine-cycle-ovary-quiz.svg": {
-    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.12(a) Folliculogenesis, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system；右側整顆卵巢切面為 Claude 原創示意圖",
-    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（左）＋ 教案包教學用（右）",
-    "modified": "同教學版構圖，只遮選項 2、6、7、8 名稱，保留 1、3、4、5 名稱作定位線索。"
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.12(a) Folliculogenesis, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system；右側整顆卵巢切面為 Codex 以 OpenAI ImageGen 參考同圖與 Henry Gray, Anatomy of the Human Body (1918) Fig. 1163（https://commons.wikimedia.org/wiki/File:Gray1163.png ，Public Domain）重繪（與 R4 共用 ovary-B 底圖）",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（左）＋ 教案包教學用重繪圖（右）",
+    "modified": "同教學版構圖，只遮選項 2、6、7、8 名稱（含右側黃體字樣），保留 1、3、4、5 名稱作定位線索。"
   },
   "figures/ovarian-uterine-cycle-axis.svg": {
     "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH10 p.11、p.24–25；CH11 p.23–25）",
@@ -15,9 +15,9 @@
     "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–5 內建於圖中，反白時其餘淡化。"
   },
   "figures/ovarian-uterine-cycle-ovulation.svg": {
-    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.18）",
-    "license": "教案包教學用",
-    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+    "source": "Codex 以 OpenAI ImageGen 參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.12 Folliculogenesis（https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system，CC BY 4.0）與 Henry Gray, Anatomy of the Human Body (1918) Fig. 1163（Public Domain）重繪之排卵示意（無字底圖 1536×1024）",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "底圖轉 JPEG 90 原寬嵌入；卵母細胞畫成減數分裂第二次中期（紡錘體與染色體）；Claude 加中英並呈標示與號圈 1–6；參考課本 生理 CH11 p.18。"
   },
   "figures/ovarian-uterine-cycle-cycle.svg": {
     "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.20–22）",

@@ -15,9 +15,9 @@
     "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
   },
   "figures/spermatogenesis-testosterone-barrier.svg": {
-    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.6）",
-    "license": "教案包教學用",
-    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+    "source": "Codex 以 OpenAI ImageGen 參考 OpenStax, Anatomy and Physiology (1e), Fig. 27.5 Spermatogenesis（https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system，CC BY 4.0）重繪之曲細精管上皮示意（無字底圖 1024×1024）；原圖切片 Micrograph provided by the Regents of University of Michigan Medical School © 2012",
+    "license": "CC BY 4.0（參考圖）＋ 教案包教學用重繪圖",
+    "modified": "底圖轉 JPEG 90 原寬嵌入（未轉載切片）；Claude 加中英並呈標示、號圈 1–6 與底色圖例；參考課本 生理 CH11 p.6。"
   },
   "figures/spermatogenesis-testosterone-axis.svg": {
     "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH10 p.11、p.24–25；CH11 p.12–14）",
