@@ -2,7 +2,7 @@ window.MaterialShellContent = {
   "title": "精子生成與男性內分泌",
   "slug": "spermatogenesis-testosterone",
   "activityId": "repro-spermatogenesis-testosterone-v1",
-  "materialVersion": "spermatogenesis-testosterone-ag1",
+  "materialVersion": "spermatogenesis-testosterone-ag2",
   "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",

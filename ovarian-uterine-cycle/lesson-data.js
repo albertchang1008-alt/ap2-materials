@@ -2,7 +2,7 @@ window.MaterialShellContent = {
   "title": "卵巢週期、子宮週期與激素",
   "slug": "ovarian-uterine-cycle",
   "activityId": "repro-ovarian-uterine-cycle-v1",
-  "materialVersion": "ovarian-uterine-cycle-ag1",
+  "materialVersion": "ovarian-uterine-cycle-ag2",
   "legendDisplay": "compact",
   "ui": {
     "opening": "準備開始",
