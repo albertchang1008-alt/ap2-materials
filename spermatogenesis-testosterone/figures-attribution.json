@@ -1,0 +1,27 @@
+{
+  "figures/spermatogenesis-testosterone-tubule.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.5 Spermatogenesis（(a) 分期繪圖、(b) 大鼠曲細精管橫切電顯）, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system；原圖切片 Micrograph provided by the Regents of University of Michigan Medical School © 2012",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：(b) 依原寬裁切電顯區並移除原圖英文引線，(a) 只取細胞列並遮除英文；改中英並呈標示與號圈 1–9，嵌入點陣轉存 JPEG 90（原寬）。"
+  },
+  "figures/spermatogenesis-testosterone-tubule-quiz.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.5 Spermatogenesis（(a) 分期繪圖、(b) 大鼠曲細精管橫切電顯）, https://openstax.org/books/anatomy-and-physiology/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system；原圖切片 Micrograph provided by the Regents of University of Michigan Medical School © 2012",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "同教學版構圖，只遮選項 2、6、7、8 名稱，保留 1、3、4、5、9 名稱作定位線索。"
+  },
+  "figures/spermatogenesis-testosterone-sperm.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.9）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/spermatogenesis-testosterone-barrier.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.6）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/spermatogenesis-testosterone-axis.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH10 p.11、p.24–25；CH11 p.12–14）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–7 內建於圖中，反白時其餘淡化。"
+  }
+}

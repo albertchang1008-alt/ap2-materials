@@ -1,0 +1,22 @@
+{
+  "figures/sex-differentiation-karyotype.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.2 表11-1）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–7 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/sex-differentiation-meiosis.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.8、p.17）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–8 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/sex-differentiation-gonad.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.3）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/sex-differentiation-ducts.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.4–5）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–9 內建於圖中，反白時其餘淡化。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "figures/pregnancy-lactation-journey.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 28.5 Pre-Embryonic Development, https://openstax.org/books/anatomy-and-physiology/pages/28-2-embryonic-development",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：保留整張路線與各期繪圖（原寬灰階 JPEG 90），原圖重複圈號改為中文階段名稱，英文標字改中文，加號圈 1–6。"
+  },
+  "figures/pregnancy-lactation-fert.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 28.2 Sperm and the Process of Fertilization（只取放大框 ③）, https://openstax.org/books/anatomy-and-physiology/pages/28-1-fertilization",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "已修改：只裁放大框③圖區（原寬 JPEG 90），移除英文說明與標字，改中英並呈與號圈 1–5，另標放射冠作定位線索。"
+  },
+  "figures/pregnancy-lactation-fert-quiz.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 28.2 Sperm and the Process of Fertilization（只取放大框 ③）, https://openstax.org/books/anatomy-and-physiology/pages/28-1-fertilization",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "modified": "同教學版構圖，只遮選項 1、2、3、4 名稱，保留 5 與放射冠名稱作定位線索。"
+  },
+  "figures/pregnancy-lactation-placenta.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.29–32）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–7 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/pregnancy-lactation-labor.svg": {
+    "source": "Claude 依教案包圖稿說明繪製之原創向量圖（參考課本 生理 CH11 p.33）",
+    "license": "教案包教學用",
+    "modified": "原創示意圖，非原圖轉載；中英並呈，號圈 1–6 內建於圖中，反白時其餘淡化。"
+  },
+  "figures/pregnancy-lactation-breast.svg": {
+    "source": "OpenStax, Anatomy and Physiology (1e), Fig. 27.17 Anatomy of the Breast（左側前面觀）, https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system；右側腺泡放大與流程為 Claude 原創示意圖",
+    "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（左）＋ 教案包教學用（右）",
+    "modified": "已修改：左側只取前面觀（原寬 JPEG 90）並移除英文標字與引線，標 1 腺泡細胞、3 乳管；右側補畫腺泡放大（2 肌上皮細胞）與製乳／射乳流程 4–6。"
+  }
+}
